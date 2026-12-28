@@ -1,0 +1,48 @@
+# Mivu
+
+[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md)
+
+Mivu 是一款 Windows 桌面应用，通过定时选择题帮助复习。它在系统托盘运行，并在任务栏附近显示交互式问题卡片。
+
+## 为什么使用 Mivu？
+
+长时间学习容易被搁置。Mivu 按你选择的间隔在日常工作中显示简短问题。直接在卡片上回答，即可看到正确答案。
+
+## 使用优势
+
+- **自定义内容** — 将 TXT 文件变成词汇、考试或常识主题。
+- **自主节奏** — 选择主题、显示间隔和卡片大小。
+- **即时反馈** — 用颜色区分正确和错误答案，可选择自动关闭。
+- **托盘运行** — 可选轻柔提示音，提供五种外观。
+- **本地保存** — 问题和设置保存在电脑上，练习无需账号或网络。
+
+## 功能
+
+- 从 TXT 导入主题，选择多个主题并重命名。
+- 设置显示间隔和窗口大小。
+- 即时查看答案反馈，可启用三秒自动关闭和轻柔提示音。
+- 支持五种外观和五种界面语言。
+
+## 下载与运行
+
+下载并解压 [Mivu 1.3](downloads/Mivu-1.3.zip)，运行文件夹中的 `Mivu.exe`。请保留所有文件在同一文件夹内。需要 Windows 10/11 x64 和 [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) 的 .NET Desktop Runtime 10。
+
+## 导入问题
+
+点击 **导入 TXT**，选择 UTF-8 文件。每个文件对应一个主题。参见 [example.txt](example.txt)。
+
+```text
+1. 哪颗行星离太阳最近？
+A. 金星
+B. 水星
+C. 火星
+Answer: B
+```
+
+问题从 1 开始连续编号，每题使用 2–5 个 A–E 选项。用 `Answer: B` 标记正确选项。切换界面语言不会翻译问题。
+
+关闭主窗口后程序仍在托盘运行。使用托盘菜单退出。
+
+## 从源码构建
+
+在 Windows 上安装 .NET 10 SDK。在仓库根目录运行 `dotnet build src/RecallBell.csproj -c Release`。可执行文件位于 `src/bin/Release/net10.0-windows/`。

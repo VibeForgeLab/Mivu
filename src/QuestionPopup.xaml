@@ -1,0 +1,25 @@
+<Window x:Class="RecallBell.QuestionPopup" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:RecallBell" Title="Mivu" Width="420" SizeToContent="Height" MaxHeight="700" WindowStyle="None" AllowsTransparency="True" Background="Transparent" ShowInTaskbar="False" Topmost="True" ResizeMode="NoResize" FontFamily="Segoe UI">
+  <Border Background="{DynamicResource PopupBg}" CornerRadius="18" BorderBrush="{DynamicResource Line}" BorderThickness="1" Margin="10" Padding="20">
+    <Border.Effect><DropShadowEffect BlurRadius="22" ShadowDepth="4" Opacity="0.20" Color="#66758A"/></Border.Effect>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel x:Name="CardContent">
+      <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center"><local:Logo Width="28" Height="28"/><TextBlock Text="MIVU" Foreground="{DynamicResource Muted}" FontSize="11" FontWeight="Bold" VerticalAlignment="Center" Margin="8,0,0,0"/></StackPanel>
+        <Button Grid.Column="1" Click="Close_Click" Content="×" Width="30" Height="30" FontSize="18" Padding="0" BorderThickness="0"/>
+      </Grid>
+      <TextBlock x:Name="TopicText" Margin="0,16,0,5" Foreground="{DynamicResource Accent}" FontSize="12" FontWeight="SemiBold" TextWrapping="Wrap"/>
+      <TextBlock x:Name="QuestionText" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource Ink}" TextWrapping="Wrap" Margin="0,0,0,16"/>
+      <StackPanel x:Name="OptionsPanel"/>
+      <Grid Margin="0,10,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <TextBlock x:Name="FeedbackText" FontSize="13" FontWeight="SemiBold" VerticalAlignment="Center" Visibility="Collapsed" TextWrapping="Wrap"/>
+        <Grid x:Name="CountdownGrid" Grid.Column="1" Width="42" Height="42" Margin="10,0,0,0" Visibility="Collapsed">
+          <Ellipse Width="36" Height="36" Stroke="{DynamicResource Line}" StrokeThickness="3"/>
+          <Path x:Name="CountdownArc" Stroke="{DynamicResource Accent}" StrokeThickness="3" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+          <TextBlock x:Name="CountdownText" Foreground="{DynamicResource Ink}" FontSize="13" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Grid>
+      </Grid>
+      <Button x:Name="DoneButton" Click="Close_Click" Background="{DynamicResource Accent}" Foreground="{DynamicResource AccentText}" BorderThickness="0" Margin="0,14,0,0" Visibility="Collapsed"/>
+    </StackPanel>
+    </ScrollViewer>
+  </Border>
+</Window>
