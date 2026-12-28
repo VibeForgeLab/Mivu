@@ -46,3 +46,7 @@ Al cerrar la ventana principal, Mivu sigue en la bandeja. Usa su menú para sali
 ## Compilar
 
 Instala el SDK de .NET 10 en Windows. Desde la raíz ejecuta `dotnet build src/RecallBell.csproj -c Release`. El ejecutable estará en `src/bin/Release/net10.0-windows/`.
+
+## Licencia
+
+[English](LICENSE) · [Русский](LICENSE.ru.md) · [Español](LICENSE.es.md) · [简体中文](LICENSE.zh.md) · [日本語](LICENSE.ja.md)

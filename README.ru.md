@@ -46,3 +46,7 @@ C. Марс
 ## Сборка
 
 Установите .NET 10 SDK на Windows. Из корня репозитория выполните `dotnet build src/RecallBell.csproj -c Release`. EXE появится в `src/bin/Release/net10.0-windows/`.
+
+## Лицензия
+
+[English](LICENSE) · [Русский](LICENSE.ru.md) · [Español](LICENSE.es.md) · [简体中文](LICENSE.zh.md) · [日本語](LICENSE.ja.md)
