@@ -4,3 +4,6 @@
 *.user
 *.suo
 *.pdb
+
+payload/
+dist/

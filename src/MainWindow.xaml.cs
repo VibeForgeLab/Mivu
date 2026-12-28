@@ -61,6 +61,7 @@ public partial class MainWindow : Window
         ResetTimer();
         RefreshTopics();
         Closing += OnClosing;
+        InitializeUpdates();
         ready = true;
     }
 
@@ -79,6 +80,8 @@ public partial class MainWindow : Window
 
     private void RefreshLabels()
     {
+        Updates.Content = U(0);
+        Daily.Content = U(1);
         TaglineText.Text = I18n.T("tagline");
         ImportButton.Content = I18n.T("import");
         LanguageLabel.Text = I18n.T("language");
@@ -324,6 +327,7 @@ public partial class MainWindow : Window
     private void Exit()
     {
         exiting = true;
+        updateTimer.Stop();
         timer.Stop();
         popup?.Close();
         Close();

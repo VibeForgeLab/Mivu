@@ -21,6 +21,8 @@ public sealed class Topic
 
 public sealed class Settings
 {
+    public bool CheckDaily { get; set; } = true;
+    public DateTime LastCheckUtc { get; set; }
     public int IntervalMinutes { get; set; } = 30;
     public string Language { get; set; } = "ru";
     public string Theme { get; set; } = "light";
