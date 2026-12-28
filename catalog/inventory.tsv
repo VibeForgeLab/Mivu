@@ -1,0 +1,261 @@
+﻿ID	Тема	Уровень	Вопросы
+borders	Соседи стран	general	154
+capitals	Столицы стран	general	190
+composers	Композиторы и произведения	general	104
+csharp-junior	C#	junior	100
+csharp-middle	C#	middle	100
+csharp-senior	C#	senior	100
+currencies	Валюты стран · коды ISO	general	182
+elements-easy	Химические элементы	easy	119
+elements-hard	Химические элементы	hard	144
+elements-medium	Химические элементы	medium	120
+films	Режиссёры фильмов	general	300
+flags	Флаги стран	general	193
+linux-terminal-junior	Linux · терминал	junior	126
+linux-terminal-middle	Linux · терминал	middle	126
+linux-terminal-senior	Linux · терминал	senior	126
+math-easy	Арифметика и алгебра	easy	120
+math-hard	Арифметика и алгебра	hard	120
+math-medium	Арифметика и алгебра	medium	120
+paintings	Художники и картины	general	162
+programming-languages	Создатели языков и программ	general	130
+python-junior	Python	junior	100
+python-middle	Python	middle	100
+python-senior	Python	senior	100
+vocab-ru-A1	Русский	A1	118
+vocab-ru-A2	Русский	A2	119
+vocab-ru-B1	Русский	B1	118
+vocab-ru-B2	Русский	B2	119
+vocab-ru-C1	Русский	C1	118
+vocab-ru-C2	Русский	C2	119
+vocab-en-A1	Английский	A1	118
+vocab-en-A2	Английский	A2	119
+vocab-en-B1	Английский	B1	118
+vocab-en-B2	Английский	B2	119
+vocab-en-C1	Английский	C1	118
+vocab-en-C2	Английский	C2	119
+vocab-es-A1	Испанский	A1	118
+vocab-es-A2	Испанский	A2	119
+vocab-es-B1	Испанский	B1	118
+vocab-es-B2	Испанский	B2	119
+vocab-es-C1	Испанский	C1	118
+vocab-es-C2	Испанский	C2	119
+vocab-zh-A1	Китайский	A1	118
+vocab-zh-A2	Китайский	A2	119
+vocab-zh-B1	Китайский	B1	118
+vocab-zh-B2	Китайский	B2	119
+vocab-zh-C1	Китайский	C1	118
+vocab-zh-C2	Китайский	C2	119
+vocab-ja-A1	Японский	A1	118
+vocab-ja-A2	Японский	A2	119
+vocab-ja-B1	Японский	B1	118
+vocab-ja-B2	Японский	B2	119
+vocab-ja-C1	Японский	C1	118
+vocab-ja-C2	Японский	C2	119
+vocab-de-A1	Немецкий	A1	118
+vocab-de-A2	Немецкий	A2	119
+vocab-de-B1	Немецкий	B1	118
+vocab-de-B2	Немецкий	B2	119
+vocab-de-C1	Немецкий	C1	118
+vocab-de-C2	Немецкий	C2	119
+vocab-fr-A1	Французский	A1	118
+vocab-fr-A2	Французский	A2	119
+vocab-fr-B1	Французский	B1	118
+vocab-fr-B2	Французский	B2	119
+vocab-fr-C1	Французский	C1	118
+vocab-fr-C2	Французский	C2	119
+vocab-pt-A1	Португальский	A1	118
+vocab-pt-A2	Португальский	A2	119
+vocab-pt-B1	Португальский	B1	118
+vocab-pt-B2	Португальский	B2	119
+vocab-pt-C1	Португальский	C1	118
+vocab-pt-C2	Португальский	C2	119
+fractions-easy	Дроби	easy	100
+fractions-medium	Дроби	medium	100
+fractions-hard	Дроби	hard	100
+algebra-easy	Алгебра	easy	100
+algebra-medium	Алгебра	medium	100
+algebra-hard	Алгебра	hard	100
+geometry-easy	Геометрия	easy	100
+geometry-medium	Геометрия	medium	100
+geometry-hard	Геометрия	hard	100
+statistics-easy	Статистика	easy	100
+statistics-medium	Статистика	medium	100
+statistics-hard	Статистика	hard	100
+probability-easy	Вероятность	easy	100
+probability-medium	Вероятность	medium	100
+probability-hard	Вероятность	hard	100
+motion-easy	Механика	easy	100
+motion-medium	Механика	medium	100
+motion-hard	Механика	hard	100
+electricity-easy	Электричество	easy	100
+electricity-medium	Электричество	medium	100
+electricity-hard	Электричество	hard	100
+thermal-easy	Теплота	easy	100
+thermal-medium	Теплота	medium	100
+thermal-hard	Теплота	hard	100
+chemistry-easy	Химические расчёты	easy	100
+chemistry-medium	Химические расчёты	medium	100
+chemistry-hard	Химические расчёты	hard	100
+half-life-easy	Период полураспада	easy	100
+half-life-medium	Период полураспада	medium	100
+half-life-hard	Период полураспада	hard	100
+optics-easy	Геометрическая оптика	easy	100
+optics-medium	Геометрическая оптика	medium	100
+optics-hard	Геометрическая оптика	hard	100
+calculus-easy	Математический анализ	easy	100
+calculus-medium	Математический анализ	medium	100
+calculus-hard	Математический анализ	hard	100
+number-theory-easy	Теория чисел	easy	100
+number-theory-medium	Теория чисел	medium	100
+number-theory-hard	Теория чисел	hard	100
+solfege-easy	Сольфеджио · интервалы	easy	120
+rhythm-easy	Ритм · длительности	easy	120
+chords-easy	Гармония · аккорды	easy	120
+chess-easy	Шахматы · маршруты фигур	easy	120
+systems-junior	Системы счисления	junior	256
+sql-junior	SQL · SQLite	junior	120
+js-junior	JavaScript	junior	120
+solfege-medium	Сольфеджио · интервалы	medium	120
+rhythm-medium	Ритм · длительности	medium	120
+chords-medium	Гармония · аккорды	medium	120
+chess-medium	Шахматы · маршруты фигур	medium	120
+systems-middle	Системы счисления	middle	256
+sql-middle	SQL · SQLite	middle	120
+js-middle	JavaScript	middle	120
+solfege-hard	Сольфеджио · интервалы	hard	120
+rhythm-hard	Ритм · длительности	hard	120
+chords-hard	Гармония · аккорды	hard	120
+chess-hard	Шахматы · маршруты фигур	hard	120
+systems-senior	Системы счисления	senior	256
+sql-senior	SQL · SQLite	senior	120
+js-senior	JavaScript	senior	120
+permissions-junior	Linux · права доступа	junior	110
+permissions-middle	Linux · права доступа	middle	110
+permissions-senior	Linux · права доступа	senior	110
+paths-junior	Linux · пути	junior	110
+paths-middle	Linux · пути	middle	110
+paths-senior	Linux · пути	senior	110
+ipv4-junior	Сети · IPv4	junior	110
+ipv4-middle	Сети · IPv4	middle	110
+ipv4-senior	Сети · IPv4	senior	110
+rgb-junior	HTML и CSS · цвета	junior	110
+rgb-middle	HTML и CSS · цвета	middle	110
+rgb-senior	HTML и CSS · цвета	senior	110
+stack-junior	Структуры данных · стек	junior	110
+stack-middle	Структуры данных · стек	middle	110
+stack-senior	Структуры данных · стек	senior	110
+sorting-junior	Алгоритмы · сортировка выбором	junior	110
+sorting-middle	Алгоритмы · сортировка выбором	middle	110
+sorting-senior	Алгоритмы · сортировка выбором	senior	110
+storage-junior	Компьютерная грамотность · память	junior	110
+storage-middle	Компьютерная грамотность · память	middle	110
+storage-senior	Компьютерная грамотность · память	senior	110
+matrix-easy	Линейная алгебра	easy	110
+matrix-medium	Линейная алгебра	medium	110
+matrix-hard	Линейная алгебра	hard	110
+sequence-easy	Числовые последовательности	easy	110
+sequence-medium	Числовые последовательности	medium	110
+sequence-hard	Числовые последовательности	hard	110
+logic-easy	Математическая логика	easy	110
+logic-medium	Математическая логика	medium	110
+logic-hard	Математическая логика	hard	110
+trig-easy	Тригонометрия	easy	110
+trig-medium	Тригонометрия	medium	110
+trig-hard	Тригонометрия	hard	110
+nuclear-easy	Ядерная физика · состав ядра	easy	110
+nuclear-medium	Ядерная физика · состав ядра	medium	110
+nuclear-hard	Ядерная физика · состав ядра	hard	110
+waves-easy	Физика волн	easy	110
+waves-medium	Физика волн	medium	110
+waves-hard	Физика волн	hard	110
+photons-easy	Квантовая физика · фотоны	easy	110
+photons-medium	Квантовая физика · фотоны	medium	110
+photons-hard	Квантовая физика · фотоны	hard	110
+space-easy	Астрономия · световой путь	easy	110
+space-medium	Астрономия · световой путь	medium	110
+space-hard	Астрономия · световой путь	hard	110
+maps-easy	География · масштаб карт	easy	110
+maps-medium	География · масштаб карт	medium	110
+maps-hard	География · масштаб карт	hard	110
+tempo-easy	Темп и пульс	easy	110
+tempo-medium	Темп и пульс	medium	110
+tempo-hard	Темп и пульс	hard	110
+density-easy	Экология · плотность популяции	easy	110
+density-medium	Экология · плотность популяции	medium	110
+density-hard	Экология · плотность популяции	hard	110
+discount-easy	Скидки и покупки	easy	110
+discount-medium	Скидки и покупки	medium	110
+discount-hard	Скидки и покупки	hard	110
+kitchen-easy	Кулинария · порции	easy	110
+kitchen-medium	Кулинария · порции	medium	110
+kitchen-hard	Кулинария · порции	hard	110
+economy-easy	Экономика · прибыль	easy	110
+economy-medium	Экономика · прибыль	medium	110
+economy-hard	Экономика · прибыль	hard	110
+percent-easy	Финансовая грамотность · проценты	easy	110
+percent-medium	Финансовая грамотность · проценты	medium	110
+percent-hard	Финансовая грамотность · проценты	hard	110
+running-easy	Спорт · беговой темп	easy	110
+running-medium	Спорт · беговой темп	medium	110
+running-hard	Спорт · беговой темп	hard	110
+photo-easy	Фотография · экспозиция	easy	110
+photo-medium	Фотография · экспозиция	medium	110
+photo-hard	Фотография · экспозиция	hard	110
+audio-easy	Цифровой звук · PCM	easy	110
+audio-medium	Цифровой звук · PCM	medium	110
+audio-hard	Цифровой звук · PCM	hard	110
+maptime-easy	Часовые пояса	easy	110
+maptime-medium	Часовые пояса	medium	110
+maptime-hard	Часовые пояса	hard	110
+scale-easy	Единицы измерения	easy	110
+scale-medium	Единицы измерения	medium	110
+scale-hard	Единицы измерения	hard	110
+pixels-junior	Графика · размер растра	junior	110
+pixels-middle	Графика · размер растра	middle	110
+pixels-senior	Графика · размер растра	senior	110
+books	Литература	general	300
+games	Разработчики видеоигр	general	288
+battles	Сражения и войны	general	240
+species	Классификация организмов	general	276
+constellations	Звёзды и созвездия	general	254
+albums	Музыкальные альбомы	general	152
+islands	Острова	general	300
+lakes	Озёра	general	138
+mountains	Горы и хребты	general	180
+cities	Города	general	300
+cities2	Крупные города	general	300
+parks	Национальные парки	general	150
+rivers	Реки	general	242
+volcanoes	Вулканы	general	100
+museums	Музеи	general	112
+football	Футбольные клубы	general	300
+palaces	Дворцы	general	123
+airports	Аэропорты	general	135
+airlines	Авиакомпании	general	181
+buildings	Знаменитые здания	general	168
+landmarks	Достопримечательности мира	general	184
+organizations	Компании мира	general	300
+cinema	Сериалы · страна производства	general	211
+musicbands	Музыкальные группы · страны	general	186
+worldhistory-easy	Всемирная история · войны	easy	100
+worldhistory-medium	Всемирная история · войны	medium	100
+worldhistory-hard	Всемирная история · войны	hard	100
+historicalevents-easy	Хронология сражений	easy	100
+historicalevents-medium	Хронология сражений	medium	100
+historicalevents-hard	Хронология сражений	hard	100
+booksdates-easy	История литературы	easy	100
+booksdates-medium	История литературы	medium	100
+booksdates-hard	История литературы	hard	100
+historicart-easy	История живописи	easy	100
+historicart-medium	История живописи	medium	100
+historicart-hard	История живописи	hard	100
+chemicals-easy	Открытие элементов	easy	100
+chemicals-medium	Открытие элементов	medium	100
+chemicals-hard	Открытие элементов	hard	100
+discovery-easy	Открытия малых планет	easy	100
+discovery-medium	Открытия малых планет	medium	100
+discovery-hard	Открытия малых планет	hard	100
+missions-easy	История космических запусков	easy	100
+missions-medium	История космических запусков	medium	100
+missions-hard	История космических запусков	hard	100

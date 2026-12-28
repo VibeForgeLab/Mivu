@@ -7,3 +7,6 @@
 
 payload/
 dist/
+
+artifacts/
+__pycache__/

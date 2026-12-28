@@ -1,0 +1,8034 @@
+{
+ "Id": "python-junior",
+ "Titles": [
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python"
+ ],
+ "Category": "tech",
+ "Level": "junior",
+ "Count": 100,
+ "Questions": [
+  [
+   {
+    "Text": "Что выведет код?\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "What does this code print?\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué imprime este código?\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "这段代码输出什么？\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "このコードの出力は？\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Was gibt der Code aus?\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Que produit ce code ?\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "O que este código imprime?\nprint(2 + 3 * 2)",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(3)))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(4 // 2)",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(5 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint([6, 7, 9][0])",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 7))",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 8]))",
+    "Options": [
+     "10",
+     "13",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint((9 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([10] * 3))",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint((11, 2)[1])",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(12 + 3 * 2)",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(13)))",
+    "Options": [
+     "13",
+     "14",
+     "15",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(14 // 2)",
+    "Options": [
+     "7",
+     "9",
+     "8",
+     "6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(15 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint([16, 7, 9][0])",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 17))",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 18]))",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint((19 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([20] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint((21, 2)[1])",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(22 + 3 * 2)",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(23)))",
+    "Options": [
+     "23",
+     "25",
+     "22",
+     "24"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(24 // 2)",
+    "Options": [
+     "11",
+     "14",
+     "12",
+     "13"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(25 % 5)",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint([26, 7, 9][0])",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 27))",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 28]))",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint((29 > 1) and True)",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([30] * 3))",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint((31, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(32 + 3 * 2)",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(33)))",
+    "Options": [
+     "35",
+     "32",
+     "34",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(34 // 2)",
+    "Options": [
+     "18",
+     "19",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(35 % 5)",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint([36, 7, 9][0])",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 37))",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 38]))",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint((39 > 1) and True)",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([40] * 3))",
+    "Options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint((41, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(42 + 3 * 2)",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(43)))",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(44 // 2)",
+    "Options": [
+     "24",
+     "23",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(45 % 5)",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint([46, 7, 9][0])",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 47))",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 48]))",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint((49 > 1) and True)",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([50] * 3))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint((51, 2)[1])",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(52 + 3 * 2)",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(53)))",
+    "Options": [
+     "52",
+     "53",
+     "55",
+     "54"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(54 // 2)",
+    "Options": [
+     "26",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(55 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint([56, 7, 9][0])",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 57))",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 58]))",
+    "Options": [
+     "60",
+     "63",
+     "62",
+     "61"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint((59 > 1) and True)",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([60] * 3))",
+    "Options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint((61, 2)[1])",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(62 + 3 * 2)",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(63)))",
+    "Options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(64 // 2)",
+    "Options": [
+     "31",
+     "34",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(65 % 5)",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint([66, 7, 9][0])",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 67))",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 68]))",
+    "Options": [
+     "70",
+     "73",
+     "72",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint((69 > 1) and True)",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([70] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint((71, 2)[1])",
+    "Options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(72 + 3 * 2)",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(73)))",
+    "Options": [
+     "74",
+     "73",
+     "72",
+     "75"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(74 // 2)",
+    "Options": [
+     "38",
+     "36",
+     "39",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(75 % 5)",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint([76, 7, 9][0])",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 77))",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 78]))",
+    "Options": [
+     "81",
+     "80",
+     "82",
+     "83"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint((79 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([80] * 3))",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint((81, 2)[1])",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(82 + 3 * 2)",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(83)))",
+    "Options": [
+     "83",
+     "85",
+     "84",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(84 // 2)",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(85 % 5)",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint([86, 7, 9][0])",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 87))",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 88]))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint((89 > 1) and True)",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([90] * 3))",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint((91, 2)[1])",
+    "Options": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(92 + 3 * 2)",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(range(93)))",
+    "Options": [
+     "94",
+     "92",
+     "95",
+     "93"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(94 // 2)",
+    "Options": [
+     "47",
+     "48",
+     "49",
+     "46"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(95 % 5)",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint([96, 7, 9][0])",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(\"a\" * 97))",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum([1, 2, 98]))",
+    "Options": [
+     "101",
+     "100",
+     "102",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint((99 > 1) and True)",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len([100] * 3))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint((101, 2)[1])",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   }
+  ]
+ ]
+}

@@ -10,6 +10,14 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 ¿Pasas mucho tiempo frente al ordenador y te cuesta encontrar tiempo para estudiar? Mivu te ayuda a repasar con preguntas breves durante el día. Elige tus temas, ajusta la frecuencia y crea una rutina que encaje con tu trabajo o tus estudios.
 
+## Novedades de Mivu 1.6
+
+**100 temas · 260 conjuntos · 32 112 ejercicios por idioma de interfaz.** Busca y filtra por nivel sin conexión. Hay banderas, capitales, física, química, Python, C#, comandos de Linux, música y arte.
+
+Ocho idiomas con 711 tarjetas ilustradas por idioma y traducción después de responder. Niveles A1–C2 orientativos, solo vocabulario. Combina niveles, practica Bash y copia la plantilla TXT desde la ayuda. El aviso de la bandeja aparece una sola vez por perfil.
+
+[Todos los conjuntos](catalog/inventory.tsv) · [1.6.0](https://github.com/VibeForgeLab/Mivu/releases/tag/v1.6.0) · [©](src/Assets/catalog-notices.txt)
+
 ## Descargar y ejecutar
 
 **1. [Descargar para Windows · MivuSetup.exe](https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe)**
@@ -21,7 +29,7 @@ Probado en Windows 11. Diseñado también para Windows 10 a partir de 1809, aún
 <details>
 <summary>2. Otra opción · ZIP</summary>
 
-Descarga y extrae [Mivu 1.5 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu-1.5.zip) y ejecuta `Mivu.exe` dentro de la carpeta. Conserva los archivos juntos. Se requiere Windows 10/11 x64 y .NET Desktop Runtime 10 de [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Descarga y extrae [Mivu 1.6 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.6.0/Mivu-1.6.zip) y ejecuta `Mivu.exe` dentro de la carpeta. Conserva los archivos juntos. Se requiere Windows 10/11 x64 y .NET Desktop Runtime 10 de [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 </details>
 
@@ -42,7 +50,6 @@ Mivu consulta GitHub una vez al día. Pulsa **Sí** para descargar, verificar y 
 
 </details>
 
-**En preparación** — un catálogo de temas dentro de la aplicación para descubrir y añadir preguntas.
 
 ## Importar preguntas
 

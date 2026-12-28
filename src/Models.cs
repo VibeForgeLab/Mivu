@@ -7,12 +7,16 @@ namespace RecallBell;
 public sealed class Question
 {
     public string Text { get; set; } = "";
+    public string? Gloss { get; set; }
+    public string? Picture { get; set; }
+    public string? FlagCode { get; set; }
     public List<string> Options { get; set; } = [];
     public int CorrectIndex { get; set; }
 }
 
 public sealed class Topic
 {
+    public string? CatalogKey { get; set; }
     public Guid Id { get; set; } = Guid.NewGuid();
     public string Name { get; set; } = "";
     public bool Enabled { get; set; } = true;
@@ -21,6 +25,8 @@ public sealed class Topic
 
 public sealed class Settings
 {
+    public bool TrayNoticeShown { get; set; }
+    public bool StarterInitialized { get; set; }
     public bool CheckDaily { get; set; } = true;
     public DateTime LastCheckUtc { get; set; }
     public int IntervalMinutes { get; set; } = 30;
@@ -34,7 +40,8 @@ public sealed class Settings
 
 public static class DataStore
 {
-    public static string Folder => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Mivu");
+    internal static string? TestFolder { get; set; }
+    public static string Folder => TestFolder ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Mivu");
     public static string FilePath => Path.Combine(Folder, "data.json");
     private static string LegacyFilePath => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "RecallBell", "data.json");
 
@@ -43,7 +50,7 @@ public static class DataStore
         try
         {
             if (File.Exists(FilePath)) return JsonSerializer.Deserialize<Settings>(File.ReadAllText(FilePath)) ?? new Settings();
-            if (File.Exists(LegacyFilePath))
+            if (TestFolder is null && File.Exists(LegacyFilePath))
             {
                 var previous = JsonSerializer.Deserialize<Settings>(File.ReadAllText(LegacyFilePath)) ?? new Settings();
                 Save(previous);

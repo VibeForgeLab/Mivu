@@ -45,6 +45,11 @@ public partial class QuestionPopup : Window
         redBg = new SolidColorBrush(ThemeManager.IsDark ? Color.FromRgb(73, 42, 54) : Color.FromRgb(255, 237, 239));
         TopicText.Text = topic.Name;
         QuestionText.Text = question.Text;
+        if (CatalogLibrary.Picture(question) is { } flag)
+        {
+            FlagImage.Source = flag;
+            FlagImage.Visibility = Visibility.Visible;
+        }
         DoneButton.Content = I18n.T("done");
         for (var i = 0; i < question.Options.Count; i++)
         {
@@ -96,6 +101,7 @@ public partial class QuestionPopup : Window
             wrong.BorderBrush = red;
         }
         FeedbackText.Text = index == question.CorrectIndex ? "✦  " + I18n.T("correct") : I18n.T("incorrect");
+        if (question.Gloss is { } gloss) FeedbackText.Text += " · " + gloss;
         FeedbackText.Foreground = index == question.CorrectIndex ? green : red;
         FeedbackText.Visibility = Visibility.Visible;
         if (sounds) AudioFx.Play(index == question.CorrectIndex ? "correct" : "wrong");

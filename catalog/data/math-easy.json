@@ -1,0 +1,9634 @@
+{
+ "Id": "math-easy",
+ "Titles": [
+  "Арифметика и алгебра",
+  "Arithmetic and algebra",
+  "Aritmética y álgebra",
+  "算术与代数",
+  "算数と代数",
+  "Arithmetik und Algebra",
+  "Arithmétique et algèbre",
+  "Aritmética e álgebra"
+ ],
+ "Category": "science",
+ "Level": "easy",
+ "Count": 120,
+ "Questions": [
+  [
+   {
+    "Text": "Вычислите 2 + 2.",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 6 − 2.",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 4 × 2.",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 5 + 2.",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 12 − 2.",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 7 × 2.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 8 + 2.",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 18 − 2.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 10 × 2.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 11 + 2.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 24 − 2.",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 13 × 2.",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 2 + 3.",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 9 − 3.",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 4 × 3.",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 5 + 3.",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 18 − 3.",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 7 × 3.",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 8 + 3.",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 27 − 3.",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 10 × 3.",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 11 + 3.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 36 − 3.",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 13 × 3.",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 2 + 4.",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 12 − 4.",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 4 × 4.",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 5 + 4.",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 24 − 4.",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 7 × 4.",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 8 + 4.",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 36 − 4.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 10 × 4.",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 11 + 4.",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 48 − 4.",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 13 × 4.",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 2 + 5.",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 15 − 5.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 4 × 5.",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 5 + 5.",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 30 − 5.",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 7 × 5.",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 8 + 5.",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 45 − 5.",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 10 × 5.",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 11 + 5.",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 60 − 5.",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 13 × 5.",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 2 + 6.",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 18 − 6.",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 4 × 6.",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 5 + 6.",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 36 − 6.",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 7 × 6.",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 8 + 6.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 54 − 6.",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 10 × 6.",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 11 + 6.",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 72 − 6.",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 13 × 6.",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 2 + 7.",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 21 − 7.",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 4 × 7.",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 5 + 7.",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 42 − 7.",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 7 × 7.",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 8 + 7.",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 63 − 7.",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 10 × 7.",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 11 + 7.",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 84 − 7.",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 13 × 7.",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 2 + 8.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 24 − 8.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 4 × 8.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 5 + 8.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 48 − 8.",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 7 × 8.",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 8 + 8.",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 72 − 8.",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 10 × 8.",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 11 + 8.",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 96 − 8.",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 13 × 8.",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 2 + 9.",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 27 − 9.",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 4 × 9.",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 5 + 9.",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 54 − 9.",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 7 × 9.",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 8 + 9.",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 81 − 9.",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 10 × 9.",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 11 + 9.",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 108 − 9.",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 13 × 9.",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 2 + 10.",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 30 − 10.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 4 × 10.",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 5 + 10.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 60 − 10.",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 7 × 10.",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 8 + 10.",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 90 − 10.",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 10 × 10.",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 11 + 10.",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 120 − 10.",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 13 × 10.",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 2 + 11.",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 33 − 11.",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 4 × 11.",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 5 + 11.",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 66 − 11.",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Вычислите 7 × 11.",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Вычислите 8 + 11.",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 99 − 11.",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 10 × 11.",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 11 + 11.",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Вычислите 132 − 11.",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Вычислите 13 × 11.",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Calculate 2 + 2.",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 6 − 2.",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 4 × 2.",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 5 + 2.",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 12 − 2.",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 7 × 2.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 8 + 2.",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 18 − 2.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 10 × 2.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 11 + 2.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 24 − 2.",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 13 × 2.",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 2 + 3.",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 9 − 3.",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 4 × 3.",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 5 + 3.",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 18 − 3.",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 7 × 3.",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 8 + 3.",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 27 − 3.",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 10 × 3.",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 11 + 3.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 36 − 3.",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 13 × 3.",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 2 + 4.",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 12 − 4.",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 4 × 4.",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 5 + 4.",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 24 − 4.",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 7 × 4.",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 8 + 4.",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 36 − 4.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 10 × 4.",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 11 + 4.",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 48 − 4.",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 13 × 4.",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 2 + 5.",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 15 − 5.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 4 × 5.",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 5 + 5.",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 30 − 5.",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 7 × 5.",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 8 + 5.",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 45 − 5.",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 10 × 5.",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 11 + 5.",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 60 − 5.",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 13 × 5.",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 2 + 6.",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 18 − 6.",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 4 × 6.",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 5 + 6.",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 36 − 6.",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 7 × 6.",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 8 + 6.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 54 − 6.",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 10 × 6.",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 11 + 6.",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 72 − 6.",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 13 × 6.",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 2 + 7.",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 21 − 7.",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 4 × 7.",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 5 + 7.",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 42 − 7.",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 7 × 7.",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 8 + 7.",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 63 − 7.",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 10 × 7.",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 11 + 7.",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 84 − 7.",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 13 × 7.",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 2 + 8.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 24 − 8.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 4 × 8.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 5 + 8.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 48 − 8.",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 7 × 8.",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 8 + 8.",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 72 − 8.",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 10 × 8.",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 11 + 8.",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 96 − 8.",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 13 × 8.",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 2 + 9.",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 27 − 9.",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 4 × 9.",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 5 + 9.",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 54 − 9.",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 7 × 9.",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 8 + 9.",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 81 − 9.",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 10 × 9.",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 11 + 9.",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 108 − 9.",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 13 × 9.",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 2 + 10.",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 30 − 10.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 4 × 10.",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 5 + 10.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 60 − 10.",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 7 × 10.",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 8 + 10.",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 90 − 10.",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 10 × 10.",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 11 + 10.",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 120 − 10.",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 13 × 10.",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 2 + 11.",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 33 − 11.",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 4 × 11.",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 5 + 11.",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 66 − 11.",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calculate 7 × 11.",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calculate 8 + 11.",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 99 − 11.",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 10 × 11.",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 11 + 11.",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calculate 132 − 11.",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calculate 13 × 11.",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Calcula 2 + 2.",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 6 − 2.",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 4 × 2.",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 5 + 2.",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 12 − 2.",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 7 × 2.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 8 + 2.",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 18 − 2.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 10 × 2.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 11 + 2.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 24 − 2.",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 13 × 2.",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 2 + 3.",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 9 − 3.",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 4 × 3.",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 5 + 3.",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 18 − 3.",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 7 × 3.",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 8 + 3.",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 27 − 3.",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 10 × 3.",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 11 + 3.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 36 − 3.",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 13 × 3.",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 2 + 4.",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 12 − 4.",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 4 × 4.",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 5 + 4.",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 24 − 4.",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 7 × 4.",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 8 + 4.",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 36 − 4.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 10 × 4.",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 11 + 4.",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 48 − 4.",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 13 × 4.",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 2 + 5.",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 15 − 5.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 4 × 5.",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 5 + 5.",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 30 − 5.",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 7 × 5.",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 8 + 5.",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 45 − 5.",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 10 × 5.",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 11 + 5.",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 60 − 5.",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 13 × 5.",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 2 + 6.",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 18 − 6.",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 4 × 6.",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 5 + 6.",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 36 − 6.",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 7 × 6.",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 8 + 6.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 54 − 6.",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 10 × 6.",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 11 + 6.",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 72 − 6.",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 13 × 6.",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 2 + 7.",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 21 − 7.",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 4 × 7.",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 5 + 7.",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 42 − 7.",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 7 × 7.",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 8 + 7.",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 63 − 7.",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 10 × 7.",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 11 + 7.",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 84 − 7.",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 13 × 7.",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 2 + 8.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 24 − 8.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 4 × 8.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 5 + 8.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 48 − 8.",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 7 × 8.",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 8 + 8.",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 72 − 8.",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 10 × 8.",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 11 + 8.",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 96 − 8.",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 13 × 8.",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 2 + 9.",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 27 − 9.",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 4 × 9.",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 5 + 9.",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 54 − 9.",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 7 × 9.",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 8 + 9.",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 81 − 9.",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 10 × 9.",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 11 + 9.",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 108 − 9.",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 13 × 9.",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 2 + 10.",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 30 − 10.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 4 × 10.",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 5 + 10.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 60 − 10.",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 7 × 10.",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 8 + 10.",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 90 − 10.",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 10 × 10.",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 11 + 10.",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 120 − 10.",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 13 × 10.",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 2 + 11.",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 33 − 11.",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 4 × 11.",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 5 + 11.",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 66 − 11.",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcula 7 × 11.",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcula 8 + 11.",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 99 − 11.",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 10 × 11.",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 11 + 11.",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcula 132 − 11.",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcula 13 × 11.",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "计算 2 + 2。",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 6 − 2。",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 4 × 2。",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 5 + 2。",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 12 − 2。",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 7 × 2。",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 8 + 2。",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 18 − 2。",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 10 × 2。",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 11 + 2。",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 24 − 2。",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 13 × 2。",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 2 + 3。",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 9 − 3。",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 4 × 3。",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 5 + 3。",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 18 − 3。",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 7 × 3。",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 8 + 3。",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 27 − 3。",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 10 × 3。",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 11 + 3。",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 36 − 3。",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 13 × 3。",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 2 + 4。",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 12 − 4。",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 4 × 4。",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 5 + 4。",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 24 − 4。",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 7 × 4。",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 8 + 4。",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 36 − 4。",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 10 × 4。",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 11 + 4。",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 48 − 4。",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 13 × 4。",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 2 + 5。",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 15 − 5。",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 4 × 5。",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 5 + 5。",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 30 − 5。",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 7 × 5。",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 8 + 5。",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 45 − 5。",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 10 × 5。",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 11 + 5。",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 60 − 5。",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 13 × 5。",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 2 + 6。",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 18 − 6。",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 4 × 6。",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 5 + 6。",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 36 − 6。",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 7 × 6。",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 8 + 6。",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 54 − 6。",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 10 × 6。",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 11 + 6。",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 72 − 6。",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 13 × 6。",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 2 + 7。",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 21 − 7。",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 4 × 7。",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 5 + 7。",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 42 − 7。",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 7 × 7。",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 8 + 7。",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 63 − 7。",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 10 × 7。",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 11 + 7。",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 84 − 7。",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 13 × 7。",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 2 + 8。",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 24 − 8。",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 4 × 8。",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 5 + 8。",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 48 − 8。",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 7 × 8。",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 8 + 8。",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 72 − 8。",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 10 × 8。",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 11 + 8。",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 96 − 8。",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 13 × 8。",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 2 + 9。",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 27 − 9。",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 4 × 9。",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 5 + 9。",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 54 − 9。",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 7 × 9。",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 8 + 9。",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 81 − 9。",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 10 × 9。",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 11 + 9。",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 108 − 9。",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 13 × 9。",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 2 + 10。",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 30 − 10。",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 4 × 10。",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 5 + 10。",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 60 − 10。",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 7 × 10。",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 8 + 10。",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 90 − 10。",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 10 × 10。",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 11 + 10。",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 120 − 10。",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 13 × 10。",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 2 + 11。",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 33 − 11。",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 4 × 11。",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 5 + 11。",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 66 − 11。",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "计算 7 × 11。",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "计算 8 + 11。",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 99 − 11。",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 10 × 11。",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 11 + 11。",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "计算 132 − 11。",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "计算 13 × 11。",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "2 + 2 を計算してください。",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "6 − 2 を計算してください。",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "4 × 2 を計算してください。",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5 + 2 を計算してください。",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "12 − 2 を計算してください。",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "7 × 2 を計算してください。",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8 + 2 を計算してください。",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "18 − 2 を計算してください。",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "10 × 2 を計算してください。",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "11 + 2 を計算してください。",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "24 − 2 を計算してください。",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "13 × 2 を計算してください。",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "2 + 3 を計算してください。",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "9 − 3 を計算してください。",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "4 × 3 を計算してください。",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5 + 3 を計算してください。",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "18 − 3 を計算してください。",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7 × 3 を計算してください。",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8 + 3 を計算してください。",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "27 − 3 を計算してください。",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10 × 3 を計算してください。",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "11 + 3 を計算してください。",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "36 − 3 を計算してください。",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13 × 3 を計算してください。",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2 + 4 を計算してください。",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "12 − 4 を計算してください。",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4 × 4 を計算してください。",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5 + 4 を計算してください。",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "24 − 4 を計算してください。",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "7 × 4 を計算してください。",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "8 + 4 を計算してください。",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "36 − 4 を計算してください。",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10 × 4 を計算してください。",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "11 + 4 を計算してください。",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "48 − 4 を計算してください。",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "13 × 4 を計算してください。",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2 + 5 を計算してください。",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "15 − 5 を計算してください。",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "4 × 5 を計算してください。",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5 + 5 を計算してください。",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "30 − 5 を計算してください。",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "7 × 5 を計算してください。",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "8 + 5 を計算してください。",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "45 − 5 を計算してください。",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10 × 5 を計算してください。",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "11 + 5 を計算してください。",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "60 − 5 を計算してください。",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "13 × 5 を計算してください。",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2 + 6 を計算してください。",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "18 − 6 を計算してください。",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "4 × 6 を計算してください。",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "5 + 6 を計算してください。",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "36 − 6 を計算してください。",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "7 × 6 を計算してください。",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8 + 6 を計算してください。",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "54 − 6 を計算してください。",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10 × 6 を計算してください。",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "11 + 6 を計算してください。",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "72 − 6 を計算してください。",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13 × 6 を計算してください。",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2 + 7 を計算してください。",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "21 − 7 を計算してください。",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4 × 7 を計算してください。",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "5 + 7 を計算してください。",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "42 − 7 を計算してください。",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "7 × 7 を計算してください。",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8 + 7 を計算してください。",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "63 − 7 を計算してください。",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10 × 7 を計算してください。",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "11 + 7 を計算してください。",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "84 − 7 を計算してください。",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "13 × 7 を計算してください。",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "2 + 8 を計算してください。",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "24 − 8 を計算してください。",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4 × 8 を計算してください。",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5 + 8 を計算してください。",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "48 − 8 を計算してください。",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7 × 8 を計算してください。",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "8 + 8 を計算してください。",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "72 − 8 を計算してください。",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "10 × 8 を計算してください。",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "11 + 8 を計算してください。",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "96 − 8 を計算してください。",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "13 × 8 を計算してください。",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "2 + 9 を計算してください。",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "27 − 9 を計算してください。",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "4 × 9 を計算してください。",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5 + 9 を計算してください。",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "54 − 9 を計算してください。",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "7 × 9 を計算してください。",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "8 + 9 を計算してください。",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "81 − 9 を計算してください。",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10 × 9 を計算してください。",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "11 + 9 を計算してください。",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "108 − 9 を計算してください。",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13 × 9 を計算してください。",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "2 + 10 を計算してください。",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "30 − 10 を計算してください。",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "4 × 10 を計算してください。",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5 + 10 を計算してください。",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "60 − 10 を計算してください。",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7 × 10 を計算してください。",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8 + 10 を計算してください。",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "90 − 10 を計算してください。",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "10 × 10 を計算してください。",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "11 + 10 を計算してください。",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "120 − 10 を計算してください。",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13 × 10 を計算してください。",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "2 + 11 を計算してください。",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "33 − 11 を計算してください。",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4 × 11 を計算してください。",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5 + 11 を計算してください。",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "66 − 11 を計算してください。",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7 × 11 を計算してください。",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "8 + 11 を計算してください。",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "99 − 11 を計算してください。",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "10 × 11 を計算してください。",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "11 + 11 を計算してください。",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "132 − 11 を計算してください。",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "13 × 11 を計算してください。",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Berechne 2 + 2.",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 6 − 2.",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 4 × 2.",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 5 + 2.",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 12 − 2.",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 7 × 2.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 8 + 2.",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 18 − 2.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 10 × 2.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 11 + 2.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 24 − 2.",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 13 × 2.",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 2 + 3.",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 9 − 3.",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 4 × 3.",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 5 + 3.",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 18 − 3.",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 7 × 3.",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 8 + 3.",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 27 − 3.",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 10 × 3.",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 11 + 3.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 36 − 3.",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 13 × 3.",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 2 + 4.",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 12 − 4.",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 4 × 4.",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 5 + 4.",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 24 − 4.",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 7 × 4.",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 8 + 4.",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 36 − 4.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 10 × 4.",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 11 + 4.",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 48 − 4.",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 13 × 4.",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 2 + 5.",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 15 − 5.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 4 × 5.",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 5 + 5.",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 30 − 5.",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 7 × 5.",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 8 + 5.",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 45 − 5.",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 10 × 5.",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 11 + 5.",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 60 − 5.",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 13 × 5.",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 2 + 6.",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 18 − 6.",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 4 × 6.",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 5 + 6.",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 36 − 6.",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 7 × 6.",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 8 + 6.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 54 − 6.",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 10 × 6.",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 11 + 6.",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 72 − 6.",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 13 × 6.",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 2 + 7.",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 21 − 7.",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 4 × 7.",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 5 + 7.",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 42 − 7.",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 7 × 7.",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 8 + 7.",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 63 − 7.",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 10 × 7.",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 11 + 7.",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 84 − 7.",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 13 × 7.",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 2 + 8.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 24 − 8.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 4 × 8.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 5 + 8.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 48 − 8.",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 7 × 8.",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 8 + 8.",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 72 − 8.",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 10 × 8.",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 11 + 8.",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 96 − 8.",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 13 × 8.",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 2 + 9.",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 27 − 9.",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 4 × 9.",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 5 + 9.",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 54 − 9.",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 7 × 9.",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 8 + 9.",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 81 − 9.",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 10 × 9.",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 11 + 9.",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 108 − 9.",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 13 × 9.",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 2 + 10.",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 30 − 10.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 4 × 10.",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 5 + 10.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 60 − 10.",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 7 × 10.",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 8 + 10.",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 90 − 10.",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 10 × 10.",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 11 + 10.",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 120 − 10.",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 13 × 10.",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 2 + 11.",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 33 − 11.",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 4 × 11.",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 5 + 11.",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 66 − 11.",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Berechne 7 × 11.",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Berechne 8 + 11.",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 99 − 11.",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 10 × 11.",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 11 + 11.",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Berechne 132 − 11.",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Berechne 13 × 11.",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Calcule 2 + 2.",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 6 − 2.",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 4 × 2.",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 2.",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 12 − 2.",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 7 × 2.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 2.",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 18 − 2.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 10 × 2.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 11 + 2.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 24 − 2.",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 13 × 2.",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 2 + 3.",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 9 − 3.",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 4 × 3.",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 3.",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 18 − 3.",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 3.",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 3.",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 27 − 3.",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 3.",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 11 + 3.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 36 − 3.",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 3.",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 4.",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 12 − 4.",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 4.",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 4.",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 24 − 4.",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 7 × 4.",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 8 + 4.",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 36 − 4.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 4.",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 11 + 4.",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 48 − 4.",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 13 × 4.",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 5.",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 15 − 5.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 4 × 5.",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 5.",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 30 − 5.",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 7 × 5.",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 8 + 5.",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 45 − 5.",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 5.",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 11 + 5.",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 60 − 5.",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 13 × 5.",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 6.",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 18 − 6.",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 4 × 6.",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 5 + 6.",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 36 − 6.",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 7 × 6.",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 6.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 54 − 6.",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 6.",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 11 + 6.",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 72 − 6.",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 6.",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 7.",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 21 − 7.",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 7.",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 5 + 7.",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 42 − 7.",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 7 × 7.",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 7.",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 63 − 7.",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 7.",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 11 + 7.",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 84 − 7.",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 13 × 7.",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 2 + 8.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 24 − 8.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 8.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 8.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 48 − 8.",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 8.",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 8 + 8.",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 72 − 8.",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 10 × 8.",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 11 + 8.",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 96 − 8.",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 13 × 8.",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 2 + 9.",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 27 − 9.",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 4 × 9.",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 9.",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 54 − 9.",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 7 × 9.",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 8 + 9.",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 81 − 9.",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 9.",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 11 + 9.",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 108 − 9.",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 9.",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 2 + 10.",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 30 − 10.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 4 × 10.",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 10.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 60 − 10.",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 10.",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 10.",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 90 − 10.",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 10 × 10.",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 11 + 10.",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 120 − 10.",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 10.",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 2 + 11.",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 33 − 11.",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 11.",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 11.",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 66 − 11.",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 11.",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 8 + 11.",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 99 − 11.",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 10 × 11.",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 11 + 11.",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 132 − 11.",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 13 × 11.",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Calcule 2 + 2.",
+    "Options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 6 − 2.",
+    "Options": [
+     "6",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 4 × 2.",
+    "Options": [
+     "9",
+     "7",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 2.",
+    "Options": [
+     "9",
+     "7",
+     "6",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 12 − 2.",
+    "Options": [
+     "9",
+     "10",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 7 × 2.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 2.",
+    "Options": [
+     "12",
+     "9",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 18 − 2.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 10 × 2.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 11 + 2.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 24 − 2.",
+    "Options": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 13 × 2.",
+    "Options": [
+     "26",
+     "27",
+     "25",
+     "28"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 2 + 3.",
+    "Options": [
+     "5",
+     "4",
+     "6",
+     "7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 9 − 3.",
+    "Options": [
+     "8",
+     "6",
+     "7",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 4 × 3.",
+    "Options": [
+     "13",
+     "14",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 3.",
+    "Options": [
+     "10",
+     "7",
+     "8",
+     "9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 18 − 3.",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 3.",
+    "Options": [
+     "21",
+     "20",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 3.",
+    "Options": [
+     "10",
+     "13",
+     "11",
+     "12"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 27 − 3.",
+    "Options": [
+     "25",
+     "26",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 3.",
+    "Options": [
+     "29",
+     "30",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 11 + 3.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 36 − 3.",
+    "Options": [
+     "35",
+     "32",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 3.",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "38"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 4.",
+    "Options": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 12 − 4.",
+    "Options": [
+     "9",
+     "7",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 4.",
+    "Options": [
+     "18",
+     "16",
+     "15",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 4.",
+    "Options": [
+     "9",
+     "10",
+     "8",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 24 − 4.",
+    "Options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 7 × 4.",
+    "Options": [
+     "30",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 8 + 4.",
+    "Options": [
+     "13",
+     "12",
+     "14",
+     "11"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 36 − 4.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 4.",
+    "Options": [
+     "41",
+     "39",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 11 + 4.",
+    "Options": [
+     "17",
+     "15",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 48 − 4.",
+    "Options": [
+     "45",
+     "44",
+     "46",
+     "43"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 13 × 4.",
+    "Options": [
+     "54",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 5.",
+    "Options": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 15 − 5.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 4 × 5.",
+    "Options": [
+     "19",
+     "20",
+     "21",
+     "22"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 5.",
+    "Options": [
+     "10",
+     "9",
+     "12",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 30 − 5.",
+    "Options": [
+     "26",
+     "25",
+     "24",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 7 × 5.",
+    "Options": [
+     "34",
+     "35",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 8 + 5.",
+    "Options": [
+     "12",
+     "14",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 45 − 5.",
+    "Options": [
+     "39",
+     "42",
+     "41",
+     "40"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 5.",
+    "Options": [
+     "51",
+     "50",
+     "49",
+     "52"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 11 + 5.",
+    "Options": [
+     "16",
+     "18",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 60 − 5.",
+    "Options": [
+     "54",
+     "57",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 13 × 5.",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 6.",
+    "Options": [
+     "10",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 18 − 6.",
+    "Options": [
+     "14",
+     "11",
+     "13",
+     "12"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 4 × 6.",
+    "Options": [
+     "24",
+     "23",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 5 + 6.",
+    "Options": [
+     "13",
+     "11",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 36 − 6.",
+    "Options": [
+     "32",
+     "31",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 7 × 6.",
+    "Options": [
+     "42",
+     "41",
+     "44",
+     "43"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 6.",
+    "Options": [
+     "14",
+     "13",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 54 − 6.",
+    "Options": [
+     "49",
+     "47",
+     "50",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 6.",
+    "Options": [
+     "62",
+     "59",
+     "61",
+     "60"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 11 + 6.",
+    "Options": [
+     "16",
+     "19",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 72 − 6.",
+    "Options": [
+     "68",
+     "65",
+     "66",
+     "67"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 6.",
+    "Options": [
+     "77",
+     "80",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 2 + 7.",
+    "Options": [
+     "11",
+     "9",
+     "10",
+     "8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 21 − 7.",
+    "Options": [
+     "15",
+     "13",
+     "14",
+     "16"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 7.",
+    "Options": [
+     "30",
+     "27",
+     "28",
+     "29"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 5 + 7.",
+    "Options": [
+     "12",
+     "11",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 42 − 7.",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "37"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 7 × 7.",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 7.",
+    "Options": [
+     "17",
+     "14",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 63 − 7.",
+    "Options": [
+     "55",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 7.",
+    "Options": [
+     "71",
+     "70",
+     "69",
+     "72"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 11 + 7.",
+    "Options": [
+     "19",
+     "17",
+     "20",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 84 − 7.",
+    "Options": [
+     "79",
+     "76",
+     "78",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 13 × 7.",
+    "Options": [
+     "92",
+     "91",
+     "93",
+     "90"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 2 + 8.",
+    "Options": [
+     "11",
+     "12",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 24 − 8.",
+    "Options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 8.",
+    "Options": [
+     "31",
+     "34",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 8.",
+    "Options": [
+     "13",
+     "14",
+     "12",
+     "15"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 48 − 8.",
+    "Options": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 8.",
+    "Options": [
+     "58",
+     "56",
+     "57",
+     "55"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 8 + 8.",
+    "Options": [
+     "15",
+     "18",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 72 − 8.",
+    "Options": [
+     "64",
+     "63",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 10 × 8.",
+    "Options": [
+     "80",
+     "82",
+     "81",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 11 + 8.",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 96 − 8.",
+    "Options": [
+     "88",
+     "87",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 13 × 8.",
+    "Options": [
+     "103",
+     "104",
+     "105",
+     "106"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 2 + 9.",
+    "Options": [
+     "13",
+     "12",
+     "11",
+     "10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 27 − 9.",
+    "Options": [
+     "20",
+     "18",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 4 × 9.",
+    "Options": [
+     "38",
+     "37",
+     "35",
+     "36"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 5 + 9.",
+    "Options": [
+     "16",
+     "14",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 54 − 9.",
+    "Options": [
+     "44",
+     "46",
+     "45",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 7 × 9.",
+    "Options": [
+     "65",
+     "64",
+     "62",
+     "63"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 8 + 9.",
+    "Options": [
+     "19",
+     "17",
+     "16",
+     "18"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 81 − 9.",
+    "Options": [
+     "73",
+     "74",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 10 × 9.",
+    "Options": [
+     "90",
+     "91",
+     "89",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 11 + 9.",
+    "Options": [
+     "20",
+     "21",
+     "19",
+     "22"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 108 − 9.",
+    "Options": [
+     "98",
+     "101",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 9.",
+    "Options": [
+     "116",
+     "117",
+     "119",
+     "118"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 2 + 10.",
+    "Options": [
+     "12",
+     "14",
+     "13",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 30 − 10.",
+    "Options": [
+     "20",
+     "19",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 4 × 10.",
+    "Options": [
+     "41",
+     "40",
+     "42",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 10.",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 60 − 10.",
+    "Options": [
+     "50",
+     "49",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 10.",
+    "Options": [
+     "70",
+     "72",
+     "69",
+     "71"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 8 + 10.",
+    "Options": [
+     "18",
+     "20",
+     "17",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 90 − 10.",
+    "Options": [
+     "81",
+     "80",
+     "79",
+     "82"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 10 × 10.",
+    "Options": [
+     "101",
+     "99",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 11 + 10.",
+    "Options": [
+     "22",
+     "21",
+     "23",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 120 − 10.",
+    "Options": [
+     "109",
+     "111",
+     "110",
+     "112"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 13 × 10.",
+    "Options": [
+     "130",
+     "132",
+     "129",
+     "131"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 2 + 11.",
+    "Options": [
+     "15",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 33 − 11.",
+    "Options": [
+     "24",
+     "23",
+     "22",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 4 × 11.",
+    "Options": [
+     "45",
+     "44",
+     "43",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 5 + 11.",
+    "Options": [
+     "16",
+     "15",
+     "18",
+     "17"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 66 − 11.",
+    "Options": [
+     "55",
+     "56",
+     "54",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Calcule 7 × 11.",
+    "Options": [
+     "79",
+     "78",
+     "76",
+     "77"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Calcule 8 + 11.",
+    "Options": [
+     "21",
+     "19",
+     "18",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 99 − 11.",
+    "Options": [
+     "89",
+     "90",
+     "88",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 10 × 11.",
+    "Options": [
+     "111",
+     "112",
+     "110",
+     "109"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 11 + 11.",
+    "Options": [
+     "24",
+     "21",
+     "22",
+     "23"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Calcule 132 − 11.",
+    "Options": [
+     "120",
+     "121",
+     "123",
+     "122"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Calcule 13 × 11.",
+    "Options": [
+     "145",
+     "144",
+     "143",
+     "142"
+    ],
+    "CorrectIndex": 2
+   }
+  ]
+ ]
+}

@@ -64,7 +64,16 @@ public partial class MainWindow
         ["Загрузка…","Downloading…","Descargando…","正在下载…","ダウンロード中…"],
         ["Проверка…","Checking…","Buscando…","正在检查…","確認中…"]
     ];
-    static string U(int i) => Labels[i][Math.Max(0,Array.IndexOf(I18n.Languages,I18n.Language))];
+    static readonly string[][] MoreLabels = [
+        ["Updates suchen","Täglich prüfen","Mivu ist aktuell.","Update herunterladen und Mivu neu starten?","Update fehlgeschlagen. Versuche es später erneut.","Download…","Überprüfung…"],
+        ["Vérifier les mises à jour","Vérifier chaque jour","Mivu est à jour.","Télécharger la mise à jour et redémarrer Mivu ?","Échec de la mise à jour. Réessayez plus tard.","Téléchargement…","Vérification…"],
+        ["Verificar atualizações","Verificar diariamente","Mivu está atualizado.","Baixar a atualização e reiniciar o Mivu?","Falha na atualização. Tente novamente mais tarde.","Baixando…","Verificando…"]
+    ];
+    static string U(int i)
+    {
+        int lang = Math.Max(0, Array.IndexOf(I18n.Languages, I18n.Language));
+        return lang < 5 ? Labels[i][lang] : MoreLabels[lang-5][i];
+    }
     void InitializeUpdates()
     {
         Daily.IsChecked = data.CheckDaily;

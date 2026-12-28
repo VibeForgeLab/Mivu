@@ -6,8 +6,8 @@ namespace RecallBell;
 public static class I18n
 {
     public static string Language { get; set; } = "ru";
-    public static readonly string[] Languages = ["ru", "en", "es", "zh", "ja"];
-    public static readonly string[] LanguageNames = ["Русский", "English", "Español", "简体中文", "日本語"];
+    public static readonly string[] Languages = ["ru", "en", "es", "zh", "ja", "de", "fr", "pt"];
+    public static readonly string[] LanguageNames = ["Русский", "English", "Español", "简体中文", "日本語", "Deutsch", "Français", "Português"];
     private static readonly Dictionary<string, string[]> Strings = new()
     {
         ["popupSize"] = ["Размер окна вопроса", "Question window size", "Tamaño de la ventana", "问题窗口大小", "問題ウィンドウのサイズ"],
@@ -78,7 +78,8 @@ public static class I18n
     {
         var index = Array.IndexOf(Languages, Language);
         if (index < 0) index = 0;
-        var text = Strings.TryGetValue(key, out var variants) ? variants[index] : key;
+        var text = index >= 5 ? ExtraLanguages.Find(key) : null;
+        text ??= Strings.TryGetValue(key, out var variants) ? variants[index >= variants.Length ? 1 : index] : key;
         return values.Length == 0 ? text : string.Format(text, values);
     }
 }

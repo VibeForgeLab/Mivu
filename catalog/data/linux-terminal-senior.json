@@ -1,0 +1,514 @@
+{
+ "Id": "linux-terminal-senior",
+ "Titles": [
+  "Linux · терминал",
+  "Linux · terminal",
+  "Linux · terminal",
+  "Linux · 终端",
+  "Linux · ターミナル",
+  "Linux · Terminal",
+  "Linux · terminal",
+  "Linux · terminal"
+ ],
+ "Category": "tech",
+ "Level": "senior",
+ "Count": 6,
+ "Questions": [
+  [
+   {
+    "Text": "Какая команда выполняет действие?\nПоказать слушающие TCP-сокеты с числовыми адресами",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nПоказать журнал текущей загрузки systemd",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nПоказать открытые файлы процесса PID",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nОтслеживать системные вызовы процесса PID",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nПроверить состояние активности службы UNIT",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nПоказать смонтированные файловые системы",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Which command performs this task?\nList listening TCP sockets numerically",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nShow the current systemd boot journal",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nList files open by process PID",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which command performs this task?\nTrace system calls of process PID",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nCheck whether a systemd unit is active",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nShow mounted filesystems",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nListar sockets TCP en escucha con direcciones numéricas",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nMostrar el diario del arranque actual de systemd",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nListar archivos abiertos por el proceso PID",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nRastrear llamadas al sistema del proceso PID",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nComprobar si una unidad systemd está activa",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nMostrar sistemas de archivos montados",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "哪个命令执行此操作？\n列出监听中的 TCP 套接字和数字地址",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n显示本次 systemd 启动日志",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n列出 PID 进程打开的文件",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "哪个命令执行此操作？\n跟踪 PID 进程的系统调用",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n检查 systemd 单元是否活跃",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n显示已挂载的文件系统",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "この操作を行うコマンドは？\n待受 TCP ソケットを数値表示",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\n現在の systemd 起動ログを表示",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nPID のプロセスが開いたファイルを表示",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nPID のシステムコールを追跡",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nsystemd ユニットの稼働状態を確認",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nマウント済みファイルシステムを表示",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nLauschende TCP-Sockets numerisch anzeigen",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nJournal des aktuellen systemd-Starts anzeigen",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nGeöffnete Dateien des Prozesses PID anzeigen",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nSystemaufrufe des Prozesses PID verfolgen",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nAktivitätsstatus einer systemd-Unit prüfen",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nEingehängte Dateisysteme anzeigen",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nLister les sockets TCP en écoute en numérique",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nAfficher le journal du démarrage systemd actuel",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nLister les fichiers ouverts par le processus PID",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nTracer les appels système du processus PID",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nVérifier si une unité systemd est active",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nAfficher les systèmes de fichiers montés",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Qual comando executa esta tarefa?\nListar sockets TCP em escuta com endereços numéricos",
+    "Options": [
+     "strace -p PID",
+     "ss -lnt",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nMostrar o journal da inicialização atual do systemd",
+    "Options": [
+     "systemctl is-active UNIT",
+     "journalctl -b",
+     "cat",
+     "tail -f"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nListar arquivos abertos pelo processo PID",
+    "Options": [
+     "journalctl -b",
+     "ss -lnt",
+     "chmod",
+     "lsof -p PID"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nRastrear chamadas de sistema do processo PID",
+    "Options": [
+     "grep",
+     "strace -p PID",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nVerificar se uma unidade systemd está ativa",
+    "Options": [
+     "find",
+     "systemctl is-active UNIT",
+     "ss -lnt",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nMostrar sistemas de arquivos montados",
+    "Options": [
+     "findmnt",
+     "lsof -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ]
+ ]
+}

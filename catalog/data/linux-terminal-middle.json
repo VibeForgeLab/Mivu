@@ -1,0 +1,514 @@
+{
+ "Id": "linux-terminal-middle",
+ "Titles": [
+  "Linux · терминал",
+  "Linux · terminal",
+  "Linux · terminal",
+  "Linux · 终端",
+  "Linux · ターミナル",
+  "Linux · Terminal",
+  "Linux · terminal",
+  "Linux · terminal"
+ ],
+ "Category": "tech",
+ "Level": "middle",
+ "Count": 6,
+ "Questions": [
+  [
+   {
+    "Text": "Какая команда выполняет действие?\nНайти строки по шаблону",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nИзменить права доступа",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nИскать файлы по условиям в дереве каталогов",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nПосчитать символы новой строки",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nСледить за добавлением строк в файл",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nОтсортировать строки по числовому значению",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Which command performs this task?\nFind lines matching a pattern",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nChange permission bits",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nSearch directory trees for matching files",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which command performs this task?\nCount newline characters",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nFollow new lines appended to a file",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nSort lines numerically",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nBuscar líneas que coincidan con un patrón",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nCambiar permisos",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nBuscar archivos por condiciones en un árbol",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nContar caracteres de salto de línea",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nSeguir las líneas añadidas a un archivo",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nOrdenar líneas numéricamente",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "哪个命令执行此操作？\n查找匹配模式的行",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n更改权限位",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n按条件搜索目录树中的文件",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "哪个命令执行此操作？\n统计换行符",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n跟踪文件新增行",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n按数值排序各行",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "この操作を行うコマンドは？\nパターンに一致する行を検索",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nアクセス権を変更",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\n条件でファイルを検索",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "この操作を行うコマンドは？\n改行文字を数える",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nファイルへの追記を監視",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\n数値順に行を並べ替え",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nZeilen nach Muster suchen",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nZugriffsrechte ändern",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nDateien im Verzeichnisbaum suchen",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nZeilenumbrüche zählen",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nNeue Zeilen einer Datei verfolgen",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nZeilen numerisch sortieren",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nChercher les lignes correspondant à un motif",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nModifier les permissions",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nChercher des fichiers selon des critères",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nCompter les caractères de saut de ligne",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nSuivre les lignes ajoutées à un fichier",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nTrier les lignes numériquement",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Qual comando executa esta tarefa?\nBuscar linhas que correspondem a um padrão",
+    "Options": [
+     "strace -p PID",
+     "grep",
+     "mkdir",
+     "cp"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nAlterar permissões",
+    "Options": [
+     "systemctl is-active UNIT",
+     "chmod",
+     "cat",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nBuscar arquivos por critérios na árvore",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "chmod",
+     "find"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nContar caracteres de nova linha",
+    "Options": [
+     "grep",
+     "wc -l",
+     "cp",
+     "find"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nAcompanhar linhas adicionadas a um arquivo",
+    "Options": [
+     "find",
+     "tail -f",
+     "journalctl -b",
+     "cat"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nOrdenar linhas numericamente",
+    "Options": [
+     "sort -n",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ]
+ ]
+}

@@ -1,0 +1,8034 @@
+{
+ "Id": "csharp-middle",
+ "Titles": [
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#"
+ ],
+ "Category": "tech",
+ "Level": "middle",
+ "Count": 100,
+ "Questions": [
+  [
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 2).Sum());",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 3, 3 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 4 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "15",
+     "16",
+     "13",
+     "14"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 5).Count(x => x % 2 == 0));",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 6, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 7).First());",
+    "Options": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 8).Last());",
+    "Options": [
+     "6",
+     "9",
+     "8",
+     "7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 9, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "11",
+     "13",
+     "12",
+     "14"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 10).Take(2).Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 11, 2 }.Contains(11));",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 12).Sum());",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 13, 13 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 14 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "34",
+     "36",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 15).Count(x => x % 2 == 0));",
+    "Options": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 16, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 17).First());",
+    "Options": [
+     "-1",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 18).Last());",
+    "Options": [
+     "17",
+     "16",
+     "18",
+     "19"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 19, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "22",
+     "24",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 20).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 21, 2 }.Contains(21));",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 22).Sum());",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 23, 23 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 24 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "53",
+     "56",
+     "54",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 25).Count(x => x % 2 == 0));",
+    "Options": [
+     "14",
+     "12",
+     "13",
+     "15"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 26, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 27).First());",
+    "Options": [
+     "1",
+     "2",
+     "0",
+     "-1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 28).Last());",
+    "Options": [
+     "26",
+     "27",
+     "29",
+     "28"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 29, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 30).Take(2).Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 31, 2 }.Contains(31));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 32).Sum());",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 33, 33 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 34 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "75",
+     "76",
+     "73",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 35).Count(x => x % 2 == 0));",
+    "Options": [
+     "17",
+     "18",
+     "20",
+     "19"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 36, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 37).First());",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 38).Last());",
+    "Options": [
+     "38",
+     "36",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 39, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "43",
+     "41",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 40).Take(2).Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 41, 2 }.Contains(41));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 42).Sum());",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 43, 43 }.Distinct().Count());",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 44 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "96",
+     "95",
+     "93",
+     "94"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 45).Count(x => x % 2 == 0));",
+    "Options": [
+     "25",
+     "22",
+     "24",
+     "23"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 46, 3 }.Reverse()).Length);",
+    "Options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 47).First());",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 48).Last());",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 49, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "51",
+     "53",
+     "52",
+     "54"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 50).Take(2).Count());",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 51, 2 }.Contains(51));",
+    "Options": [
+     "0",
+     "None",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 52).Sum());",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 53, 53 }.Distinct().Count());",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 54 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "113",
+     "115",
+     "114",
+     "116"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 55).Count(x => x % 2 == 0));",
+    "Options": [
+     "28",
+     "30",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 56, 3 }.Reverse()).Length);",
+    "Options": [
+     "3",
+     "5",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 57).First());",
+    "Options": [
+     "1",
+     "2",
+     "-1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 58).Last());",
+    "Options": [
+     "56",
+     "59",
+     "58",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 59, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "64",
+     "61",
+     "63",
+     "62"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 60).Take(2).Count());",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 61, 2 }.Contains(61));",
+    "Options": [
+     "None",
+     "0",
+     "True",
+     "False"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 62).Sum());",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 63, 63 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 64 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "136",
+     "134",
+     "135"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 65).Count(x => x % 2 == 0));",
+    "Options": [
+     "33",
+     "35",
+     "34",
+     "32"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 66, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 67).First());",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 68).Last());",
+    "Options": [
+     "66",
+     "69",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 69, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "74",
+     "73",
+     "71",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 70).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 71, 2 }.Contains(71));",
+    "Options": [
+     "False",
+     "None",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 72).Sum());",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 73, 73 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 74 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "155",
+     "153",
+     "156",
+     "154"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 75).Count(x => x % 2 == 0));",
+    "Options": [
+     "37",
+     "39",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 76, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 77).First());",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 78).Last());",
+    "Options": [
+     "77",
+     "76",
+     "78",
+     "79"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 79, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "81",
+     "82",
+     "83",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 80).Take(2).Count());",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 81, 2 }.Contains(81));",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 82).Sum());",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 83, 83 }.Distinct().Count());",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 84 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "174",
+     "176",
+     "173",
+     "175"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 85).Count(x => x % 2 == 0));",
+    "Options": [
+     "45",
+     "43",
+     "44",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 86, 3 }.Reverse()).Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 87).First());",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 88).Last());",
+    "Options": [
+     "86",
+     "88",
+     "89",
+     "87"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 89, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "91",
+     "92",
+     "94",
+     "93"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 90).Take(2).Count());",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 91, 2 }.Contains(91));",
+    "Options": [
+     "0",
+     "False",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 92).Sum());",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 1, 1, 93, 93 }.Distinct().Count());",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 94 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "194",
+     "195",
+     "196",
+     "193"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 95).Count(x => x % 2 == 0));",
+    "Options": [
+     "48",
+     "49",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(string.Join(\"\", new[] { 96, 3 }.Reverse()).Length);",
+    "Options": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 97).First());",
+    "Options": [
+     "2",
+     "0",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 98).Last());",
+    "Options": [
+     "97",
+     "96",
+     "98",
+     "99"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 99, 1 }.Select(x => x + 1).Sum());",
+    "Options": [
+     "102",
+     "104",
+     "101",
+     "103"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Enumerable.Range(0, 100).Take(2).Count());",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new[] { 101, 2 }.Contains(101));",
+    "Options": [
+     "None",
+     "True",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RecallBell.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MivuChecks.csproj" />
+  </Folder>
+</Solution>

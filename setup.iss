@@ -1,8 +1,8 @@
-[Setup]
+﻿[Setup]
 AppId=VibeForgeLab.Mivu
 AppName=Mivu
-AppVersion=1.5.0
-VersionInfoVersion=1.5.0.0
+AppVersion=1.6.0
+VersionInfoVersion=1.6.0.0
 AppPublisher=VibeForgeLab
 AppPublisherURL=https://github.com/VibeForgeLab/Mivu
 DefaultDirName={localappdata}\Programs\Mivu
@@ -31,7 +31,7 @@ Name: "japanese"; MessagesFile: "compiler:Languages\Japanese.isl"
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
 [Files]
-Source: "payload\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
+Source: "artifacts\portable\Mivu.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "example.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "LICENSE*"; DestDir: "{app}"; Flags: ignoreversion
 [Icons]

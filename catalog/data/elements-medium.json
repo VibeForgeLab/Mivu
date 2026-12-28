@@ -1,0 +1,6434 @@
+{
+ "Id": "elements-medium",
+ "Titles": [
+  "Химические элементы",
+  "Chemical elements",
+  "Elementos químicos",
+  "化学元素",
+  "元素",
+  "Chemische Elemente",
+  "Éléments chimiques",
+  "Elementos químicos"
+ ],
+ "Category": "science",
+ "Level": "medium",
+ "Count": 80,
+ "Questions": [
+  [
+   {
+    "Text": "Какой элемент обозначается символом Ga?",
+    "Options": [
+     "радий",
+     "менделевий",
+     "натрий",
+     "галлий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Ge?",
+    "Options": [
+     "дармштадтий",
+     "бром",
+     "сурьма",
+     "германий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом As?",
+    "Options": [
+     "иридий",
+     "мышьяк",
+     "медь",
+     "цезий"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Se?",
+    "Options": [
+     "торий",
+     "селен",
+     "коперниций",
+     "криптон"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Br?",
+    "Options": [
+     "селен",
+     "калий",
+     "бром",
+     "молибден"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Kr?",
+    "Options": [
+     "прометий",
+     "кюрий",
+     "криптон",
+     "торий"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Rb?",
+    "Options": [
+     "алюминий",
+     "кобальт",
+     "бром",
+     "рубидий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Sr?",
+    "Options": [
+     "скандий",
+     "стронций",
+     "ливерморий",
+     "вольфрам"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Y?",
+    "Options": [
+     "иттрий",
+     "тантал",
+     "германий",
+     "хром"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Какой элемент обозначается символом Zr?",
+    "Options": [
+     "торий",
+     "цирконий",
+     "гафний",
+     "иридий"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Nb?",
+    "Options": [
+     "висмут",
+     "ниобий",
+     "ртуть",
+     "гадолиний"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Mo?",
+    "Options": [
+     "нихоний",
+     "иттербий",
+     "полоний",
+     "молибден"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Tc?",
+    "Options": [
+     "московий",
+     "дармштадтий",
+     "ртуть",
+     "технеций"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Ru?",
+    "Options": [
+     "криптон",
+     "рутений",
+     "дубний",
+     "лантан"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Rh?",
+    "Options": [
+     "родий",
+     "хлор",
+     "вольфрам",
+     "празеодим"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Какой элемент обозначается символом Pd?",
+    "Options": [
+     "никель",
+     "барий",
+     "фермий",
+     "палладий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Ag?",
+    "Options": [
+     "натрий",
+     "америций",
+     "серебро",
+     "нобелий"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Cd?",
+    "Options": [
+     "рентгений",
+     "вольфрам",
+     "кадмий",
+     "литий"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом In?",
+    "Options": [
+     "лантан",
+     "железо",
+     "хлор",
+     "индий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Sn?",
+    "Options": [
+     "олово",
+     "осмий",
+     "бериллий",
+     "калифорний"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Какой элемент обозначается символом Sb?",
+    "Options": [
+     "палладий",
+     "сурьма",
+     "кюрий",
+     "железо"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Te?",
+    "Options": [
+     "протактиний",
+     "железо",
+     "теллур",
+     "бериллий"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом I?",
+    "Options": [
+     "иод",
+     "франций",
+     "медь",
+     "водород"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Какой элемент обозначается символом Xe?",
+    "Options": [
+     "ксенон",
+     "кальций",
+     "теллур",
+     "осмий"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Какой элемент обозначается символом Cs?",
+    "Options": [
+     "тербий",
+     "астат",
+     "америций",
+     "цезий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Ba?",
+    "Options": [
+     "свинец",
+     "кислород",
+     "сера",
+     "барий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом La?",
+    "Options": [
+     "олово",
+     "неодим",
+     "сера",
+     "лантан"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Ce?",
+    "Options": [
+     "галлий",
+     "мейтнерий",
+     "церий",
+     "сера"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Pr?",
+    "Options": [
+     "мейтнерий",
+     "бор",
+     "празеодим",
+     "эрбий"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Nd?",
+    "Options": [
+     "алюминий",
+     "неодим",
+     "иттербий",
+     "ртуть"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Pm?",
+    "Options": [
+     "рентгений",
+     "празеодим",
+     "прометий",
+     "криптон"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Sm?",
+    "Options": [
+     "оганесон",
+     "нептуний",
+     "самарий",
+     "лантан"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Eu?",
+    "Options": [
+     "европий",
+     "висмут",
+     "рентгений",
+     "коперниций"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Какой элемент обозначается символом Gd?",
+    "Options": [
+     "азот",
+     "скандий",
+     "гадолиний",
+     "тербий"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Какой элемент обозначается символом Tb?",
+    "Options": [
+     "тербий",
+     "бериллий",
+     "стронций",
+     "эйнштейний"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Какой элемент обозначается символом Dy?",
+    "Options": [
+     "сиборгий",
+     "рентгений",
+     "ливерморий",
+     "диспрозий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Ho?",
+    "Options": [
+     "азот",
+     "вольфрам",
+     "осмий",
+     "гольмий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Er?",
+    "Options": [
+     "иод",
+     "эрбий",
+     "сиборгий",
+     "кальций"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какой элемент обозначается символом Tm?",
+    "Options": [
+     "мышьяк",
+     "рутений",
+     "астат",
+     "тулий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какой элемент обозначается символом Yb?",
+    "Options": [
+     "медь",
+     "америций",
+     "марганец",
+     "иттербий"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента галлий?",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента германий?",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента мышьяк?",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента селен?",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента бром?",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента криптон?",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента рубидий?",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента стронций?",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента иттрий?",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Каков атомный номер элемента цирконий?",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента ниобий?",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента молибден?",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента технеций?",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента рутений?",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента родий?",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Каков атомный номер элемента палладий?",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента серебро?",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента кадмий?",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента индий?",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента олово?",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Каков атомный номер элемента сурьма?",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента теллур?",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента иод?",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Каков атомный номер элемента ксенон?",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Каков атомный номер элемента цезий?",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента барий?",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента лантан?",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента церий?",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента празеодим?",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента неодим?",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента прометий?",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента самарий?",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента европий?",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Каков атомный номер элемента гадолиний?",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Каков атомный номер элемента тербий?",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Каков атомный номер элемента диспрозий?",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента гольмий?",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента эрбий?",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Каков атомный номер элемента тулий?",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Каков атомный номер элемента иттербий?",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ],
+  [
+   {
+    "Text": "Which element has the symbol Ga?",
+    "Options": [
+     "radium",
+     "mendelevium",
+     "sodium",
+     "gallium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Ge?",
+    "Options": [
+     "darmstadtium",
+     "bromine",
+     "antimony",
+     "germanium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol As?",
+    "Options": [
+     "iridium",
+     "arsenic",
+     "copper",
+     "caesium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Se?",
+    "Options": [
+     "thorium",
+     "selenium",
+     "copernicium",
+     "krypton"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Br?",
+    "Options": [
+     "selenium",
+     "potassium",
+     "bromine",
+     "molybdenum"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Kr?",
+    "Options": [
+     "promethium",
+     "curium",
+     "krypton",
+     "thorium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Rb?",
+    "Options": [
+     "aluminium",
+     "cobalt",
+     "bromine",
+     "rubidium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Sr?",
+    "Options": [
+     "scandium",
+     "strontium",
+     "livermorium",
+     "tungsten"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Y?",
+    "Options": [
+     "yttrium",
+     "tantalum",
+     "germanium",
+     "chromium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Which element has the symbol Zr?",
+    "Options": [
+     "thorium",
+     "zirconium",
+     "hafnium",
+     "iridium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Nb?",
+    "Options": [
+     "bismuth",
+     "niobium",
+     "mercury",
+     "gadolinium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Mo?",
+    "Options": [
+     "nihonium",
+     "ytterbium",
+     "polonium",
+     "molybdenum"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Tc?",
+    "Options": [
+     "moscovium",
+     "darmstadtium",
+     "mercury",
+     "technetium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Ru?",
+    "Options": [
+     "krypton",
+     "ruthenium",
+     "dubnium",
+     "lanthanum"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Rh?",
+    "Options": [
+     "rhodium",
+     "chlorine",
+     "tungsten",
+     "praseodymium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Which element has the symbol Pd?",
+    "Options": [
+     "nickel",
+     "barium",
+     "fermium",
+     "palladium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Ag?",
+    "Options": [
+     "sodium",
+     "americium",
+     "silver",
+     "nobelium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Cd?",
+    "Options": [
+     "roentgenium",
+     "tungsten",
+     "cadmium",
+     "lithium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol In?",
+    "Options": [
+     "lanthanum",
+     "iron",
+     "chlorine",
+     "indium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Sn?",
+    "Options": [
+     "tin",
+     "osmium",
+     "beryllium",
+     "californium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Which element has the symbol Sb?",
+    "Options": [
+     "palladium",
+     "antimony",
+     "curium",
+     "iron"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Te?",
+    "Options": [
+     "protactinium",
+     "iron",
+     "tellurium",
+     "beryllium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol I?",
+    "Options": [
+     "iodine",
+     "francium",
+     "copper",
+     "hydrogen"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Which element has the symbol Xe?",
+    "Options": [
+     "xenon",
+     "calcium",
+     "tellurium",
+     "osmium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Which element has the symbol Cs?",
+    "Options": [
+     "terbium",
+     "astatine",
+     "americium",
+     "caesium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Ba?",
+    "Options": [
+     "lead",
+     "oxygen",
+     "sulfur",
+     "barium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol La?",
+    "Options": [
+     "tin",
+     "neodymium",
+     "sulfur",
+     "lanthanum"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Ce?",
+    "Options": [
+     "gallium",
+     "meitnerium",
+     "cerium",
+     "sulfur"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Pr?",
+    "Options": [
+     "meitnerium",
+     "boron",
+     "praseodymium",
+     "erbium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Nd?",
+    "Options": [
+     "aluminium",
+     "neodymium",
+     "ytterbium",
+     "mercury"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Pm?",
+    "Options": [
+     "roentgenium",
+     "praseodymium",
+     "promethium",
+     "krypton"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Sm?",
+    "Options": [
+     "oganesson",
+     "neptunium",
+     "samarium",
+     "lanthanum"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Eu?",
+    "Options": [
+     "europium",
+     "bismuth",
+     "roentgenium",
+     "copernicium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Which element has the symbol Gd?",
+    "Options": [
+     "nitrogen",
+     "scandium",
+     "gadolinium",
+     "terbium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Which element has the symbol Tb?",
+    "Options": [
+     "terbium",
+     "beryllium",
+     "strontium",
+     "einsteinium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Which element has the symbol Dy?",
+    "Options": [
+     "seaborgium",
+     "roentgenium",
+     "livermorium",
+     "dysprosium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Ho?",
+    "Options": [
+     "nitrogen",
+     "tungsten",
+     "osmium",
+     "holmium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Er?",
+    "Options": [
+     "iodine",
+     "erbium",
+     "seaborgium",
+     "calcium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which element has the symbol Tm?",
+    "Options": [
+     "arsenic",
+     "ruthenium",
+     "astatine",
+     "thulium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which element has the symbol Yb?",
+    "Options": [
+     "copper",
+     "americium",
+     "manganese",
+     "ytterbium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of gallium?",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of germanium?",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of arsenic?",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of selenium?",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of bromine?",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of krypton?",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of rubidium?",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of strontium?",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of yttrium?",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What is the atomic number of zirconium?",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of niobium?",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of molybdenum?",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of technetium?",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of ruthenium?",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of rhodium?",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What is the atomic number of palladium?",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of silver?",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of cadmium?",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of indium?",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of tin?",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What is the atomic number of antimony?",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of tellurium?",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of iodine?",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What is the atomic number of xenon?",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What is the atomic number of caesium?",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of barium?",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of lanthanum?",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of cerium?",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of praseodymium?",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of neodymium?",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of promethium?",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of samarium?",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of europium?",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What is the atomic number of gadolinium?",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What is the atomic number of terbium?",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What is the atomic number of dysprosium?",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of holmium?",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of erbium?",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What is the atomic number of thulium?",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What is the atomic number of ytterbium?",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué elemento tiene el símbolo Ga?",
+    "Options": [
+     "radio",
+     "mendelevio",
+     "sodio",
+     "galio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Ge?",
+    "Options": [
+     "darmstatio",
+     "bromo",
+     "antimonio",
+     "germanio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo As?",
+    "Options": [
+     "iridio",
+     "arsénico",
+     "cobre",
+     "cesio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Se?",
+    "Options": [
+     "torio",
+     "selenio",
+     "copernicio",
+     "kriptón"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Br?",
+    "Options": [
+     "selenio",
+     "potasio",
+     "bromo",
+     "molibdeno"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Kr?",
+    "Options": [
+     "prometio",
+     "curio",
+     "kriptón",
+     "torio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Rb?",
+    "Options": [
+     "aluminio",
+     "cobalto",
+     "bromo",
+     "rubidio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Sr?",
+    "Options": [
+     "escandio",
+     "estroncio",
+     "livermorio",
+     "wolframio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Y?",
+    "Options": [
+     "itrio",
+     "tántalo",
+     "germanio",
+     "cromo"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Zr?",
+    "Options": [
+     "torio",
+     "circonio",
+     "hafnio",
+     "iridio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Nb?",
+    "Options": [
+     "bismuto",
+     "niobio",
+     "mercurio",
+     "gadolinio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Mo?",
+    "Options": [
+     "nihonio",
+     "iterbio",
+     "polonio",
+     "molibdeno"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Tc?",
+    "Options": [
+     "moscovio",
+     "darmstatio",
+     "mercurio",
+     "tecnecio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Ru?",
+    "Options": [
+     "kriptón",
+     "rutenio",
+     "dubnio",
+     "lantano"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Rh?",
+    "Options": [
+     "rodio",
+     "cloro",
+     "wolframio",
+     "praseodimio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Pd?",
+    "Options": [
+     "níquel",
+     "bario",
+     "fermio",
+     "paladio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Ag?",
+    "Options": [
+     "sodio",
+     "americio",
+     "plata",
+     "nobelio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Cd?",
+    "Options": [
+     "roentgenio",
+     "wolframio",
+     "cadmio",
+     "litio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo In?",
+    "Options": [
+     "lantano",
+     "hierro",
+     "cloro",
+     "indio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Sn?",
+    "Options": [
+     "estaño",
+     "osmio",
+     "berilio",
+     "californio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Sb?",
+    "Options": [
+     "paladio",
+     "antimonio",
+     "curio",
+     "hierro"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Te?",
+    "Options": [
+     "protactinio",
+     "hierro",
+     "telurio",
+     "berilio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo I?",
+    "Options": [
+     "yodo",
+     "francio",
+     "cobre",
+     "hidrógeno"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Xe?",
+    "Options": [
+     "xenón",
+     "calcio",
+     "telurio",
+     "osmio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Cs?",
+    "Options": [
+     "terbio",
+     "ástato",
+     "americio",
+     "cesio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Ba?",
+    "Options": [
+     "plomo",
+     "oxígeno",
+     "azufre",
+     "bario"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo La?",
+    "Options": [
+     "estaño",
+     "neodimio",
+     "azufre",
+     "lantano"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Ce?",
+    "Options": [
+     "galio",
+     "meitnerio",
+     "cerio",
+     "azufre"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Pr?",
+    "Options": [
+     "meitnerio",
+     "boro",
+     "praseodimio",
+     "erbio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Nd?",
+    "Options": [
+     "aluminio",
+     "neodimio",
+     "iterbio",
+     "mercurio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Pm?",
+    "Options": [
+     "roentgenio",
+     "praseodimio",
+     "prometio",
+     "kriptón"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Sm?",
+    "Options": [
+     "oganesón",
+     "neptunio",
+     "samario",
+     "lantano"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Eu?",
+    "Options": [
+     "europio",
+     "bismuto",
+     "roentgenio",
+     "copernicio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Gd?",
+    "Options": [
+     "nitrógeno",
+     "escandio",
+     "gadolinio",
+     "terbio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Tb?",
+    "Options": [
+     "terbio",
+     "berilio",
+     "estroncio",
+     "einstenio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Dy?",
+    "Options": [
+     "seaborgio",
+     "roentgenio",
+     "livermorio",
+     "disprosio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Ho?",
+    "Options": [
+     "nitrógeno",
+     "wolframio",
+     "osmio",
+     "holmio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Er?",
+    "Options": [
+     "yodo",
+     "erbio",
+     "seaborgio",
+     "calcio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Tm?",
+    "Options": [
+     "arsénico",
+     "rutenio",
+     "ástato",
+     "tulio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué elemento tiene el símbolo Yb?",
+    "Options": [
+     "cobre",
+     "americio",
+     "manganeso",
+     "iterbio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de galio?",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de germanio?",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de arsénico?",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de selenio?",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de bromo?",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de kriptón?",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de rubidio?",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de estroncio?",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de itrio?",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Cuál es el número atómico de circonio?",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de niobio?",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de molibdeno?",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de tecnecio?",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de rutenio?",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de rodio?",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Cuál es el número atómico de paladio?",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de plata?",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de cadmio?",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de indio?",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de estaño?",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Cuál es el número atómico de antimonio?",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de telurio?",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de yodo?",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Cuál es el número atómico de xenón?",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Cuál es el número atómico de cesio?",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de bario?",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de lantano?",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de cerio?",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de praseodimio?",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de neodimio?",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de prometio?",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de samario?",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de europio?",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Cuál es el número atómico de gadolinio?",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Cuál es el número atómico de terbio?",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Cuál es el número atómico de disprosio?",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de holmio?",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de erbio?",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Cuál es el número atómico de tulio?",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Cuál es el número atómico de iterbio?",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ],
+  [
+   {
+    "Text": "符号 Ga 表示哪种元素？",
+    "Options": [
+     "鐳",
+     "钔",
+     "鈉",
+     "鎵"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Ge 表示哪种元素？",
+    "Options": [
+     "𫟼",
+     "溴",
+     "銻",
+     "锗"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 As 表示哪种元素？",
+    "Options": [
+     "銥",
+     "砷",
+     "銅",
+     "铯"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Se 表示哪种元素？",
+    "Options": [
+     "钍",
+     "硒",
+     "鎶",
+     "氪"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Br 表示哪种元素？",
+    "Options": [
+     "硒",
+     "鉀",
+     "溴",
+     "鉬"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Kr 表示哪种元素？",
+    "Options": [
+     "鉕",
+     "锔",
+     "氪",
+     "钍"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Rb 表示哪种元素？",
+    "Options": [
+     "鋁",
+     "鈷",
+     "溴",
+     "銣"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Sr 表示哪种元素？",
+    "Options": [
+     "鈧",
+     "锶",
+     "鉝",
+     "鎢"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Y 表示哪种元素？",
+    "Options": [
+     "釔",
+     "鉭",
+     "锗",
+     "鉻"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "符号 Zr 表示哪种元素？",
+    "Options": [
+     "钍",
+     "鋯",
+     "鉿",
+     "銥"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Nb 表示哪种元素？",
+    "Options": [
+     "鉍",
+     "铌",
+     "汞",
+     "钆"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Mo 表示哪种元素？",
+    "Options": [
+     "鉨",
+     "鐿",
+     "釙",
+     "鉬"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Tc 表示哪种元素？",
+    "Options": [
+     "鏌",
+     "𫟼",
+     "汞",
+     "鎝"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Ru 表示哪种元素？",
+    "Options": [
+     "氪",
+     "釕",
+     "𨧀",
+     "鑭"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Rh 表示哪种元素？",
+    "Options": [
+     "铑",
+     "氯",
+     "鎢",
+     "镨"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "符号 Pd 表示哪种元素？",
+    "Options": [
+     "鎳",
+     "鋇",
+     "鐨",
+     "钯"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Ag 表示哪种元素？",
+    "Options": [
+     "鈉",
+     "鎇",
+     "銀",
+     "锘"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Cd 表示哪种元素？",
+    "Options": [
+     "錀",
+     "鎢",
+     "鎘",
+     "锂"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 In 表示哪种元素？",
+    "Options": [
+     "鑭",
+     "鐵",
+     "氯",
+     "铟"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Sn 表示哪种元素？",
+    "Options": [
+     "锡",
+     "鋨",
+     "鈹",
+     "锎"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "符号 Sb 表示哪种元素？",
+    "Options": [
+     "钯",
+     "銻",
+     "锔",
+     "鐵"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Te 表示哪种元素？",
+    "Options": [
+     "镤",
+     "鐵",
+     "碲",
+     "鈹"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 I 表示哪种元素？",
+    "Options": [
+     "碘",
+     "钫",
+     "銅",
+     "氢"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "符号 Xe 表示哪种元素？",
+    "Options": [
+     "氙",
+     "鈣",
+     "碲",
+     "鋨"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "符号 Cs 表示哪种元素？",
+    "Options": [
+     "铽",
+     "砹",
+     "鎇",
+     "铯"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Ba 表示哪种元素？",
+    "Options": [
+     "铅",
+     "氧",
+     "硫",
+     "鋇"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 La 表示哪种元素？",
+    "Options": [
+     "锡",
+     "钕",
+     "硫",
+     "鑭"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Ce 表示哪种元素？",
+    "Options": [
+     "鎵",
+     "鿏",
+     "鈰",
+     "硫"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Pr 表示哪种元素？",
+    "Options": [
+     "鿏",
+     "硼",
+     "镨",
+     "鉺"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Nd 表示哪种元素？",
+    "Options": [
+     "鋁",
+     "钕",
+     "鐿",
+     "汞"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Pm 表示哪种元素？",
+    "Options": [
+     "錀",
+     "镨",
+     "鉕",
+     "氪"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Sm 表示哪种元素？",
+    "Options": [
+     "鿫",
+     "錼",
+     "钐",
+     "鑭"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Eu 表示哪种元素？",
+    "Options": [
+     "銪",
+     "鉍",
+     "錀",
+     "鎶"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "符号 Gd 表示哪种元素？",
+    "Options": [
+     "氮",
+     "鈧",
+     "钆",
+     "铽"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "符号 Tb 表示哪种元素？",
+    "Options": [
+     "铽",
+     "鈹",
+     "锶",
+     "鑀"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "符号 Dy 表示哪种元素？",
+    "Options": [
+     "𨭎",
+     "錀",
+     "鉝",
+     "镝"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Ho 表示哪种元素？",
+    "Options": [
+     "氮",
+     "鎢",
+     "鋨",
+     "鈥"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Er 表示哪种元素？",
+    "Options": [
+     "碘",
+     "鉺",
+     "𨭎",
+     "鈣"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "符号 Tm 表示哪种元素？",
+    "Options": [
+     "砷",
+     "釕",
+     "砹",
+     "銩"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "符号 Yb 表示哪种元素？",
+    "Options": [
+     "銅",
+     "鎇",
+     "錳",
+     "鐿"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鎵 的原子序数是多少？",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "锗 的原子序数是多少？",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "砷 的原子序数是多少？",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "硒 的原子序数是多少？",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "溴 的原子序数是多少？",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "氪 的原子序数是多少？",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "銣 的原子序数是多少？",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "锶 的原子序数是多少？",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "釔 的原子序数是多少？",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "鋯 的原子序数是多少？",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "铌 的原子序数是多少？",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "鉬 的原子序数是多少？",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鎝 的原子序数是多少？",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "釕 的原子序数是多少？",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "铑 的原子序数是多少？",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "钯 的原子序数是多少？",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "銀 的原子序数是多少？",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "鎘 的原子序数是多少？",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "铟 的原子序数是多少？",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "锡 的原子序数是多少？",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "銻 的原子序数是多少？",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "碲 的原子序数是多少？",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "碘 的原子序数是多少？",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "氙 的原子序数是多少？",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "铯 的原子序数是多少？",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鋇 的原子序数是多少？",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鑭 的原子序数是多少？",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鈰 的原子序数是多少？",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "镨 的原子序数是多少？",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "钕 的原子序数是多少？",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "鉕 的原子序数是多少？",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "钐 的原子序数是多少？",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "銪 的原子序数是多少？",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "钆 的原子序数是多少？",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "铽 的原子序数是多少？",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "镝 的原子序数是多少？",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鈥 的原子序数是多少？",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鉺 的原子序数是多少？",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "銩 的原子序数是多少？",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "鐿 的原子序数是多少？",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ],
+  [
+   {
+    "Text": "元素記号 Ga は何の元素ですか？",
+    "Options": [
+     "ラジウム",
+     "メンデレビウム",
+     "ナトリウム",
+     "ガリウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Ge は何の元素ですか？",
+    "Options": [
+     "ダームスタチウム",
+     "臭素",
+     "アンチモン",
+     "ゲルマニウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 As は何の元素ですか？",
+    "Options": [
+     "イリジウム",
+     "ヒ素",
+     "銅",
+     "セシウム"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Se は何の元素ですか？",
+    "Options": [
+     "トリウム",
+     "セレン",
+     "コペルニシウム",
+     "クリプトン"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Br は何の元素ですか？",
+    "Options": [
+     "セレン",
+     "カリウム",
+     "臭素",
+     "モリブデン"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Kr は何の元素ですか？",
+    "Options": [
+     "プロメチウム",
+     "キュリウム",
+     "クリプトン",
+     "トリウム"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Rb は何の元素ですか？",
+    "Options": [
+     "アルミニウム",
+     "コバルト",
+     "臭素",
+     "ルビジウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Sr は何の元素ですか？",
+    "Options": [
+     "スカンジウム",
+     "ストロンチウム",
+     "リバモリウム",
+     "タングステン"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Y は何の元素ですか？",
+    "Options": [
+     "イットリウム",
+     "タンタル",
+     "ゲルマニウム",
+     "クロム"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "元素記号 Zr は何の元素ですか？",
+    "Options": [
+     "トリウム",
+     "ジルコニウム",
+     "ハフニウム",
+     "イリジウム"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Nb は何の元素ですか？",
+    "Options": [
+     "ビスマス",
+     "ニオブ",
+     "水銀",
+     "ガドリニウム"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Mo は何の元素ですか？",
+    "Options": [
+     "ニホニウム",
+     "イッテルビウム",
+     "ポロニウム",
+     "モリブデン"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Tc は何の元素ですか？",
+    "Options": [
+     "モスコビウム",
+     "ダームスタチウム",
+     "水銀",
+     "テクネチウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Ru は何の元素ですか？",
+    "Options": [
+     "クリプトン",
+     "ルテニウム",
+     "ドブニウム",
+     "ランタン"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Rh は何の元素ですか？",
+    "Options": [
+     "ロジウム",
+     "塩素",
+     "タングステン",
+     "プラセオジム"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "元素記号 Pd は何の元素ですか？",
+    "Options": [
+     "ニッケル",
+     "バリウム",
+     "フェルミウム",
+     "パラジウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Ag は何の元素ですか？",
+    "Options": [
+     "ナトリウム",
+     "アメリシウム",
+     "銀",
+     "ノーベリウム"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Cd は何の元素ですか？",
+    "Options": [
+     "レントゲニウム",
+     "タングステン",
+     "カドミウム",
+     "リチウム"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 In は何の元素ですか？",
+    "Options": [
+     "ランタン",
+     "鉄",
+     "塩素",
+     "インジウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Sn は何の元素ですか？",
+    "Options": [
+     "スズ",
+     "オスミウム",
+     "ベリリウム",
+     "カリホルニウム"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "元素記号 Sb は何の元素ですか？",
+    "Options": [
+     "パラジウム",
+     "アンチモン",
+     "キュリウム",
+     "鉄"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Te は何の元素ですか？",
+    "Options": [
+     "プロトアクチニウム",
+     "鉄",
+     "テルル",
+     "ベリリウム"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 I は何の元素ですか？",
+    "Options": [
+     "ヨウ素",
+     "フランシウム",
+     "銅",
+     "水素"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "元素記号 Xe は何の元素ですか？",
+    "Options": [
+     "キセノン",
+     "カルシウム",
+     "テルル",
+     "オスミウム"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "元素記号 Cs は何の元素ですか？",
+    "Options": [
+     "テルビウム",
+     "アスタチン",
+     "アメリシウム",
+     "セシウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Ba は何の元素ですか？",
+    "Options": [
+     "鉛",
+     "酸素",
+     "硫黄",
+     "バリウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 La は何の元素ですか？",
+    "Options": [
+     "スズ",
+     "ネオジム",
+     "硫黄",
+     "ランタン"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Ce は何の元素ですか？",
+    "Options": [
+     "ガリウム",
+     "マイトネリウム",
+     "セリウム",
+     "硫黄"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Pr は何の元素ですか？",
+    "Options": [
+     "マイトネリウム",
+     "ホウ素",
+     "プラセオジム",
+     "エルビウム"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Nd は何の元素ですか？",
+    "Options": [
+     "アルミニウム",
+     "ネオジム",
+     "イッテルビウム",
+     "水銀"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Pm は何の元素ですか？",
+    "Options": [
+     "レントゲニウム",
+     "プラセオジム",
+     "プロメチウム",
+     "クリプトン"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Sm は何の元素ですか？",
+    "Options": [
+     "オガネソン",
+     "ネプツニウム",
+     "サマリウム",
+     "ランタン"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Eu は何の元素ですか？",
+    "Options": [
+     "ユウロピウム",
+     "ビスマス",
+     "レントゲニウム",
+     "コペルニシウム"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "元素記号 Gd は何の元素ですか？",
+    "Options": [
+     "窒素",
+     "スカンジウム",
+     "ガドリニウム",
+     "テルビウム"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "元素記号 Tb は何の元素ですか？",
+    "Options": [
+     "テルビウム",
+     "ベリリウム",
+     "ストロンチウム",
+     "アインスタイニウム"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "元素記号 Dy は何の元素ですか？",
+    "Options": [
+     "シーボーギウム",
+     "レントゲニウム",
+     "リバモリウム",
+     "ジスプロシウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Ho は何の元素ですか？",
+    "Options": [
+     "窒素",
+     "タングステン",
+     "オスミウム",
+     "ホルミウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Er は何の元素ですか？",
+    "Options": [
+     "ヨウ素",
+     "エルビウム",
+     "シーボーギウム",
+     "カルシウム"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "元素記号 Tm は何の元素ですか？",
+    "Options": [
+     "ヒ素",
+     "ルテニウム",
+     "アスタチン",
+     "ツリウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "元素記号 Yb は何の元素ですか？",
+    "Options": [
+     "銅",
+     "アメリシウム",
+     "マンガン",
+     "イッテルビウム"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "ガリウム の原子番号は？",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "ゲルマニウム の原子番号は？",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "ヒ素 の原子番号は？",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "セレン の原子番号は？",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "臭素 の原子番号は？",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "クリプトン の原子番号は？",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "ルビジウム の原子番号は？",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "ストロンチウム の原子番号は？",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "イットリウム の原子番号は？",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "ジルコニウム の原子番号は？",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "ニオブ の原子番号は？",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "モリブデン の原子番号は？",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "テクネチウム の原子番号は？",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "ルテニウム の原子番号は？",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "ロジウム の原子番号は？",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "パラジウム の原子番号は？",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "銀 の原子番号は？",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "カドミウム の原子番号は？",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "インジウム の原子番号は？",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "スズ の原子番号は？",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "アンチモン の原子番号は？",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "テルル の原子番号は？",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "ヨウ素 の原子番号は？",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "キセノン の原子番号は？",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "セシウム の原子番号は？",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "バリウム の原子番号は？",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "ランタン の原子番号は？",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "セリウム の原子番号は？",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "プラセオジム の原子番号は？",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "ネオジム の原子番号は？",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "プロメチウム の原子番号は？",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "サマリウム の原子番号は？",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "ユウロピウム の原子番号は？",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "ガドリニウム の原子番号は？",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "テルビウム の原子番号は？",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "ジスプロシウム の原子番号は？",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "ホルミウム の原子番号は？",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "エルビウム の原子番号は？",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "ツリウム の原子番号は？",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "イッテルビウム の原子番号は？",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ],
+  [
+   {
+    "Text": "Welches Element hat das Symbol Ga?",
+    "Options": [
+     "Radium",
+     "Mendelevium",
+     "Natrium",
+     "Gallium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Ge?",
+    "Options": [
+     "Darmstadtium",
+     "Brom",
+     "Antimon",
+     "Germanium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol As?",
+    "Options": [
+     "Iridium",
+     "Arsen",
+     "Kupfer",
+     "Caesium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Se?",
+    "Options": [
+     "Thorium",
+     "Selen",
+     "Copernicium",
+     "Krypton"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Br?",
+    "Options": [
+     "Selen",
+     "Kalium",
+     "Brom",
+     "Molybdän"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Kr?",
+    "Options": [
+     "Promethium",
+     "Curium",
+     "Krypton",
+     "Thorium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Rb?",
+    "Options": [
+     "Aluminium",
+     "Cobalt",
+     "Brom",
+     "Rubidium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Sr?",
+    "Options": [
+     "Scandium",
+     "Strontium",
+     "Livermorium",
+     "Wolfram"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Y?",
+    "Options": [
+     "Yttrium",
+     "Tantal",
+     "Germanium",
+     "Chrom"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welches Element hat das Symbol Zr?",
+    "Options": [
+     "Thorium",
+     "Zirconium",
+     "Hafnium",
+     "Iridium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Nb?",
+    "Options": [
+     "Bismut",
+     "Niob",
+     "Quecksilber",
+     "Gadolinium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Mo?",
+    "Options": [
+     "Nihonium",
+     "Ytterbium",
+     "Polonium",
+     "Molybdän"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Tc?",
+    "Options": [
+     "Moscovium",
+     "Darmstadtium",
+     "Quecksilber",
+     "Technetium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Ru?",
+    "Options": [
+     "Krypton",
+     "Ruthenium",
+     "Dubnium",
+     "Lanthan"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Rh?",
+    "Options": [
+     "Rhodium",
+     "Chlor",
+     "Wolfram",
+     "Praseodym"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welches Element hat das Symbol Pd?",
+    "Options": [
+     "Nickel",
+     "Barium",
+     "Fermium",
+     "Palladium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Ag?",
+    "Options": [
+     "Natrium",
+     "Americium",
+     "Silber",
+     "Nobelium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Cd?",
+    "Options": [
+     "Roentgenium",
+     "Wolfram",
+     "Cadmium",
+     "Lithium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol In?",
+    "Options": [
+     "Lanthan",
+     "Eisen",
+     "Chlor",
+     "Indium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Sn?",
+    "Options": [
+     "Zinn",
+     "Osmium",
+     "Beryllium",
+     "Californium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welches Element hat das Symbol Sb?",
+    "Options": [
+     "Palladium",
+     "Antimon",
+     "Curium",
+     "Eisen"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Te?",
+    "Options": [
+     "Protactinium",
+     "Eisen",
+     "Tellur",
+     "Beryllium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol I?",
+    "Options": [
+     "Iod",
+     "Francium",
+     "Kupfer",
+     "Wasserstoff"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welches Element hat das Symbol Xe?",
+    "Options": [
+     "Xenon",
+     "Calcium",
+     "Tellur",
+     "Osmium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welches Element hat das Symbol Cs?",
+    "Options": [
+     "Terbium",
+     "Astat",
+     "Americium",
+     "Caesium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Ba?",
+    "Options": [
+     "Blei",
+     "Sauerstoff",
+     "Schwefel",
+     "Barium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol La?",
+    "Options": [
+     "Zinn",
+     "Neodym",
+     "Schwefel",
+     "Lanthan"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Ce?",
+    "Options": [
+     "Gallium",
+     "Meitnerium",
+     "Cer",
+     "Schwefel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Pr?",
+    "Options": [
+     "Meitnerium",
+     "Bor",
+     "Praseodym",
+     "Erbium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Nd?",
+    "Options": [
+     "Aluminium",
+     "Neodym",
+     "Ytterbium",
+     "Quecksilber"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Pm?",
+    "Options": [
+     "Roentgenium",
+     "Praseodym",
+     "Promethium",
+     "Krypton"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Sm?",
+    "Options": [
+     "Oganesson",
+     "Neptunium",
+     "Samarium",
+     "Lanthan"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Eu?",
+    "Options": [
+     "Europium",
+     "Bismut",
+     "Roentgenium",
+     "Copernicium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welches Element hat das Symbol Gd?",
+    "Options": [
+     "Stickstoff",
+     "Scandium",
+     "Gadolinium",
+     "Terbium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welches Element hat das Symbol Tb?",
+    "Options": [
+     "Terbium",
+     "Beryllium",
+     "Strontium",
+     "Einsteinium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welches Element hat das Symbol Dy?",
+    "Options": [
+     "Seaborgium",
+     "Roentgenium",
+     "Livermorium",
+     "Dysprosium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Ho?",
+    "Options": [
+     "Stickstoff",
+     "Wolfram",
+     "Osmium",
+     "Holmium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Er?",
+    "Options": [
+     "Iod",
+     "Erbium",
+     "Seaborgium",
+     "Calcium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welches Element hat das Symbol Tm?",
+    "Options": [
+     "Arsen",
+     "Ruthenium",
+     "Astat",
+     "Thulium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welches Element hat das Symbol Yb?",
+    "Options": [
+     "Kupfer",
+     "Americium",
+     "Mangan",
+     "Ytterbium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Gallium?",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Germanium?",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Arsen?",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Selen?",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Brom?",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Krypton?",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Rubidium?",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Strontium?",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Yttrium?",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Zirconium?",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Niob?",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Molybdän?",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Technetium?",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Ruthenium?",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Rhodium?",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Palladium?",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Silber?",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Cadmium?",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Indium?",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Zinn?",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Antimon?",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Tellur?",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Iod?",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Xenon?",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Caesium?",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Barium?",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Lanthan?",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Cer?",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Praseodym?",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Neodym?",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Promethium?",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Samarium?",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Europium?",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Gadolinium?",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Terbium?",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Dysprosium?",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Holmium?",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Erbium?",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Thulium?",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welche Ordnungszahl hat Ytterbium?",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ],
+  [
+   {
+    "Text": "Quel élément a pour symbole Ga ?",
+    "Options": [
+     "radium",
+     "mendélévium",
+     "sodium",
+     "gallium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Ge ?",
+    "Options": [
+     "darmstadtium",
+     "brome",
+     "antimoine",
+     "germanium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole As ?",
+    "Options": [
+     "iridium",
+     "arsenic",
+     "cuivre",
+     "césium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Se ?",
+    "Options": [
+     "thorium",
+     "sélénium",
+     "copernicium",
+     "krypton"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Br ?",
+    "Options": [
+     "sélénium",
+     "potassium",
+     "brome",
+     "molybdène"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Kr ?",
+    "Options": [
+     "prométhium",
+     "curium",
+     "krypton",
+     "thorium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Rb ?",
+    "Options": [
+     "aluminium",
+     "cobalt",
+     "brome",
+     "rubidium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Sr ?",
+    "Options": [
+     "scandium",
+     "strontium",
+     "livermorium",
+     "tungstène"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Y ?",
+    "Options": [
+     "yttrium",
+     "tantale",
+     "germanium",
+     "chrome"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel élément a pour symbole Zr ?",
+    "Options": [
+     "thorium",
+     "zirconium",
+     "hafnium",
+     "iridium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Nb ?",
+    "Options": [
+     "bismuth",
+     "niobium",
+     "mercure",
+     "gadolinium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Mo ?",
+    "Options": [
+     "nihonium",
+     "ytterbium",
+     "polonium",
+     "molybdène"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Tc ?",
+    "Options": [
+     "moscovium",
+     "darmstadtium",
+     "mercure",
+     "technétium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Ru ?",
+    "Options": [
+     "krypton",
+     "ruthénium",
+     "dubnium",
+     "lanthane"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Rh ?",
+    "Options": [
+     "rhodium",
+     "chlore",
+     "tungstène",
+     "praséodyme"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel élément a pour symbole Pd ?",
+    "Options": [
+     "nickel",
+     "baryum",
+     "fermium",
+     "palladium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Ag ?",
+    "Options": [
+     "sodium",
+     "américium",
+     "argent",
+     "nobélium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Cd ?",
+    "Options": [
+     "roentgenium",
+     "tungstène",
+     "cadmium",
+     "lithium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole In ?",
+    "Options": [
+     "lanthane",
+     "fer",
+     "chlore",
+     "indium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Sn ?",
+    "Options": [
+     "étain",
+     "osmium",
+     "béryllium",
+     "californium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel élément a pour symbole Sb ?",
+    "Options": [
+     "palladium",
+     "antimoine",
+     "curium",
+     "fer"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Te ?",
+    "Options": [
+     "protactinium",
+     "fer",
+     "tellure",
+     "béryllium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole I ?",
+    "Options": [
+     "iode",
+     "francium",
+     "cuivre",
+     "hydrogène"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel élément a pour symbole Xe ?",
+    "Options": [
+     "xénon",
+     "calcium",
+     "tellure",
+     "osmium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel élément a pour symbole Cs ?",
+    "Options": [
+     "terbium",
+     "astate",
+     "américium",
+     "césium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Ba ?",
+    "Options": [
+     "plomb",
+     "oxygène",
+     "soufre",
+     "baryum"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole La ?",
+    "Options": [
+     "étain",
+     "néodyme",
+     "soufre",
+     "lanthane"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Ce ?",
+    "Options": [
+     "gallium",
+     "meitnérium",
+     "cérium",
+     "soufre"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Pr ?",
+    "Options": [
+     "meitnérium",
+     "bore",
+     "praséodyme",
+     "erbium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Nd ?",
+    "Options": [
+     "aluminium",
+     "néodyme",
+     "ytterbium",
+     "mercure"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Pm ?",
+    "Options": [
+     "roentgenium",
+     "praséodyme",
+     "prométhium",
+     "krypton"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Sm ?",
+    "Options": [
+     "oganesson",
+     "neptunium",
+     "samarium",
+     "lanthane"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Eu ?",
+    "Options": [
+     "europium",
+     "bismuth",
+     "roentgenium",
+     "copernicium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel élément a pour symbole Gd ?",
+    "Options": [
+     "azote",
+     "scandium",
+     "gadolinium",
+     "terbium"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel élément a pour symbole Tb ?",
+    "Options": [
+     "terbium",
+     "béryllium",
+     "strontium",
+     "einsteinium"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel élément a pour symbole Dy ?",
+    "Options": [
+     "seaborgium",
+     "roentgenium",
+     "livermorium",
+     "dysprosium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Ho ?",
+    "Options": [
+     "azote",
+     "tungstène",
+     "osmium",
+     "holmium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Er ?",
+    "Options": [
+     "iode",
+     "erbium",
+     "seaborgium",
+     "calcium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel élément a pour symbole Tm ?",
+    "Options": [
+     "arsenic",
+     "ruthénium",
+     "astate",
+     "thulium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel élément a pour symbole Yb ?",
+    "Options": [
+     "cuivre",
+     "américium",
+     "manganèse",
+     "ytterbium"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de gallium ?",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de germanium ?",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de arsenic ?",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de sélénium ?",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de brome ?",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de krypton ?",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de rubidium ?",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de strontium ?",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de yttrium ?",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel est le numéro atomique de zirconium ?",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de niobium ?",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de molybdène ?",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de technétium ?",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de ruthénium ?",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de rhodium ?",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel est le numéro atomique de palladium ?",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de argent ?",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de cadmium ?",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de indium ?",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de étain ?",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel est le numéro atomique de antimoine ?",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de tellure ?",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de iode ?",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel est le numéro atomique de xénon ?",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel est le numéro atomique de césium ?",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de baryum ?",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de lanthane ?",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de cérium ?",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de praséodyme ?",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de néodyme ?",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de prométhium ?",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de samarium ?",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de europium ?",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel est le numéro atomique de gadolinium ?",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quel est le numéro atomique de terbium ?",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quel est le numéro atomique de dysprosium ?",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de holmium ?",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de erbium ?",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quel est le numéro atomique de thulium ?",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quel est le numéro atomique de ytterbium ?",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ],
+  [
+   {
+    "Text": "Qual elemento tem o símbolo Ga?",
+    "Options": [
+     "rádio",
+     "mendelévio",
+     "sódio",
+     "gálio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Ge?",
+    "Options": [
+     "darmstácio",
+     "bromo",
+     "antimónio",
+     "germânio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo As?",
+    "Options": [
+     "irídio",
+     "arsénio",
+     "cobre",
+     "césio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Se?",
+    "Options": [
+     "tório",
+     "selénio",
+     "copernício",
+     "crípton"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Br?",
+    "Options": [
+     "selénio",
+     "potássio",
+     "bromo",
+     "molibdénio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Kr?",
+    "Options": [
+     "promécio",
+     "cúrio",
+     "crípton",
+     "tório"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Rb?",
+    "Options": [
+     "alumínio",
+     "cobalto",
+     "bromo",
+     "rubídio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Sr?",
+    "Options": [
+     "escândio",
+     "estrôncio",
+     "livermório",
+     "tungsténio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Y?",
+    "Options": [
+     "ítrio",
+     "tântalo",
+     "germânio",
+     "cromo"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Zr?",
+    "Options": [
+     "tório",
+     "zircónio",
+     "háfnio",
+     "irídio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Nb?",
+    "Options": [
+     "bismuto",
+     "nióbio",
+     "mercúrio",
+     "gadolínio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Mo?",
+    "Options": [
+     "niónio",
+     "itérbio",
+     "polónio",
+     "molibdénio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Tc?",
+    "Options": [
+     "moscóvio",
+     "darmstácio",
+     "mercúrio",
+     "tecnécio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Ru?",
+    "Options": [
+     "crípton",
+     "ruténio",
+     "dúbnio",
+     "lantânio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Rh?",
+    "Options": [
+     "ródio",
+     "cloro",
+     "tungsténio",
+     "praseodímio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Pd?",
+    "Options": [
+     "níquel",
+     "bário",
+     "férmio",
+     "paládio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Ag?",
+    "Options": [
+     "sódio",
+     "amerício",
+     "prata",
+     "nobélio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Cd?",
+    "Options": [
+     "roentgénio",
+     "tungsténio",
+     "cádmio",
+     "lítio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo In?",
+    "Options": [
+     "lantânio",
+     "ferro",
+     "cloro",
+     "índio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Sn?",
+    "Options": [
+     "estanho",
+     "ósmio",
+     "berílio",
+     "califórnio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Sb?",
+    "Options": [
+     "paládio",
+     "antimónio",
+     "cúrio",
+     "ferro"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Te?",
+    "Options": [
+     "protactínio",
+     "ferro",
+     "telúrio",
+     "berílio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo I?",
+    "Options": [
+     "iodo",
+     "frâncio",
+     "cobre",
+     "hidrogénio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Xe?",
+    "Options": [
+     "xenón",
+     "cálcio",
+     "telúrio",
+     "ósmio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Cs?",
+    "Options": [
+     "térbio",
+     "astato",
+     "amerício",
+     "césio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Ba?",
+    "Options": [
+     "chumbo",
+     "oxigénio",
+     "enxofre",
+     "bário"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo La?",
+    "Options": [
+     "estanho",
+     "neodímio",
+     "enxofre",
+     "lantânio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Ce?",
+    "Options": [
+     "gálio",
+     "meitnério",
+     "cério",
+     "enxofre"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Pr?",
+    "Options": [
+     "meitnério",
+     "boro",
+     "praseodímio",
+     "érbio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Nd?",
+    "Options": [
+     "alumínio",
+     "neodímio",
+     "itérbio",
+     "mercúrio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Pm?",
+    "Options": [
+     "roentgénio",
+     "praseodímio",
+     "promécio",
+     "crípton"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Sm?",
+    "Options": [
+     "oganésson",
+     "neptúnio",
+     "samário",
+     "lantânio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Eu?",
+    "Options": [
+     "európio",
+     "bismuto",
+     "roentgénio",
+     "copernício"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Gd?",
+    "Options": [
+     "azoto",
+     "escândio",
+     "gadolínio",
+     "térbio"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Tb?",
+    "Options": [
+     "térbio",
+     "berílio",
+     "estrôncio",
+     "einsténio"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Dy?",
+    "Options": [
+     "seabórgio",
+     "roentgénio",
+     "livermório",
+     "disprósio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Ho?",
+    "Options": [
+     "azoto",
+     "tungsténio",
+     "ósmio",
+     "hólmio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Er?",
+    "Options": [
+     "iodo",
+     "érbio",
+     "seabórgio",
+     "cálcio"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Tm?",
+    "Options": [
+     "arsénio",
+     "ruténio",
+     "astato",
+     "túlio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual elemento tem o símbolo Yb?",
+    "Options": [
+     "cobre",
+     "amerício",
+     "manganês",
+     "itérbio"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de gálio?",
+    "Options": [
+     "30",
+     "32",
+     "29",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de germânio?",
+    "Options": [
+     "30",
+     "31",
+     "33",
+     "32"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de arsénio?",
+    "Options": [
+     "34",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de selénio?",
+    "Options": [
+     "32",
+     "34",
+     "35",
+     "33"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de bromo?",
+    "Options": [
+     "36",
+     "33",
+     "35",
+     "34"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de crípton?",
+    "Options": [
+     "34",
+     "37",
+     "36",
+     "35"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de rubídio?",
+    "Options": [
+     "35",
+     "38",
+     "36",
+     "37"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de estrôncio?",
+    "Options": [
+     "37",
+     "38",
+     "36",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de ítrio?",
+    "Options": [
+     "39",
+     "38",
+     "40",
+     "37"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual é o número atômico de zircónio?",
+    "Options": [
+     "38",
+     "40",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de nióbio?",
+    "Options": [
+     "40",
+     "41",
+     "39",
+     "42"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de molibdénio?",
+    "Options": [
+     "41",
+     "40",
+     "43",
+     "42"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de tecnécio?",
+    "Options": [
+     "42",
+     "44",
+     "41",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de ruténio?",
+    "Options": [
+     "42",
+     "44",
+     "43",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de ródio?",
+    "Options": [
+     "45",
+     "46",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual é o número atômico de paládio?",
+    "Options": [
+     "45",
+     "47",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de prata?",
+    "Options": [
+     "48",
+     "45",
+     "47",
+     "46"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de cádmio?",
+    "Options": [
+     "49",
+     "46",
+     "48",
+     "47"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de índio?",
+    "Options": [
+     "50",
+     "48",
+     "47",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de estanho?",
+    "Options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual é o número atômico de antimónio?",
+    "Options": [
+     "52",
+     "51",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de telúrio?",
+    "Options": [
+     "53",
+     "50",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de iodo?",
+    "Options": [
+     "53",
+     "52",
+     "54",
+     "51"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual é o número atômico de xenón?",
+    "Options": [
+     "54",
+     "53",
+     "55",
+     "52"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual é o número atômico de césio?",
+    "Options": [
+     "53",
+     "54",
+     "56",
+     "55"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de bário?",
+    "Options": [
+     "57",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de lantânio?",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de cério?",
+    "Options": [
+     "59",
+     "57",
+     "58",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de praseodímio?",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de neodímio?",
+    "Options": [
+     "61",
+     "60",
+     "58",
+     "59"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de promécio?",
+    "Options": [
+     "59",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de samário?",
+    "Options": [
+     "63",
+     "61",
+     "62",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de európio?",
+    "Options": [
+     "63",
+     "62",
+     "61",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual é o número atômico de gadolínio?",
+    "Options": [
+     "63",
+     "62",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qual é o número atômico de térbio?",
+    "Options": [
+     "65",
+     "64",
+     "63",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qual é o número atômico de disprósio?",
+    "Options": [
+     "67",
+     "65",
+     "64",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de hólmio?",
+    "Options": [
+     "66",
+     "65",
+     "68",
+     "67"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de érbio?",
+    "Options": [
+     "66",
+     "68",
+     "67",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual é o número atômico de túlio?",
+    "Options": [
+     "67",
+     "68",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual é o número atômico de itérbio?",
+    "Options": [
+     "71",
+     "69",
+     "68",
+     "70"
+    ],
+    "CorrectIndex": 3
+   }
+  ]
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "Id": "linux-terminal-junior",
+ "Titles": [
+  "Linux · терминал",
+  "Linux · terminal",
+  "Linux · terminal",
+  "Linux · 终端",
+  "Linux · ターミナル",
+  "Linux · Terminal",
+  "Linux · terminal",
+  "Linux · terminal"
+ ],
+ "Category": "tech",
+ "Level": "junior",
+ "Count": 6,
+ "Questions": [
+  [
+   {
+    "Text": "Какая команда выполняет действие?\nПоказать текущий каталог",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nПоказать также скрытые файлы",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nСоздать каталог",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nСкопировать файл",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nПереместить или переименовать файл",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Какая команда выполняет действие?\nВывести содержимое файла",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Which command performs this task?\nPrint the current directory",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nList including hidden files",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nCreate a directory",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Which command performs this task?\nCopy a file",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nMove or rename a file",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Which command performs this task?\nPrint a file's contents",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nMostrar el directorio actual",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nListar también archivos ocultos",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nCrear un directorio",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nCopiar un archivo",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nMover o renombrar un archivo",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué comando realiza esta tarea?\nMostrar el contenido de un archivo",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "哪个命令执行此操作？\n显示当前目录",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n列出隐藏文件",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n创建目录",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "哪个命令执行此操作？\n复制文件",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n移动或重命名文件",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "哪个命令执行此操作？\n输出文件内容",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "この操作を行うコマンドは？\n現在のディレクトリを表示",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\n隠しファイルも表示",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nディレクトリを作成",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nファイルをコピー",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nファイルを移動または改名",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "この操作を行うコマンドは？\nファイルの内容を表示",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nAktuelles Verzeichnis anzeigen",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nVersteckte Dateien auflisten",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nVerzeichnis erstellen",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nDatei kopieren",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nDatei verschieben oder umbenennen",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Welcher Befehl führt diese Aufgabe aus?\nDateiinhalt ausgeben",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nAfficher le répertoire courant",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nLister aussi les fichiers cachés",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nCréer un répertoire",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nCopier un fichier",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nDéplacer ou renommer un fichier",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quelle commande effectue cette tâche ?\nAfficher le contenu d'un fichier",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Qual comando executa esta tarefa?\nMostrar o diretório atual",
+    "Options": [
+     "strace -p PID",
+     "pwd",
+     "cp",
+     "mv"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nListar também arquivos ocultos",
+    "Options": [
+     "systemctl is-active UNIT",
+     "ls -a",
+     "grep",
+     "sort -n"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nCriar um diretório",
+    "Options": [
+     "lsof -p PID",
+     "journalctl -b",
+     "find",
+     "mkdir"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nCopiar um arquivo",
+    "Options": [
+     "chmod",
+     "cp",
+     "mv",
+     "wc -l"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nMover ou renomear um arquivo",
+    "Options": [
+     "wc -l",
+     "mv",
+     "journalctl -b",
+     "grep"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qual comando executa esta tarefa?\nExibir o conteúdo de um arquivo",
+    "Options": [
+     "cat",
+     "strace -p PID",
+     "mv",
+     "mkdir"
+    ],
+    "CorrectIndex": 0
+   }
+  ]
+ ]
+}

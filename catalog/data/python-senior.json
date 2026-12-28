@@ -1,0 +1,8034 @@
+{
+ "Id": "python-senior",
+ "Titles": [
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python"
+ ],
+ "Category": "tech",
+ "Level": "senior",
+ "Count": 100,
+ "Questions": [
+  [
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(2))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(3))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(4)]\nprint(fs[0]())",
+    "Options": [
+     "4",
+     "5",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(5)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [6]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(7), 0))",
+    "Options": [
+     "21",
+     "22",
+     "20",
+     "23"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(8))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(9)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(10), 2))))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 11\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(12))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(13))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(14)]\nprint(fs[0]())",
+    "Options": [
+     "13",
+     "15",
+     "14",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(15)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [16]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(17), 0))",
+    "Options": [
+     "135",
+     "138",
+     "136",
+     "137"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(18))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(19)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(20), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 21\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(22))",
+    "Options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(23))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(24)]\nprint(fs[0]())",
+    "Options": [
+     "22",
+     "25",
+     "23",
+     "24"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(25)]\nprint(fs[0]())",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\na = [26]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(27), 0))",
+    "Options": [
+     "352",
+     "353",
+     "351",
+     "350"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(28))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(29)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(30), 2))))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 31\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(32))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(33))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(34)]\nprint(fs[0]())",
+    "Options": [
+     "34",
+     "35",
+     "32",
+     "33"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(35)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [36]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(37), 0))",
+    "Options": [
+     "665",
+     "667",
+     "666",
+     "668"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(38))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "1",
+     "-1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(39)}\nprint(len(d))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(40), 2))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 41\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(42))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(43))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(44)]\nprint(fs[0]())",
+    "Options": [
+     "45",
+     "44",
+     "42",
+     "43"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(45)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\na = [46]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(47), 0))",
+    "Options": [
+     "1081",
+     "1080",
+     "1082",
+     "1083"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(48))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "2",
+     "-1",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(49)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(50), 2))))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 51\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(52))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(53))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(54)]\nprint(fs[0]())",
+    "Options": [
+     "52",
+     "54",
+     "53",
+     "55"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(55)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "-1",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\na = [56]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(57), 0))",
+    "Options": [
+     "1597",
+     "1598",
+     "1595",
+     "1596"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(58))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(59)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(60), 2))))",
+    "Options": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 61\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(62))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(63))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "3",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(64)]\nprint(fs[0]())",
+    "Options": [
+     "62",
+     "65",
+     "63",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(65)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\na = [66]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(67), 0))",
+    "Options": [
+     "2211",
+     "2213",
+     "2212",
+     "2210"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(68))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(69)}\nprint(len(d))",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(70), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 71\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(72))",
+    "Options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(73))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(74)]\nprint(fs[0]())",
+    "Options": [
+     "74",
+     "72",
+     "75",
+     "73"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(75)]\nprint(fs[0]())",
+    "Options": [
+     "-1",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\na = [76]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(77), 0))",
+    "Options": [
+     "2926",
+     "2927",
+     "2928",
+     "2925"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(78))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(79)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(80), 2))))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 81\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(82))",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(83))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(84)]\nprint(fs[0]())",
+    "Options": [
+     "83",
+     "85",
+     "82",
+     "84"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(85)]\nprint(fs[0]())",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "-1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [86]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(87), 0))",
+    "Options": [
+     "3740",
+     "3741",
+     "3743",
+     "3742"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(88))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "-1",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(89)}\nprint(len(d))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(90), 2))))",
+    "Options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 91\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\ndef f(x, seen=[]):\n    seen.append(x)\n    return len(seen)\nf(0)\nprint(f(92))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ng = (x*x for x in range(93))\nnext(g)\nprint(next(g))",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda: x for x in range(94)]\nprint(fs[0]())",
+    "Options": [
+     "93",
+     "94",
+     "95",
+     "92"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfs = [lambda x=x: x for x in range(95)]\nprint(fs[0]())",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "-1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\na = [96]\nb = [a]\na.append(1)\nprint(len(b[0]))",
+    "Options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nfrom functools import reduce\nprint(reduce(lambda a,b: a+b, range(97), 0))",
+    "Options": [
+     "4658",
+     "4656",
+     "4655",
+     "4657"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nit = iter(range(98))\nlist(it)\nprint(len(list(it)))",
+    "Options": [
+     "0",
+     "-1",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nd = {x % 2: x for x in range(99)}\nprint(len(d))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nfrom itertools import islice\nprint(len(list(islice(range(100), 2))))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\ndef f():\n    try:\n        return 101\n    finally:\n        pass\nprint(f())",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ]
+ ]
+}

@@ -1,0 +1,8034 @@
+{
+ "Id": "python-middle",
+ "Titles": [
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python",
+  "Python"
+ ],
+ "Category": "tech",
+ "Level": "middle",
+ "Count": 100,
+ "Questions": [
+  [
+   {
+    "Text": "Что выведет код?\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "What does this code print?\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(2)))",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 4, 4])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [4, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([5], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(6)}[1])",
+    "Options": [
+     "3",
+     "1",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(7) if x % 2 == 0))",
+    "Options": [
+     "12",
+     "13",
+     "11",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(8), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint([9, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(10), default=-1))",
+    "Options": [
+     "9",
+     "11",
+     "8",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(11)) | {0}))",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(12)))",
+    "Options": [
+     "65",
+     "68",
+     "67",
+     "66"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 14, 14])))",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\na = [14, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "14",
+     "16",
+     "15",
+     "13"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([15], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(16)}[1])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(17) if x % 2 == 0))",
+    "Options": [
+     "71",
+     "74",
+     "72",
+     "73"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(18), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint([19, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(20), default=-1))",
+    "Options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(21)) | {0}))",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(22)))",
+    "Options": [
+     "233",
+     "231",
+     "230",
+     "232"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 24, 24])))",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\na = [24, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "23",
+     "26",
+     "24",
+     "25"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([25], start=1))[0][0])",
+    "Options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(26)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(27) if x % 2 == 0))",
+    "Options": [
+     "183",
+     "184",
+     "182",
+     "181"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(28), range(3)))))",
+    "Options": [
+     "2",
+     "3",
+     "5",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint([29, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(30), default=-1))",
+    "Options": [
+     "30",
+     "28",
+     "31",
+     "29"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(31)) | {0}))",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(32)))",
+    "Options": [
+     "497",
+     "496",
+     "495",
+     "498"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 34, 34])))",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\na = [34, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "35",
+     "36",
+     "33",
+     "34"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([35], start=1))[0][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(36)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(37) if x % 2 == 0))",
+    "Options": [
+     "341",
+     "343",
+     "342",
+     "344"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(38), range(3)))))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint([39, 2, 1][::-1][0])",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(40), default=-1))",
+    "Options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(41)) | {0}))",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(42)))",
+    "Options": [
+     "862",
+     "861",
+     "863",
+     "860"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 44, 44])))",
+    "Options": [
+     "4",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [44, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "46",
+     "45",
+     "43",
+     "44"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([45], start=1))[0][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(46)}[1])",
+    "Options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(47) if x % 2 == 0))",
+    "Options": [
+     "552",
+     "551",
+     "553",
+     "554"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(48), range(3)))))",
+    "Options": [
+     "5",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint([49, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(50), default=-1))",
+    "Options": [
+     "48",
+     "50",
+     "49",
+     "51"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(51)) | {0}))",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(52)))",
+    "Options": [
+     "1326",
+     "1328",
+     "1327",
+     "1325"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 54, 54])))",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [54, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "53",
+     "55",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([55], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(56)}[1])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(57) if x % 2 == 0))",
+    "Options": [
+     "813",
+     "814",
+     "811",
+     "812"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(58), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint([59, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(60), default=-1))",
+    "Options": [
+     "58",
+     "61",
+     "59",
+     "60"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(61)) | {0}))",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(62)))",
+    "Options": [
+     "1890",
+     "1891",
+     "1892",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 64, 64])))",
+    "Options": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\na = [64, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "63",
+     "66",
+     "64",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([65], start=1))[0][0])",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(66)}[1])",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(67) if x % 2 == 0))",
+    "Options": [
+     "1122",
+     "1124",
+     "1123",
+     "1121"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(68), range(3)))))",
+    "Options": [
+     "2",
+     "5",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint([69, 2, 1][::-1][0])",
+    "Options": [
+     "3",
+     "2",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(70), default=-1))",
+    "Options": [
+     "70",
+     "69",
+     "71",
+     "68"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(71)) | {0}))",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(72)))",
+    "Options": [
+     "2555",
+     "2558",
+     "2557",
+     "2556"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 74, 74])))",
+    "Options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\na = [74, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "75",
+     "73",
+     "76",
+     "74"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([75], start=1))[0][0])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(76)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(77) if x % 2 == 0))",
+    "Options": [
+     "1482",
+     "1483",
+     "1484",
+     "1481"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(78), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint([79, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(80), default=-1))",
+    "Options": [
+     "81",
+     "78",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(81)) | {0}))",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(82)))",
+    "Options": [
+     "3321",
+     "3320",
+     "3322",
+     "3323"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 84, 84])))",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\na = [84, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "84",
+     "86",
+     "83",
+     "85"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([85], start=1))[0][0])",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(86)}[1])",
+    "Options": [
+     "0",
+     "2",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(87) if x % 2 == 0))",
+    "Options": [
+     "1891",
+     "1892",
+     "1894",
+     "1893"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(88), range(3)))))",
+    "Options": [
+     "2",
+     "4",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint([89, 2, 1][::-1][0])",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(90), default=-1))",
+    "Options": [
+     "91",
+     "90",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(91)) | {0}))",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(range(92)))",
+    "Options": [
+     "4185",
+     "4186",
+     "4188",
+     "4187"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set([1, 1, 94, 94])))",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\na = [94, 3]\nb = a.copy()\nb[0] += 1\nprint(a[0])",
+    "Options": [
+     "94",
+     "95",
+     "96",
+     "93"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(list(enumerate([95], start=1))[0][0])",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint({x: x*x for x in range(96)}[1])",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nprint(sum(x for x in range(97) if x % 2 == 0))",
+    "Options": [
+     "2354",
+     "2352",
+     "2351",
+     "2353"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(list(zip(range(98), range(3)))))",
+    "Options": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint([99, 2, 1][::-1][0])",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nprint(max(range(100), default=-1))",
+    "Options": [
+     "100",
+     "99",
+     "98",
+     "101"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nprint(len(set(range(101)) | {0}))",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ]
+ ]
+}

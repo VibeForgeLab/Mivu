@@ -1,0 +1,2914 @@
+{
+ "Id": "programming-languages",
+ "Titles": [
+  "Создатели языков программирования",
+  "Programming language creators",
+  "Creadores de lenguajes",
+  "编程语言创始者",
+  "プログラミング言語の作者",
+  "Entwickler von Programmiersprachen",
+  "Créateurs de langages",
+  "Criadores de linguagens"
+ ],
+ "Category": "tech",
+ "Level": "general",
+ "Count": 36,
+ "Questions": [
+  [
+   {
+    "Text": "Кто создал язык TeX?",
+    "Options": [
+     "Консорциум Всемирной паутины",
+     "Дональд Эрвин Кнут",
+     "Alludo",
+     "Университет Калифорнии в Сан-Диего"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык XSLT?",
+    "Options": [
+     "Wolfram Research",
+     "Консорциум Всемирной паутины",
+     "Мельбурнский университет",
+     "Лаборатории Белла"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык Guile?",
+    "Options": [
+     "Университет Карнеги — Меллона",
+     "MIT Media Lab",
+     "Мельбурнский университет",
+     "Проект GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык Снобол?",
+    "Options": [
+     "Wolfram Research",
+     "Лаборатории Белла",
+     "Конрад Цузе",
+     "Dassault Systemes SE"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык Bourne shell?",
+    "Options": [
+     "Чалмерский технологический институт",
+     "Стивен Борн",
+     "Кристен Нюгорд",
+     "Стьюарт Фельдман"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык Планкалкюль?",
+    "Options": [
+     "Конрад Цузе",
+     "Чарльз Мур",
+     "Мельбурнский университет",
+     "Проект GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык Limbo?",
+    "Options": [
+     "Билл Джой",
+     "Morgan Stanley",
+     "Borland",
+     "Лаборатории Белла"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык OpenCL?",
+    "Options": [
+     "MIT Media Lab",
+     "Стивен Борн",
+     "Khronos Group",
+     "Сандийские национальные лаборатории"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто создал язык Paradox?",
+    "Options": [
+     "Alludo",
+     "Проект GNU",
+     "Университет Калифорнии в Сан-Диего",
+     "Никлаус Вирт"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык CLISP?",
+    "Options": [
+     "Проект GNU",
+     "Никлаус Вирт",
+     "Ричард Гринблатт",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык Simulink?",
+    "Options": [
+     "Проект GNU",
+     "Macromedia",
+     "Университет Карнеги — Меллона",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык Mathematica?",
+    "Options": [
+     "Wolfram Research",
+     "Кристен Нюгорд",
+     "Macromedia",
+     "Билл Джой"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык Модула-2?",
+    "Options": [
+     "Никлаус Вирт",
+     "Ричард Гринблатт",
+     "Брендан Эйх",
+     "Лаборатории Белла"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык Scilab?",
+    "Options": [
+     "Лаборатории Белла",
+     "Dassault Systemes SE",
+     "Сандийские национальные лаборатории",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык Csh?",
+    "Options": [
+     "Гэри Килдалл",
+     "Дональд Эрвин Кнут",
+     "Borland",
+     "Билл Джой"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык XPath?",
+    "Options": [
+     "Morgan Stanley",
+     "Университет Калифорнии в Сан-Диего",
+     "Консорциум Всемирной паутины",
+     "Гэри Килдалл"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто создал язык Jess?",
+    "Options": [
+     "Сандийские национальные лаборатории",
+     "Лаборатории Белла",
+     "Конрад Цузе",
+     "Проект GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык MacLisp?",
+    "Options": [
+     "Ричард Гринблатт",
+     "Космический центр имени Линдона Джонсона",
+     "Джон Чэмберс",
+     "Borland"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык CMU Common Lisp?",
+    "Options": [
+     "Стивен Борн",
+     "Borland",
+     "Университет Карнеги — Меллона",
+     "Дональд Эрвин Кнут"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто создал язык PL/M?",
+    "Options": [
+     "Borland",
+     "Чарльз Мур",
+     "Лаборатории Белла",
+     "Гэри Килдалл"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык Mercury?",
+    "Options": [
+     "Macromedia",
+     "Мельбурнский университет",
+     "Никлаус Вирт",
+     "Borland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык CLIPS?",
+    "Options": [
+     "Космический центр имени Линдона Джонсона",
+     "Консорциум Всемирной паутины",
+     "Кристен Нюгорд",
+     "Мельбурнский университет"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык Lua?",
+    "Options": [
+     "Университет Калифорнии в Сан-Диего",
+     "Стьюарт Фельдман",
+     "Роберту Иерузалимски",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто создал язык Agda?",
+    "Options": [
+     "Проект GNU",
+     "Morgan Stanley",
+     "Чалмерский технологический институт",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто создал язык Симула?",
+    "Options": [
+     "Ричард Гринблатт",
+     "Кристен Нюгорд",
+     "Сандийские национальные лаборатории",
+     "Консорциум Всемирной паутины"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык ActionScript?",
+    "Options": [
+     "Стивен Борн",
+     "Проект GNU",
+     "Macromedia",
+     "Чалмерский технологический институт"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто создал язык ECMAScript?",
+    "Options": [
+     "Проект GNU",
+     "Брендан Эйх",
+     "Morgan Stanley",
+     "Alludo"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык Форт?",
+    "Options": [
+     "Чарльз Мур",
+     "Стивен Борн",
+     "Консорциум Всемирной паутины",
+     "Проект GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто создал язык UCSD Pascal?",
+    "Options": [
+     "Никлаус Вирт",
+     "Сандийские национальные лаборатории",
+     "Стьюарт Фельдман",
+     "Университет Калифорнии в Сан-Диего"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык A+?",
+    "Options": [
+     "Джон Чэмберс",
+     "Проект GNU",
+     "Macromedia",
+     "Morgan Stanley"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык Скретч?",
+    "Options": [
+     "Чалмерский технологический институт",
+     "MIT Media Lab",
+     "Консорциум Всемирной паутины",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык S?",
+    "Options": [
+     "The MathWorks",
+     "Университет Карнеги — Меллона",
+     "Консорциум Всемирной паутины",
+     "Джон Чэмберс"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык Emacs Lisp?",
+    "Options": [
+     "Лаборатории Белла",
+     "Никлаус Вирт",
+     "Сандийские национальные лаборатории",
+     "Проект GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто создал язык Оберон?",
+    "Options": [
+     "Лаборатории Белла",
+     "Никлаус Вирт",
+     "Брендан Эйх",
+     "Dassault Systemes SE"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык make?",
+    "Options": [
+     "Лаборатории Белла",
+     "Стьюарт Фельдман",
+     "Джон Чэмберс",
+     "Ричард Гринблатт"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто создал язык Turbo Basic?",
+    "Options": [
+     "Гэри Килдалл",
+     "Стивен Борн",
+     "Borland",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Who created TeX?",
+    "Options": [
+     "World Wide Web Consortium",
+     "Donald Knuth",
+     "Corel",
+     "University of California, San Diego"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created XSLT?",
+    "Options": [
+     "Wolfram Research",
+     "World Wide Web Consortium",
+     "University of Melbourne",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created GNU Guile?",
+    "Options": [
+     "Carnegie Mellon University",
+     "MIT Media Lab",
+     "University of Melbourne",
+     "GNU Project"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created SNOBOL?",
+    "Options": [
+     "Wolfram Research",
+     "Bell Labs",
+     "Konrad Zuse",
+     "Dassault Systèmes"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created Bourne shell?",
+    "Options": [
+     "Chalmers University of Technology",
+     "Stephen R. Bourne",
+     "Kristen Nygaard",
+     "Stuart Feldman"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created Plankalkül?",
+    "Options": [
+     "Konrad Zuse",
+     "Charles H. Moore",
+     "University of Melbourne",
+     "GNU Project"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created Limbo?",
+    "Options": [
+     "Bill Joy",
+     "Morgan Stanley",
+     "Borland",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created OpenCL?",
+    "Options": [
+     "MIT Media Lab",
+     "Stephen R. Bourne",
+     "Khronos Group",
+     "Sandia National Laboratories"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who created Paradox?",
+    "Options": [
+     "Corel",
+     "GNU Project",
+     "University of California, San Diego",
+     "Niklaus Wirth"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created CLISP?",
+    "Options": [
+     "GNU Project",
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created Simulink?",
+    "Options": [
+     "GNU Project",
+     "Macromedia",
+     "Carnegie Mellon University",
+     "MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created Mathematica?",
+    "Options": [
+     "Wolfram Research",
+     "Kristen Nygaard",
+     "Macromedia",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created Modula-2?",
+    "Options": [
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Brendan Eich",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created Scilab?",
+    "Options": [
+     "Bell Labs",
+     "Dassault Systèmes",
+     "Sandia National Laboratories",
+     "MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created C shell?",
+    "Options": [
+     "Gary Kildall",
+     "Donald Knuth",
+     "Borland",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created XPath?",
+    "Options": [
+     "Morgan Stanley",
+     "University of California, San Diego",
+     "World Wide Web Consortium",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who created Jess?",
+    "Options": [
+     "Sandia National Laboratories",
+     "Bell Labs",
+     "Konrad Zuse",
+     "GNU Project"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created Maclisp?",
+    "Options": [
+     "Richard Greenblatt",
+     "Lyndon B. Johnson Space Center",
+     "John Chambers",
+     "Borland"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created CMU Common Lisp?",
+    "Options": [
+     "Stephen R. Bourne",
+     "Borland",
+     "Carnegie Mellon University",
+     "Donald Knuth"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who created PL/M?",
+    "Options": [
+     "Borland",
+     "Charles H. Moore",
+     "Bell Labs",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created Mercury?",
+    "Options": [
+     "Macromedia",
+     "University of Melbourne",
+     "Niklaus Wirth",
+     "Borland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created CLIPS?",
+    "Options": [
+     "Lyndon B. Johnson Space Center",
+     "World Wide Web Consortium",
+     "Kristen Nygaard",
+     "University of Melbourne"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created Lua?",
+    "Options": [
+     "University of California, San Diego",
+     "Stuart Feldman",
+     "Roberto Ierusalimschy",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who created Agda?",
+    "Options": [
+     "GNU Project",
+     "Morgan Stanley",
+     "Chalmers University of Technology",
+     "MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who created Simula?",
+    "Options": [
+     "Richard Greenblatt",
+     "Kristen Nygaard",
+     "Sandia National Laboratories",
+     "World Wide Web Consortium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created ActionScript?",
+    "Options": [
+     "Stephen R. Bourne",
+     "GNU Project",
+     "Macromedia",
+     "Chalmers University of Technology"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who created ECMAScript?",
+    "Options": [
+     "GNU Project",
+     "Brendan Eich",
+     "Morgan Stanley",
+     "Corel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created Forth?",
+    "Options": [
+     "Charles H. Moore",
+     "Stephen R. Bourne",
+     "World Wide Web Consortium",
+     "GNU Project"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who created UCSD Pascal?",
+    "Options": [
+     "Niklaus Wirth",
+     "Sandia National Laboratories",
+     "Stuart Feldman",
+     "University of California, San Diego"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created A+?",
+    "Options": [
+     "John Chambers",
+     "GNU Project",
+     "Macromedia",
+     "Morgan Stanley"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created Scratch?",
+    "Options": [
+     "Chalmers University of Technology",
+     "MIT Media Lab",
+     "World Wide Web Consortium",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created S?",
+    "Options": [
+     "MathWorks",
+     "Carnegie Mellon University",
+     "World Wide Web Consortium",
+     "John Chambers"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created Emacs Lisp?",
+    "Options": [
+     "Bell Labs",
+     "Niklaus Wirth",
+     "Sandia National Laboratories",
+     "GNU Project"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who created Oberon?",
+    "Options": [
+     "Bell Labs",
+     "Niklaus Wirth",
+     "Brendan Eich",
+     "Dassault Systèmes"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created make?",
+    "Options": [
+     "Bell Labs",
+     "Stuart Feldman",
+     "John Chambers",
+     "Richard Greenblatt"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who created Turbo Basic?",
+    "Options": [
+     "Gary Kildall",
+     "Stephen R. Bourne",
+     "Borland",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "¿Quién creó TeX?",
+    "Options": [
+     "World Wide Web Consortium",
+     "Donald Knuth",
+     "Corel",
+     "Universidad de California en San Diego"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó Extensible Stylesheet Language Transformations?",
+    "Options": [
+     "Wolfram Research",
+     "World Wide Web Consortium",
+     "Universidad de Melbourne",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó GNU Guile?",
+    "Options": [
+     "Universidad Carnegie Mellon",
+     "MIT Media Lab",
+     "Universidad de Melbourne",
+     "Proyecto GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó Snobol?",
+    "Options": [
+     "Wolfram Research",
+     "Bell Labs",
+     "Konrad Zuse",
+     "Dassault Systèmes"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó Bourne Shell?",
+    "Options": [
+     "Universidad Politécnica de Chalmers",
+     "Stephen Bourne",
+     "Kristen Nygaard",
+     "Stuart Feldman"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó Plankalkül?",
+    "Options": [
+     "Konrad Zuse",
+     "Charles H. Moore",
+     "Universidad de Melbourne",
+     "Proyecto GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó Limbo?",
+    "Options": [
+     "Bill Joy",
+     "Morgan Stanley",
+     "Borland",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó OpenCL?",
+    "Options": [
+     "MIT Media Lab",
+     "Stephen Bourne",
+     "Grupo Khronos",
+     "Laboratorio Nacional Sandia"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién creó Paradox?",
+    "Options": [
+     "Corel",
+     "Proyecto GNU",
+     "Universidad de California en San Diego",
+     "Niklaus Wirth"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó CLISP?",
+    "Options": [
+     "Proyecto GNU",
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó Simulink?",
+    "Options": [
+     "Proyecto GNU",
+     "Macromedia",
+     "Universidad Carnegie Mellon",
+     "MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó Mathematica?",
+    "Options": [
+     "Wolfram Research",
+     "Kristen Nygaard",
+     "Macromedia",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó Modula-2?",
+    "Options": [
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Brendan Eich",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó Scilab?",
+    "Options": [
+     "Bell Labs",
+     "Dassault Systèmes",
+     "Laboratorio Nacional Sandia",
+     "MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó C Shell?",
+    "Options": [
+     "Gary Kildall",
+     "Donald Knuth",
+     "Borland",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó XPath?",
+    "Options": [
+     "Morgan Stanley",
+     "Universidad de California en San Diego",
+     "World Wide Web Consortium",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién creó Jess?",
+    "Options": [
+     "Laboratorio Nacional Sandia",
+     "Bell Labs",
+     "Konrad Zuse",
+     "Proyecto GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó Maclisp?",
+    "Options": [
+     "Richard Greenblatt",
+     "Centro Espacial Lyndon B. Johnson",
+     "John Chambers",
+     "Borland"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó CMU Common Lisp?",
+    "Options": [
+     "Stephen Bourne",
+     "Borland",
+     "Universidad Carnegie Mellon",
+     "Donald Knuth"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién creó PL/M?",
+    "Options": [
+     "Borland",
+     "Charles H. Moore",
+     "Bell Labs",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó Mercury?",
+    "Options": [
+     "Macromedia",
+     "Universidad de Melbourne",
+     "Niklaus Wirth",
+     "Borland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó CLIPS?",
+    "Options": [
+     "Centro Espacial Lyndon B. Johnson",
+     "World Wide Web Consortium",
+     "Kristen Nygaard",
+     "Universidad de Melbourne"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó Lua?",
+    "Options": [
+     "Universidad de California en San Diego",
+     "Stuart Feldman",
+     "Roberto Ierusalimschy",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién creó Agda?",
+    "Options": [
+     "Proyecto GNU",
+     "Morgan Stanley",
+     "Universidad Politécnica de Chalmers",
+     "MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién creó Simula?",
+    "Options": [
+     "Richard Greenblatt",
+     "Kristen Nygaard",
+     "Laboratorio Nacional Sandia",
+     "World Wide Web Consortium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó ActionScript?",
+    "Options": [
+     "Stephen Bourne",
+     "Proyecto GNU",
+     "Macromedia",
+     "Universidad Politécnica de Chalmers"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién creó ECMAScript?",
+    "Options": [
+     "Proyecto GNU",
+     "Brendan Eich",
+     "Morgan Stanley",
+     "Corel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó Forth?",
+    "Options": [
+     "Charles H. Moore",
+     "Stephen Bourne",
+     "World Wide Web Consortium",
+     "Proyecto GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién creó UCSD Pascal?",
+    "Options": [
+     "Niklaus Wirth",
+     "Laboratorio Nacional Sandia",
+     "Stuart Feldman",
+     "Universidad de California en San Diego"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó A+?",
+    "Options": [
+     "John Chambers",
+     "Proyecto GNU",
+     "Macromedia",
+     "Morgan Stanley"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó Scratch?",
+    "Options": [
+     "Universidad Politécnica de Chalmers",
+     "MIT Media Lab",
+     "World Wide Web Consortium",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó S?",
+    "Options": [
+     "MathWorks",
+     "Universidad Carnegie Mellon",
+     "World Wide Web Consortium",
+     "John Chambers"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó Emacs Lisp?",
+    "Options": [
+     "Bell Labs",
+     "Niklaus Wirth",
+     "Laboratorio Nacional Sandia",
+     "Proyecto GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién creó Oberon?",
+    "Options": [
+     "Bell Labs",
+     "Niklaus Wirth",
+     "Brendan Eich",
+     "Dassault Systèmes"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó Make?",
+    "Options": [
+     "Bell Labs",
+     "Stuart Feldman",
+     "John Chambers",
+     "Richard Greenblatt"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién creó Turbo BASIC?",
+    "Options": [
+     "Gary Kildall",
+     "Stephen Bourne",
+     "Borland",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "谁创建了 TeX？",
+    "Options": [
+     "萬維網聯盟",
+     "高德纳",
+     "Corel",
+     "聖地牙哥加利福尼亞大學"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 XSLT？",
+    "Options": [
+     "沃尔夫勒姆研究公司",
+     "萬維網聯盟",
+     "墨尔本大学",
+     "貝爾實驗室"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 GNU Guile？",
+    "Options": [
+     "卡内基梅隆大学",
+     "MIT媒体实验室",
+     "墨尔本大学",
+     "GNU计划"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 SNOBOL？",
+    "Options": [
+     "沃尔夫勒姆研究公司",
+     "貝爾實驗室",
+     "康拉德·楚澤",
+     "达索系统"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 Bourne shell？",
+    "Options": [
+     "查爾摩斯工學院",
+     "史蒂夫·伯恩",
+     "克利斯登·奈加特",
+     "斯圖亞特·費爾德曼"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 Plankalkül？",
+    "Options": [
+     "康拉德·楚澤",
+     "查理斯·摩爾",
+     "墨尔本大学",
+     "GNU计划"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 Limbo？",
+    "Options": [
+     "比尔·乔伊",
+     "摩根士丹利",
+     "Borland",
+     "貝爾實驗室"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 OpenCL？",
+    "Options": [
+     "MIT媒体实验室",
+     "史蒂夫·伯恩",
+     "科纳斯组织",
+     "桑迪亞國家實驗室"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创建了 Paradox (資料庫)？",
+    "Options": [
+     "Corel",
+     "GNU计划",
+     "聖地牙哥加利福尼亞大學",
+     "尼克劳斯·维尔特"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 CLISP？",
+    "Options": [
+     "GNU计划",
+     "尼克劳斯·维尔特",
+     "李察·格連布勒",
+     "沃尔夫勒姆研究公司"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 Simulink？",
+    "Options": [
+     "GNU计划",
+     "Macromedia",
+     "卡内基梅隆大学",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 Mathematica？",
+    "Options": [
+     "沃尔夫勒姆研究公司",
+     "克利斯登·奈加特",
+     "Macromedia",
+     "比尔·乔伊"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 Modula-2？",
+    "Options": [
+     "尼克劳斯·维尔特",
+     "李察·格連布勒",
+     "布蘭登·艾克",
+     "貝爾實驗室"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 Scilab？",
+    "Options": [
+     "貝爾實驗室",
+     "达索系统",
+     "桑迪亞國家實驗室",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 C Shell？",
+    "Options": [
+     "蓋瑞·基爾多",
+     "高德纳",
+     "Borland",
+     "比尔·乔伊"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 XPath？",
+    "Options": [
+     "摩根士丹利",
+     "聖地牙哥加利福尼亞大學",
+     "萬維網聯盟",
+     "蓋瑞·基爾多"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创建了 Jess程序设计语言？",
+    "Options": [
+     "桑迪亞國家實驗室",
+     "貝爾實驗室",
+     "康拉德·楚澤",
+     "GNU计划"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 Maclisp？",
+    "Options": [
+     "李察·格連布勒",
+     "林顿·约翰逊太空中心",
+     "約翰·錢伯斯",
+     "Borland"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 CMU Common Lisp？",
+    "Options": [
+     "史蒂夫·伯恩",
+     "Borland",
+     "卡内基梅隆大学",
+     "高德纳"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创建了 PL/M？",
+    "Options": [
+     "Borland",
+     "查理斯·摩爾",
+     "貝爾實驗室",
+     "蓋瑞·基爾多"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 墨丘利语言？",
+    "Options": [
+     "Macromedia",
+     "墨尔本大学",
+     "尼克劳斯·维尔特",
+     "Borland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 CLIPS？",
+    "Options": [
+     "林顿·约翰逊太空中心",
+     "萬維網聯盟",
+     "克利斯登·奈加特",
+     "墨尔本大学"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 Lua？",
+    "Options": [
+     "聖地牙哥加利福尼亞大學",
+     "斯圖亞特·費爾德曼",
+     "罗伯托·耶鲁萨林斯希",
+     "MIT媒体实验室"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创建了 Agda？",
+    "Options": [
+     "GNU计划",
+     "摩根士丹利",
+     "查爾摩斯工學院",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创建了 Simula？",
+    "Options": [
+     "李察·格連布勒",
+     "克利斯登·奈加特",
+     "桑迪亞國家實驗室",
+     "萬維網聯盟"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 ActionScript？",
+    "Options": [
+     "史蒂夫·伯恩",
+     "GNU计划",
+     "Macromedia",
+     "查爾摩斯工學院"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创建了 ECMAScript？",
+    "Options": [
+     "GNU计划",
+     "布蘭登·艾克",
+     "摩根士丹利",
+     "Corel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 Forth？",
+    "Options": [
+     "查理斯·摩爾",
+     "史蒂夫·伯恩",
+     "萬維網聯盟",
+     "GNU计划"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创建了 UCSD Pascal？",
+    "Options": [
+     "尼克劳斯·维尔特",
+     "桑迪亞國家實驗室",
+     "斯圖亞特·費爾德曼",
+     "聖地牙哥加利福尼亞大學"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 A+？",
+    "Options": [
+     "約翰·錢伯斯",
+     "GNU计划",
+     "Macromedia",
+     "摩根士丹利"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 Scratch？",
+    "Options": [
+     "查爾摩斯工學院",
+     "MIT媒体实验室",
+     "萬維網聯盟",
+     "沃尔夫勒姆研究公司"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 S語言？",
+    "Options": [
+     "The MathWorks",
+     "卡内基梅隆大学",
+     "萬維網聯盟",
+     "約翰·錢伯斯"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 Emacs Lisp？",
+    "Options": [
+     "貝爾實驗室",
+     "尼克劳斯·维尔特",
+     "桑迪亞國家實驗室",
+     "GNU计划"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创建了 Oberon？",
+    "Options": [
+     "貝爾實驗室",
+     "尼克劳斯·维尔特",
+     "布蘭登·艾克",
+     "达索系统"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 Make？",
+    "Options": [
+     "貝爾實驗室",
+     "斯圖亞特·費爾德曼",
+     "約翰·錢伯斯",
+     "李察·格連布勒"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创建了 Turbo BASIC？",
+    "Options": [
+     "蓋瑞·基爾多",
+     "史蒂夫·伯恩",
+     "Borland",
+     "MIT媒体实验室"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "TeX の作者は？",
+    "Options": [
+     "World Wide Web Consortium",
+     "ドナルド・クヌース",
+     "コーレル",
+     "カリフォルニア大学サンディエゴ校"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "拡張可能なスタイルシート言語変換 の作者は？",
+    "Options": [
+     "ウルフラム・リサーチ",
+     "World Wide Web Consortium",
+     "メルボルン大学",
+     "ベル研究所"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "GNU Guile の作者は？",
+    "Options": [
+     "カーネギーメロン大学",
+     "MITメディアラボ",
+     "メルボルン大学",
+     "GNUプロジェクト"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "SNOBOL の作者は？",
+    "Options": [
+     "ウルフラム・リサーチ",
+     "ベル研究所",
+     "コンラート・ツーゼ",
+     "ダッソー・システムズ"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Bourne Shell の作者は？",
+    "Options": [
+     "チャルマース工科大学",
+     "スティーブン・ボーン",
+     "クリステン・ニゴール",
+     "スチュアート・フェルドマン"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "プランカルキュール の作者は？",
+    "Options": [
+     "コンラート・ツーゼ",
+     "チャールズ・ムーア",
+     "メルボルン大学",
+     "GNUプロジェクト"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Limbo の作者は？",
+    "Options": [
+     "ビル・ジョイ",
+     "モルガン・スタンレー",
+     "ボーランド",
+     "ベル研究所"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "OpenCL の作者は？",
+    "Options": [
+     "MITメディアラボ",
+     "スティーブン・ボーン",
+     "クロノス・グループ",
+     "サンディア国立研究所"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Paradox の作者は？",
+    "Options": [
+     "コーレル",
+     "GNUプロジェクト",
+     "カリフォルニア大学サンディエゴ校",
+     "ニクラウス・ヴィルト"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "CLISP の作者は？",
+    "Options": [
+     "GNUプロジェクト",
+     "ニクラウス・ヴィルト",
+     "リチャード・グリーンブラット",
+     "ウルフラム・リサーチ"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Simulink の作者は？",
+    "Options": [
+     "GNUプロジェクト",
+     "マクロメディア",
+     "カーネギーメロン大学",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Mathematica の作者は？",
+    "Options": [
+     "ウルフラム・リサーチ",
+     "クリステン・ニゴール",
+     "マクロメディア",
+     "ビル・ジョイ"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Modula-2 の作者は？",
+    "Options": [
+     "ニクラウス・ヴィルト",
+     "リチャード・グリーンブラット",
+     "ブレンダン・アイク",
+     "ベル研究所"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Scilab の作者は？",
+    "Options": [
+     "ベル研究所",
+     "ダッソー・システムズ",
+     "サンディア国立研究所",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "C Shell の作者は？",
+    "Options": [
+     "ゲイリー・キルドール",
+     "ドナルド・クヌース",
+     "ボーランド",
+     "ビル・ジョイ"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "XML Path Language の作者は？",
+    "Options": [
+     "モルガン・スタンレー",
+     "カリフォルニア大学サンディエゴ校",
+     "World Wide Web Consortium",
+     "ゲイリー・キルドール"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Jess の作者は？",
+    "Options": [
+     "サンディア国立研究所",
+     "ベル研究所",
+     "コンラート・ツーゼ",
+     "GNUプロジェクト"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Maclisp の作者は？",
+    "Options": [
+     "リチャード・グリーンブラット",
+     "ジョンソン宇宙センター",
+     "ジョン・チェンバース (統計学者)",
+     "ボーランド"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "CMU Common Lisp の作者は？",
+    "Options": [
+     "スティーブン・ボーン",
+     "ボーランド",
+     "カーネギーメロン大学",
+     "ドナルド・クヌース"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "PL/M の作者は？",
+    "Options": [
+     "ボーランド",
+     "チャールズ・ムーア",
+     "ベル研究所",
+     "ゲイリー・キルドール"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Mercury の作者は？",
+    "Options": [
+     "マクロメディア",
+     "メルボルン大学",
+     "ニクラウス・ヴィルト",
+     "ボーランド"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "CLIPS の作者は？",
+    "Options": [
+     "ジョンソン宇宙センター",
+     "World Wide Web Consortium",
+     "クリステン・ニゴール",
+     "メルボルン大学"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Lua の作者は？",
+    "Options": [
+     "カリフォルニア大学サンディエゴ校",
+     "スチュアート・フェルドマン",
+     "ロベルト・イエルサリムスキー",
+     "MITメディアラボ"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Agda の作者は？",
+    "Options": [
+     "GNUプロジェクト",
+     "モルガン・スタンレー",
+     "チャルマース工科大学",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Simula の作者は？",
+    "Options": [
+     "リチャード・グリーンブラット",
+     "クリステン・ニゴール",
+     "サンディア国立研究所",
+     "World Wide Web Consortium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "ActionScript の作者は？",
+    "Options": [
+     "スティーブン・ボーン",
+     "GNUプロジェクト",
+     "マクロメディア",
+     "チャルマース工科大学"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "ECMAScript の作者は？",
+    "Options": [
+     "GNUプロジェクト",
+     "ブレンダン・アイク",
+     "モルガン・スタンレー",
+     "コーレル"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Forth の作者は？",
+    "Options": [
+     "チャールズ・ムーア",
+     "スティーブン・ボーン",
+     "World Wide Web Consortium",
+     "GNUプロジェクト"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "UCSD p-System の作者は？",
+    "Options": [
+     "ニクラウス・ヴィルト",
+     "サンディア国立研究所",
+     "スチュアート・フェルドマン",
+     "カリフォルニア大学サンディエゴ校"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "A+ の作者は？",
+    "Options": [
+     "ジョン・チェンバース (統計学者)",
+     "GNUプロジェクト",
+     "マクロメディア",
+     "モルガン・スタンレー"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Scratch の作者は？",
+    "Options": [
+     "チャルマース工科大学",
+     "MITメディアラボ",
+     "World Wide Web Consortium",
+     "ウルフラム・リサーチ"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "S言語 の作者は？",
+    "Options": [
+     "The MathWorks",
+     "カーネギーメロン大学",
+     "World Wide Web Consortium",
+     "ジョン・チェンバース (統計学者)"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Emacs Lisp の作者は？",
+    "Options": [
+     "ベル研究所",
+     "ニクラウス・ヴィルト",
+     "サンディア国立研究所",
+     "GNUプロジェクト"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Oberon-2 の作者は？",
+    "Options": [
+     "ベル研究所",
+     "ニクラウス・ヴィルト",
+     "ブレンダン・アイク",
+     "ダッソー・システムズ"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "make の作者は？",
+    "Options": [
+     "ベル研究所",
+     "スチュアート・フェルドマン",
+     "ジョン・チェンバース (統計学者)",
+     "リチャード・グリーンブラット"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Turbo Basic の作者は？",
+    "Options": [
+     "ゲイリー・キルドール",
+     "スティーブン・ボーン",
+     "ボーランド",
+     "MITメディアラボ"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Wer entwickelte TeX?",
+    "Options": [
+     "World Wide Web Consortium",
+     "Donald E. Knuth",
+     "Corel",
+     "University of California, San Diego"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte XSL Transformation?",
+    "Options": [
+     "Wolfram Research",
+     "World Wide Web Consortium",
+     "Universität Melbourne",
+     "Bell Laboratories"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte GNU Guile?",
+    "Options": [
+     "Carnegie Mellon University",
+     "MIT Media Lab",
+     "Universität Melbourne",
+     "GNU-Projekt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte SNOBOL?",
+    "Options": [
+     "Wolfram Research",
+     "Bell Laboratories",
+     "Konrad Zuse",
+     "Dassault Systèmes SE"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte sh?",
+    "Options": [
+     "Technische Hochschule Chalmers",
+     "Stephen R. Bourne",
+     "Kristen Nygaard",
+     "Stuart Feldman"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte Plankalkül?",
+    "Options": [
+     "Konrad Zuse",
+     "Charles H. Moore",
+     "Universität Melbourne",
+     "GNU-Projekt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte Limbo?",
+    "Options": [
+     "Bill Joy",
+     "Morgan Stanley",
+     "Borland",
+     "Bell Laboratories"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte OpenCL?",
+    "Options": [
+     "MIT Media Lab",
+     "Stephen R. Bourne",
+     "Khronos Group",
+     "Sandia National Laboratories"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer entwickelte Borland Paradox?",
+    "Options": [
+     "Corel",
+     "GNU-Projekt",
+     "University of California, San Diego",
+     "Niklaus Wirth"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte CLISP?",
+    "Options": [
+     "GNU-Projekt",
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte Simulink?",
+    "Options": [
+     "GNU-Projekt",
+     "Macromedia",
+     "Carnegie Mellon University",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte Mathematica?",
+    "Options": [
+     "Wolfram Research",
+     "Kristen Nygaard",
+     "Macromedia",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte Modula-2?",
+    "Options": [
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Brendan Eich",
+     "Bell Laboratories"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte Scilab?",
+    "Options": [
+     "Bell Laboratories",
+     "Dassault Systèmes SE",
+     "Sandia National Laboratories",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte C-Shell?",
+    "Options": [
+     "Gary Kildall",
+     "Donald E. Knuth",
+     "Borland",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte XPath?",
+    "Options": [
+     "Morgan Stanley",
+     "University of California, San Diego",
+     "World Wide Web Consortium",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer entwickelte Jess?",
+    "Options": [
+     "Sandia National Laboratories",
+     "Bell Laboratories",
+     "Konrad Zuse",
+     "GNU-Projekt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte Maclisp?",
+    "Options": [
+     "Richard Greenblatt",
+     "Lyndon B. Johnson Space Center",
+     "John M. Chambers",
+     "Borland"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte CMU Common Lisp?",
+    "Options": [
+     "Stephen R. Bourne",
+     "Borland",
+     "Carnegie Mellon University",
+     "Donald E. Knuth"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer entwickelte PL/M?",
+    "Options": [
+     "Borland",
+     "Charles H. Moore",
+     "Bell Laboratories",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte Mercury?",
+    "Options": [
+     "Macromedia",
+     "Universität Melbourne",
+     "Niklaus Wirth",
+     "Borland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte CLIPS?",
+    "Options": [
+     "Lyndon B. Johnson Space Center",
+     "World Wide Web Consortium",
+     "Kristen Nygaard",
+     "Universität Melbourne"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte Lua?",
+    "Options": [
+     "University of California, San Diego",
+     "Stuart Feldman",
+     "Roberto Ierusalimschy",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer entwickelte Agda?",
+    "Options": [
+     "GNU-Projekt",
+     "Morgan Stanley",
+     "Technische Hochschule Chalmers",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer entwickelte Simula?",
+    "Options": [
+     "Richard Greenblatt",
+     "Kristen Nygaard",
+     "Sandia National Laboratories",
+     "World Wide Web Consortium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte ActionScript?",
+    "Options": [
+     "Stephen R. Bourne",
+     "GNU-Projekt",
+     "Macromedia",
+     "Technische Hochschule Chalmers"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer entwickelte ECMAScript?",
+    "Options": [
+     "GNU-Projekt",
+     "Brendan Eich",
+     "Morgan Stanley",
+     "Corel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte Forth?",
+    "Options": [
+     "Charles H. Moore",
+     "Stephen R. Bourne",
+     "World Wide Web Consortium",
+     "GNU-Projekt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer entwickelte UCSD Pascal?",
+    "Options": [
+     "Niklaus Wirth",
+     "Sandia National Laboratories",
+     "Stuart Feldman",
+     "University of California, San Diego"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte A+?",
+    "Options": [
+     "John M. Chambers",
+     "GNU-Projekt",
+     "Macromedia",
+     "Morgan Stanley"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte Scratch?",
+    "Options": [
+     "Technische Hochschule Chalmers",
+     "MIT Media Lab",
+     "World Wide Web Consortium",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte S?",
+    "Options": [
+     "The MathWorks",
+     "Carnegie Mellon University",
+     "World Wide Web Consortium",
+     "John M. Chambers"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte Emacs Lisp?",
+    "Options": [
+     "Bell Laboratories",
+     "Niklaus Wirth",
+     "Sandia National Laboratories",
+     "GNU-Projekt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer entwickelte Oberon?",
+    "Options": [
+     "Bell Laboratories",
+     "Niklaus Wirth",
+     "Brendan Eich",
+     "Dassault Systèmes SE"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte make?",
+    "Options": [
+     "Bell Laboratories",
+     "Stuart Feldman",
+     "John M. Chambers",
+     "Richard Greenblatt"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer entwickelte Turbo Basic?",
+    "Options": [
+     "Gary Kildall",
+     "Stephen R. Bourne",
+     "Borland",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Qui a créé TeX ?",
+    "Options": [
+     "World Wide Web Consortium",
+     "Donald Knuth",
+     "Corel",
+     "Université de Californie à San Diego"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Extensible Stylesheet Language Transformations ?",
+    "Options": [
+     "Wolfram Research",
+     "World Wide Web Consortium",
+     "Université de Melbourne",
+     "Laboratoires Bell"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé GNU Guile ?",
+    "Options": [
+     "Université Carnegie-Mellon",
+     "MIT Media Lab",
+     "Université de Melbourne",
+     "Projet GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé String Oriented Symbolic Language ?",
+    "Options": [
+     "Wolfram Research",
+     "Laboratoires Bell",
+     "Konrad Zuse",
+     "Dassault Systèmes"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Bourne shell ?",
+    "Options": [
+     "université de technologie Chalmers",
+     "Stephen Bourne",
+     "Kristen Nygaard",
+     "Stuart Feldman"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Plankalkül ?",
+    "Options": [
+     "Konrad Zuse",
+     "Charles H. Moore",
+     "Université de Melbourne",
+     "Projet GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé Limbo ?",
+    "Options": [
+     "Bill Joy",
+     "Morgan Stanley",
+     "Borland",
+     "Laboratoires Bell"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé OpenCL ?",
+    "Options": [
+     "MIT Media Lab",
+     "Stephen Bourne",
+     "Khronos Group",
+     "Laboratoires Sandia"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a créé Paradox ?",
+    "Options": [
+     "Corel",
+     "Projet GNU",
+     "Université de Californie à San Diego",
+     "Niklaus Wirth"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé CLISP ?",
+    "Options": [
+     "Projet GNU",
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé Simulink ?",
+    "Options": [
+     "Projet GNU",
+     "Macromedia",
+     "Université Carnegie-Mellon",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé Mathematica ?",
+    "Options": [
+     "Wolfram Research",
+     "Kristen Nygaard",
+     "Macromedia",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé Modula-2 ?",
+    "Options": [
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Brendan Eich",
+     "Laboratoires Bell"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé Scilab ?",
+    "Options": [
+     "Laboratoires Bell",
+     "Dassault Systèmes",
+     "Laboratoires Sandia",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Csh ?",
+    "Options": [
+     "Gary Kildall",
+     "Donald Knuth",
+     "Borland",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé XPath ?",
+    "Options": [
+     "Morgan Stanley",
+     "Université de Californie à San Diego",
+     "World Wide Web Consortium",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a créé Jess ?",
+    "Options": [
+     "Laboratoires Sandia",
+     "Laboratoires Bell",
+     "Konrad Zuse",
+     "Projet GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé MacLisp ?",
+    "Options": [
+     "Richard Greenblatt",
+     "centre spatial Lyndon B. Johnson",
+     "John Chambers",
+     "Borland"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé CMU Common Lisp ?",
+    "Options": [
+     "Stephen Bourne",
+     "Borland",
+     "Université Carnegie-Mellon",
+     "Donald Knuth"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a créé PL/M ?",
+    "Options": [
+     "Borland",
+     "Charles H. Moore",
+     "Laboratoires Bell",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé Mercury ?",
+    "Options": [
+     "Macromedia",
+     "Université de Melbourne",
+     "Niklaus Wirth",
+     "Borland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Clips ?",
+    "Options": [
+     "centre spatial Lyndon B. Johnson",
+     "World Wide Web Consortium",
+     "Kristen Nygaard",
+     "Université de Melbourne"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé Lua ?",
+    "Options": [
+     "Université de Californie à San Diego",
+     "Stuart Feldman",
+     "Roberto Ierusalimschy",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a créé Agda ?",
+    "Options": [
+     "Projet GNU",
+     "Morgan Stanley",
+     "université de technologie Chalmers",
+     "The MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a créé Simula ?",
+    "Options": [
+     "Richard Greenblatt",
+     "Kristen Nygaard",
+     "Laboratoires Sandia",
+     "World Wide Web Consortium"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé ActionScript ?",
+    "Options": [
+     "Stephen Bourne",
+     "Projet GNU",
+     "Macromedia",
+     "université de technologie Chalmers"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a créé ECMAScript ?",
+    "Options": [
+     "Projet GNU",
+     "Brendan Eich",
+     "Morgan Stanley",
+     "Corel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Forth ?",
+    "Options": [
+     "Charles H. Moore",
+     "Stephen Bourne",
+     "World Wide Web Consortium",
+     "Projet GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a créé UCSD Pascal ?",
+    "Options": [
+     "Niklaus Wirth",
+     "Laboratoires Sandia",
+     "Stuart Feldman",
+     "Université de Californie à San Diego"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé A+ ?",
+    "Options": [
+     "John Chambers",
+     "Projet GNU",
+     "Macromedia",
+     "Morgan Stanley"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé Scratch ?",
+    "Options": [
+     "université de technologie Chalmers",
+     "MIT Media Lab",
+     "World Wide Web Consortium",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé S ?",
+    "Options": [
+     "The MathWorks",
+     "Université Carnegie-Mellon",
+     "World Wide Web Consortium",
+     "John Chambers"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé Emacs Lisp ?",
+    "Options": [
+     "Laboratoires Bell",
+     "Niklaus Wirth",
+     "Laboratoires Sandia",
+     "Projet GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a créé Oberon ?",
+    "Options": [
+     "Laboratoires Bell",
+     "Niklaus Wirth",
+     "Brendan Eich",
+     "Dassault Systèmes"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Make ?",
+    "Options": [
+     "Laboratoires Bell",
+     "Stuart Feldman",
+     "John Chambers",
+     "Richard Greenblatt"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a créé Turbo Basic ?",
+    "Options": [
+     "Gary Kildall",
+     "Stephen Bourne",
+     "Borland",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Quem criou TeX?",
+    "Options": [
+     "W3C",
+     "Donald Knuth",
+     "Corel",
+     "Universidade da Califórnia em San Diego"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou XSLT?",
+    "Options": [
+     "Wolfram Research",
+     "W3C",
+     "Universidade de Melbourne",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou GNU Guile?",
+    "Options": [
+     "Universidade Carnegie Mellon",
+     "MIT Media Lab",
+     "Universidade de Melbourne",
+     "Projeto GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou SNOBOL 4?",
+    "Options": [
+     "Wolfram Research",
+     "Bell Labs",
+     "Konrad Zuse",
+     "Dassault Systèmes SE"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou Bourne shell?",
+    "Options": [
+     "Universidade Técnica Chalmers",
+     "Stephen R. Bourne",
+     "Kristen Nygaard",
+     "Stuart Feldman"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou Plankalkül?",
+    "Options": [
+     "Konrad Zuse",
+     "Charles H. Moore",
+     "Universidade de Melbourne",
+     "Projeto GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou Limbo?",
+    "Options": [
+     "Bill Joy",
+     "Morgan Stanley",
+     "Borland",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou OpenCL?",
+    "Options": [
+     "MIT Media Lab",
+     "Stephen R. Bourne",
+     "Khronos Group",
+     "Sandia National Laboratories"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem criou Paradox?",
+    "Options": [
+     "Corel",
+     "Projeto GNU",
+     "Universidade da Califórnia em San Diego",
+     "Niklaus Wirth"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou CLISP?",
+    "Options": [
+     "Projeto GNU",
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou Simulink?",
+    "Options": [
+     "Projeto GNU",
+     "Macromedia",
+     "Universidade Carnegie Mellon",
+     "MathWorks"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou Mathematica?",
+    "Options": [
+     "Wolfram Research",
+     "Kristen Nygaard",
+     "Macromedia",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou Modula-2?",
+    "Options": [
+     "Niklaus Wirth",
+     "Richard Greenblatt",
+     "Brendan Eich",
+     "Bell Labs"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou Scilab?",
+    "Options": [
+     "Bell Labs",
+     "Dassault Systèmes SE",
+     "Sandia National Laboratories",
+     "MathWorks"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou Csh?",
+    "Options": [
+     "Gary Kildall",
+     "Donald Knuth",
+     "Borland",
+     "Bill Joy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou XPath?",
+    "Options": [
+     "Morgan Stanley",
+     "Universidade da Califórnia em San Diego",
+     "W3C",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem criou Jess?",
+    "Options": [
+     "Sandia National Laboratories",
+     "Bell Labs",
+     "Konrad Zuse",
+     "Projeto GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou Maclisp?",
+    "Options": [
+     "Richard Greenblatt",
+     "Centro Espacial Lyndon Johnson",
+     "John Chambers",
+     "Borland"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou CMU Common Lisp?",
+    "Options": [
+     "Stephen R. Bourne",
+     "Borland",
+     "Universidade Carnegie Mellon",
+     "Donald Knuth"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem criou PL/M?",
+    "Options": [
+     "Borland",
+     "Charles H. Moore",
+     "Bell Labs",
+     "Gary Kildall"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou Mercury?",
+    "Options": [
+     "Macromedia",
+     "Universidade de Melbourne",
+     "Niklaus Wirth",
+     "Borland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou CLIPS?",
+    "Options": [
+     "Centro Espacial Lyndon Johnson",
+     "W3C",
+     "Kristen Nygaard",
+     "Universidade de Melbourne"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou Lua?",
+    "Options": [
+     "Universidade da Califórnia em San Diego",
+     "Stuart Feldman",
+     "Roberto Ierusalimschy",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem criou Agda?",
+    "Options": [
+     "Projeto GNU",
+     "Morgan Stanley",
+     "Universidade Técnica Chalmers",
+     "MathWorks"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem criou Simula?",
+    "Options": [
+     "Richard Greenblatt",
+     "Kristen Nygaard",
+     "Sandia National Laboratories",
+     "W3C"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou ActionScript?",
+    "Options": [
+     "Stephen R. Bourne",
+     "Projeto GNU",
+     "Macromedia",
+     "Universidade Técnica Chalmers"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem criou ECMAScript?",
+    "Options": [
+     "Projeto GNU",
+     "Brendan Eich",
+     "Morgan Stanley",
+     "Corel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou Forth?",
+    "Options": [
+     "Charles H. Moore",
+     "Stephen R. Bourne",
+     "W3C",
+     "Projeto GNU"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem criou UCSD Pascal?",
+    "Options": [
+     "Niklaus Wirth",
+     "Sandia National Laboratories",
+     "Stuart Feldman",
+     "Universidade da Califórnia em San Diego"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou A+?",
+    "Options": [
+     "John Chambers",
+     "Projeto GNU",
+     "Macromedia",
+     "Morgan Stanley"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou Scratch?",
+    "Options": [
+     "Universidade Técnica Chalmers",
+     "MIT Media Lab",
+     "W3C",
+     "Wolfram Research"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou S?",
+    "Options": [
+     "MathWorks",
+     "Universidade Carnegie Mellon",
+     "W3C",
+     "John Chambers"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou Emacs Lisp?",
+    "Options": [
+     "Bell Labs",
+     "Niklaus Wirth",
+     "Sandia National Laboratories",
+     "Projeto GNU"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem criou Oberon?",
+    "Options": [
+     "Bell Labs",
+     "Niklaus Wirth",
+     "Brendan Eich",
+     "Dassault Systèmes SE"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou make?",
+    "Options": [
+     "Bell Labs",
+     "Stuart Feldman",
+     "John Chambers",
+     "Richard Greenblatt"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem criou Turbo Basic?",
+    "Options": [
+     "Gary Kildall",
+     "Stephen R. Bourne",
+     "Borland",
+     "MIT Media Lab"
+    ],
+    "CorrectIndex": 2
+   }
+  ]
+ ]
+}

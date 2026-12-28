@@ -1,0 +1,8034 @@
+{
+ "Id": "csharp-junior",
+ "Titles": [
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#"
+ ],
+ "Category": "tech",
+ "Level": "junior",
+ "Count": 100,
+ "Questions": [
+  [
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(2 + 3 * 2);",
+    "Options": [
+     "10",
+     "8",
+     "9",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(3 / 2);",
+    "Options": [
+     "0",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(4 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 5, 7 }[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(6).Length);",
+    "Options": [
+     "8",
+     "6",
+     "5",
+     "7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[7].Length);",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(8, 1));",
+    "Options": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((9 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-10));",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((11 * 2) - 11);",
+    "Options": [
+     "11",
+     "12",
+     "13",
+     "10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(12 + 3 * 2);",
+    "Options": [
+     "17",
+     "20",
+     "19",
+     "18"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(13 / 2);",
+    "Options": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(14 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "5",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 15, 7 }[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(16).Length);",
+    "Options": [
+     "17",
+     "15",
+     "18",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[17].Length);",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(18, 1));",
+    "Options": [
+     "18",
+     "17",
+     "19",
+     "20"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((19 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "False",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-20));",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((21 * 2) - 21);",
+    "Options": [
+     "22",
+     "20",
+     "23",
+     "21"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(22 + 3 * 2);",
+    "Options": [
+     "30",
+     "28",
+     "27",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(23 / 2);",
+    "Options": [
+     "11",
+     "13",
+     "10",
+     "12"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(24 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 25, 7 }[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(26).Length);",
+    "Options": [
+     "27",
+     "26",
+     "28",
+     "25"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[27].Length);",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(28, 1));",
+    "Options": [
+     "27",
+     "28",
+     "30",
+     "29"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((29 > 1) && true);",
+    "Options": [
+     "True",
+     "False",
+     "None",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-30));",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((31 * 2) - 31);",
+    "Options": [
+     "30",
+     "33",
+     "32",
+     "31"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(32 + 3 * 2);",
+    "Options": [
+     "39",
+     "38",
+     "37",
+     "40"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(33 / 2);",
+    "Options": [
+     "18",
+     "15",
+     "17",
+     "16"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(34 % 5);",
+    "Options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 35, 7 }[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(36).Length);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[37].Length);",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(38, 1));",
+    "Options": [
+     "39",
+     "37",
+     "38",
+     "40"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((39 > 1) && true);",
+    "Options": [
+     "False",
+     "0",
+     "None",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-40));",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((41 * 2) - 41);",
+    "Options": [
+     "41",
+     "43",
+     "40",
+     "42"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(42 + 3 * 2);",
+    "Options": [
+     "49",
+     "48",
+     "50",
+     "47"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(43 / 2);",
+    "Options": [
+     "23",
+     "21",
+     "22",
+     "20"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(44 % 5);",
+    "Options": [
+     "6",
+     "5",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 45, 7 }[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(46).Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "45"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[47].Length);",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(48, 1));",
+    "Options": [
+     "50",
+     "47",
+     "49",
+     "48"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((49 > 1) && true);",
+    "Options": [
+     "0",
+     "False",
+     "True",
+     "None"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-50));",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((51 * 2) - 51);",
+    "Options": [
+     "50",
+     "53",
+     "52",
+     "51"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(52 + 3 * 2);",
+    "Options": [
+     "58",
+     "60",
+     "59",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(53 / 2);",
+    "Options": [
+     "25",
+     "26",
+     "28",
+     "27"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(54 % 5);",
+    "Options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 55, 7 }[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(56).Length);",
+    "Options": [
+     "56",
+     "58",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[57].Length);",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(58, 1));",
+    "Options": [
+     "57",
+     "60",
+     "59",
+     "58"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((59 > 1) && true);",
+    "Options": [
+     "None",
+     "0",
+     "False",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-60));",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((61 * 2) - 61);",
+    "Options": [
+     "63",
+     "60",
+     "61",
+     "62"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(62 + 3 * 2);",
+    "Options": [
+     "67",
+     "68",
+     "69",
+     "70"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(63 / 2);",
+    "Options": [
+     "32",
+     "33",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(64 % 5);",
+    "Options": [
+     "3",
+     "6",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 65, 7 }[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(66).Length);",
+    "Options": [
+     "68",
+     "67",
+     "66",
+     "65"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[67].Length);",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(68, 1));",
+    "Options": [
+     "67",
+     "70",
+     "69",
+     "68"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((69 > 1) && true);",
+    "Options": [
+     "None",
+     "False",
+     "0",
+     "True"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-70));",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((71 * 2) - 71);",
+    "Options": [
+     "72",
+     "73",
+     "70",
+     "71"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(72 + 3 * 2);",
+    "Options": [
+     "77",
+     "80",
+     "79",
+     "78"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(73 / 2);",
+    "Options": [
+     "37",
+     "36",
+     "35",
+     "38"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(74 % 5);",
+    "Options": [
+     "5",
+     "3",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 75, 7 }[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(76).Length);",
+    "Options": [
+     "78",
+     "75",
+     "77",
+     "76"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[77].Length);",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(78, 1));",
+    "Options": [
+     "78",
+     "77",
+     "79",
+     "80"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((79 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "False",
+     "None"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-80));",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((81 * 2) - 81);",
+    "Options": [
+     "81",
+     "83",
+     "80",
+     "82"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(82 + 3 * 2);",
+    "Options": [
+     "88",
+     "87",
+     "89",
+     "90"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(83 / 2);",
+    "Options": [
+     "41",
+     "43",
+     "42",
+     "40"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(84 % 5);",
+    "Options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 85, 7 }[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(86).Length);",
+    "Options": [
+     "85",
+     "87",
+     "86",
+     "88"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[87].Length);",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(88, 1));",
+    "Options": [
+     "87",
+     "89",
+     "90",
+     "88"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((89 > 1) && true);",
+    "Options": [
+     "0",
+     "True",
+     "None",
+     "False"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-90));",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((91 * 2) - 91);",
+    "Options": [
+     "90",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(92 + 3 * 2);",
+    "Options": [
+     "97",
+     "98",
+     "100",
+     "99"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(93 / 2);",
+    "Options": [
+     "47",
+     "45",
+     "48",
+     "46"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(94 % 5);",
+    "Options": [
+     "4",
+     "5",
+     "6",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[] { 95, 7 }[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(\"a\".PadLeft(96).Length);",
+    "Options": [
+     "98",
+     "95",
+     "96",
+     "97"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(new int[97].Length);",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Max(98, 1));",
+    "Options": [
+     "98",
+     "97",
+     "99",
+     "100"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((99 > 1) && true);",
+    "Options": [
+     "True",
+     "None",
+     "0",
+     "False"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine(Math.Abs(-100));",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nConsole.WriteLine((101 * 2) - 101);",
+    "Options": [
+     "103",
+     "101",
+     "102",
+     "100"
+    ],
+    "CorrectIndex": 1
+   }
+  ]
+ ]
+}

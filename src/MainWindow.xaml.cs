@@ -20,10 +20,9 @@ public partial class MainWindow : Window
     private Topic? selected;
     private QuestionPopup? popup;
     private bool exiting;
-    private bool firstHide = true;
     private bool ready;
-    private Guid lastTopic;
-    private string? lastQuestion;
+    private Question? previousQuestion;
+
     private static readonly string[] SizeNames = ["small", "medium", "large"];
 
     public MainWindow()
@@ -33,7 +32,7 @@ public partial class MainWindow : Window
         {
             Icon = System.Drawing.Icon.ExtractAssociatedIcon(Environment.ProcessPath!) ?? System.Drawing.SystemIcons.Information,
             Text = "Mivu",
-            Visible = true,
+            Visible = DataStore.TestFolder is null,
             ContextMenuStrip = new Forms.ContextMenuStrip()
         };
         tray.ContextMenuStrip.Items.Add("", null, (_, _) => Dispatcher.Invoke(ShowMain));
@@ -42,7 +41,26 @@ public partial class MainWindow : Window
         tray.ContextMenuStrip.Items.Add("", null, (_, _) => Dispatcher.Invoke(Exit));
         tray.DoubleClick += (_, _) => Dispatcher.Invoke(ShowMain);
         try { data = DataStore.Load(); }
-        catch (Exception ex) { System.Windows.MessageBox.Show(ex.Message, "Mivu", MessageBoxButton.OK, MessageBoxImage.Warning); }
+        catch (Exception ex)
+        {
+            System.Windows.MessageBox.Show(ex.Message, "Mivu", MessageBoxButton.OK, MessageBoxImage.Warning);
+            tray.Dispose();
+            System.Windows.Application.Current.Shutdown();
+            return;
+        }
+        I18n.Language = I18n.Languages.Contains(data.Language) ? data.Language : "ru";
+        if (!data.StarterInitialized)
+        {
+            if (data.Topics.Count == 0)
+            {
+                var entry = CatalogLibrary.Data.Sets.First(s => s.Id == "capitals");
+                int language = CatalogLibrary.DisplayIndex;
+                selected = new Topic { Name = entry.Titles[language], Questions = CatalogLibrary.Load(entry.Id, language).Take(5).ToList() };
+                data.Topics.Add(selected);
+            }
+            data.StarterInitialized = true;
+            Save();
+        }
         if (data.IntervalMinutes is < 1 or > 10080) data.IntervalMinutes = 30;
         if (!I18n.Languages.Contains(data.Language)) data.Language = "ru";
         if (!ThemeManager.Names.Contains(data.Theme)) data.Theme = "light";
@@ -94,6 +112,8 @@ public partial class MainWindow : Window
         SaveButton.Content = I18n.T("save");
         ShowNowButton.Content = I18n.T("showNow");
         HelpButton.Content = I18n.T("format");
+        CatalogButton.Content = LibraryText.T("catalog");
+        FormatButton.ToolTip = LibraryText.T("guide");
         AutoCloseBox.Content = I18n.T("autoClose");
         SoundsBox.Content = I18n.T("sounds");
         PopupSizeLabel.Text = I18n.T("popupSize");
@@ -176,7 +196,7 @@ public partial class MainWindow : Window
             var check = new System.Windows.Controls.CheckBox { IsChecked = topic.Enabled, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(2, 0, 11, 0), ToolTip = I18n.T("enableTopic") };
             check.Checked += (_, _) => SetEnabled(topic, true);
             check.Unchecked += (_, _) => SetEnabled(topic, false);
-            var button = new Button { Content = $"{topic.Name}  ·  {topic.Questions.Count}", HorizontalContentAlignment = System.Windows.HorizontalAlignment.Left, Background = Brushes.Transparent, BorderThickness = new Thickness(0), Padding = new Thickness(0), ToolTip = I18n.T("openTopic") };
+            var button = new Button { Content = new TextBlock { Text = $"{topic.Name}  ·  {topic.Questions.Count}", TextWrapping = TextWrapping.Wrap }, HorizontalContentAlignment = System.Windows.HorizontalAlignment.Left, Background = Brushes.Transparent, BorderThickness = new Thickness(0), Padding = new Thickness(0), ToolTip = I18n.T("openTopic") };
             button.Click += (_, _) => { selected = topic; RefreshTopics(); };
             Grid.SetColumn(button, 1);
             grid.Children.Add(check);
@@ -207,6 +227,9 @@ public partial class MainWindow : Window
             var card = new Border { BorderBrush = ThemeManager.Get("Line"), Background = ThemeManager.Get("CardBg"), BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(10), Padding = new Thickness(13), Margin = new Thickness(0, 0, 0, 10) };
             var stack = new StackPanel();
             stack.Children.Add(new TextBlock { Text = $"{i + 1}. {q.Text}", FontSize = 14, FontWeight = FontWeights.SemiBold, Foreground = ThemeManager.Get("Ink"), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 7) });
+            if (CatalogLibrary.Picture(q) is { } flag)
+                stack.Children.Add(new System.Windows.Controls.Image { Source = flag, Height = 50, HorizontalAlignment = System.Windows.HorizontalAlignment.Left, Margin = new Thickness(0, 0, 0, 8) });
+            if (q.Gloss is { } gloss) stack.Children.Add(new TextBlock { Text = gloss, Foreground = ThemeManager.Get("Muted") });
             for (var j = 0; j < q.Options.Count; j++)
                 stack.Children.Add(new TextBlock { Text = $"{(char)('A' + j)}. {q.Options[j]}{(j == q.CorrectIndex ? "  ✦" : "")}", FontSize = 12, Foreground = j == q.CorrectIndex ? ThemeManager.Get("Accent") : ThemeManager.Get("Muted"), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 2, 0, 0) });
             card.Child = stack;
@@ -289,11 +312,10 @@ public partial class MainWindow : Window
             if (IsVisible) System.Windows.MessageBox.Show(I18n.T("needTopic"), "Mivu", MessageBoxButton.OK, MessageBoxImage.Information);
             return;
         }
-        var candidates = pool.Where(p => p.topic.Id != lastTopic || p.question.Text != lastQuestion).ToList();
+        var candidates = pool.Where(p => !ReferenceEquals(p.question, previousQuestion)).ToList();
         if (candidates.Count == 0) candidates = pool;
         var choice = candidates[Random.Shared.Next(candidates.Count)];
-        lastTopic = choice.topic.Id;
-        lastQuestion = choice.question.Text;
+        previousQuestion = choice.question;
         popup = new QuestionPopup(choice.topic, choice.question, data.AutoClose, data.Sounds, data.PopupSize);
         popup.Closed += (_, _) => popup = null;
         popup.Show();
@@ -301,7 +323,7 @@ public partial class MainWindow : Window
         if (data.Sounds) AudioFx.Play("appear");
     }
 
-    private void Help_Click(object sender, RoutedEventArgs e) => System.Windows.MessageBox.Show(I18n.T("formatHelp"), I18n.T("format"), MessageBoxButton.OK, MessageBoxImage.Information);
+    private void Help_Click(object sender, RoutedEventArgs e) => ShowFormatGuide();
 
     private void ShowMain()
     {
@@ -315,12 +337,13 @@ public partial class MainWindow : Window
         if (exiting) { tray.Visible = false; tray.Dispose(); return; }
         e.Cancel = true;
         Hide();
-        if (firstHide)
+        if (!data.TrayNoticeShown)
         {
-            firstHide = false;
+            data.TrayNoticeShown = true;
+            Save();
             tray.BalloonTipTitle = I18n.T("trayTitle");
             tray.BalloonTipText = I18n.T("trayText");
-            tray.ShowBalloonTip(3500);
+            if (DataStore.TestFolder is null) tray.ShowBalloonTip(3500);
         }
     }
 

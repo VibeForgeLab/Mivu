@@ -10,6 +10,16 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 Spend a lot of time at your computer but struggle to find time to study? Mivu helps you make room for learning with short questions throughout the day. Pick your own topics, set how often questions appear, and build a routine that fits your work or studies.
 
+## What's new in Mivu 1.6
+
+**100 topics · 260 sets · 32,112 exercises per interface language.** Open the offline catalog, search for a subject, choose a level and add it to your rotation. Try country flags and capitals, physics, chemistry, Python, C#, Linux commands, music theory or art history.
+
+- Eight languages with 711 picture cards each. Pick the word, then see the translation. A1–C2 are approximate difficulty bands. No grammar drills.
+- Combine levels of the same subject. The tray reminder appears once per profile. Improved question rotation and expanded Bash practice.
+- Start with one sample topic or import your own TXT. The new format guide includes a copyable template.
+
+[All sets](catalog/inventory.tsv) · [1.6.0](https://github.com/VibeForgeLab/Mivu/releases/tag/v1.6.0) · [©](src/Assets/catalog-notices.txt)
+
 ## Download and run
 
 **1. [Download for Windows · MivuSetup.exe](https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe)**
@@ -21,7 +31,7 @@ Verified on Windows 11. Windows 10 version 1809 or later is targeted but unteste
 <details>
 <summary>2. Other option · ZIP</summary>
 
-Download and extract [Mivu 1.5 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu-1.5.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Download and extract [Mivu 1.6 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.6.0/Mivu-1.6.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 </details>
 
@@ -42,7 +52,6 @@ Mivu checks GitHub once a day. Choose **Yes** to download, verify and restart. T
 
 </details>
 
-**Planned** — an in-app catalog of question topics to discover and add.
 
 ## Import questions
 

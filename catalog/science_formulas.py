@@ -1,0 +1,27 @@
+# Each tuple gives the result symbol and an SI formula. No symbolic solvers are used.
+formulas={
+ 'motion':[
+  [('v','s/t'),('F','m*a'),('p','m*v')],
+  [('E','m*v*v/2'),('s','v*t+a*t*t/2'),('P','F*v')],
+  [('F','m*v*v/r'),('E','m*(v*v-u*u)/2'),('v','u+a*t')]],
+ 'electricity':[
+  [('U','I*R'),('I','U/R'),('P','U*I')],
+  [('P','I*I*R'),('P','U*U/R'),('Q','I*t')],
+  [('R','R1*R2/(R1+R2)'),('E','C*U*U/2'),('Q','C*U')]],
+ 'thermal':[
+  [('Q','m*c*dT'),('T','(100*t+27315)/100'),('Q','m*L')],
+  [('Q','m*c*(T-t)'),('P','Q/t'),('C','Q/dT')],
+  [('p','n*R*T/V'),('W','p*dV'),('Q','n*C*dT')]],
+ 'chemistry':[
+  [('n','m/M'),('m','n*M'),('c','n/V')],
+  [('n','c*V'),('m','c*V*M'),('w','m/Mtot*100')],
+  [('c','n/V'),('n','m/M'),('V','n*R*T/p')]],
+ 'half-life':[
+  [('N','N0/2'),('N','N0/4'),('N','N0/8')],
+  [('N','N0/2**k'),('N','N0/2**(k+1)'),('N','N0/2**(k+2)')],
+  [('N','N0/2**(t/T)'),('N0','N*2**k'),('t','k*T')]],
+ 'optics':[
+  [('v','c/n'),('f','c/w'),('D','1/f')],
+  [('f','a*b/(a+b)'),('M','b/a'),('w','v/f')],
+  [('f','1/(1/a+1/b)'),('a','f*b/(b-f)'),('b','f*a/(a-f)')]]
+}

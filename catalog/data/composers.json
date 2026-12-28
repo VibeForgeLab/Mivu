@@ -1,0 +1,7474 @@
+{
+ "Id": "composers",
+ "Titles": [
+  "Композиторы и произведения",
+  "Composers and works",
+  "Compositores y obras",
+  "作曲家与作品",
+  "作曲家と作品",
+  "Komponisten und Werke",
+  "Compositeurs et œuvres",
+  "Compositores e obras"
+ ],
+ "Category": "music",
+ "Level": "general",
+ "Count": 93,
+ "Questions": [
+  [
+   {
+    "Text": "Кто написал произведение «Symphony No. 5 in C minor»?",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Symphony No. 9 in D minor»?",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «The Four Seasons»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Well-Tempered Clavier»?",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Brandenburg Concertos»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Mass in B minor»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Eine kleine Nachtmusik»?",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Magic Flute»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Don Giovanni»?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Requiem in D minor, K. 626»?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Swan Lake»?",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Nutcracker»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «The Sleeping Beauty»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Symphony No. 6, Pathétique»?",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «The Rite of Spring»?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Firebird»?",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Petrushka»?",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Pictures at an Exhibition»?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Night on Bald Mountain»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Clair de lune»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «La Mer»?",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Boléro»?",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Daphnis et Chloé»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «The Planets»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Enigma Variations»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Symphony No. 9, From the New World»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Slavonic Dances»?",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «The Moldau»?",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Peer Gynt»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «In the Hall of the Mountain King»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Finlandia»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «The Swan of Tuonela»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Scheherazade»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Flight of the Bumblebee»?",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Symphony No. 1 in C minor»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Hungarian Dances»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «The Blue Danube»?",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «The Radetzky March»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Barber of Seville»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «William Tell Overture»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «La traviata»?",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Aida»?",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Rigoletto»?",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Carmen»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Pearl Fishers»?",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «The Nutcracker Suite»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «The Sorcerer's Apprentice»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Carnival of the Animals»?",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Symphony No. 3, Organ»?",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Danse macabre»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Four Last Songs»?",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Also sprach Zarathustra»?",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Tristan und Isolde»?",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Parsifal»?",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «The Flying Dutchman»?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Orfeo ed Euridice»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Orpheus in the Underworld»?",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Creation»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Surprise Symphony»?",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Moonlight Sonata»?",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Fidelio»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Emperor Concerto»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Water Music»?",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Messiah»?",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Music for the Royal Fireworks»?",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «The Art of Fugue»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Goldberg Variations»?",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Seasons, Op. 37a»?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Gymnopédies»?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Gnossiennes»?",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Hungarian Rhapsodies»?",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Les préludes»?",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Symphonie fantastique»?",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Trojans»?",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Piano Concerto in A minor, Op. 16»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «The Lyric Pieces»?",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «The Lark Ascending»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Fantasia on a Theme by Thomas Tallis»?",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Ruslan and Lyudmila»?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «A Life for the Tsar»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «The Love for Three Oranges»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Peter and the Wolf»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Romeo and Juliet, ballet»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Кто написал произведение «Symphony No. 7, Leningrad»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Jazz Suite No. 2»?",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «The Gadfly, suite»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Spartacus»?",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Gayane»?",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «Adagio for Strings»?",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Кто написал произведение «Appalachian Spring»?",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Rhapsody in Blue»?",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Кто написал произведение «An American in Paris»?",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Кто написал произведение «Porgy and Bess»?",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Who composed “Symphony No. 5 in C minor”?",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Symphony No. 9 in D minor”?",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “The Four Seasons”?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Well-Tempered Clavier”?",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Brandenburg Concertos”?",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Mass in B minor”?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Eine kleine Nachtmusik”?",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Magic Flute”?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Don Giovanni”?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Requiem in D minor, K. 626”?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Swan Lake”?",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Nutcracker”?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “The Sleeping Beauty”?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Symphony No. 6, Pathétique”?",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “The Rite of Spring”?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Firebird”?",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Petrushka”?",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Pictures at an Exhibition”?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Night on Bald Mountain”?",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Clair de lune”?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “La Mer”?",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Boléro”?",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Daphnis et Chloé”?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “The Planets”?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Enigma Variations”?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Symphony No. 9, From the New World”?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Slavonic Dances”?",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “The Moldau”?",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Peer Gynt”?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “In the Hall of the Mountain King”?",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Finlandia”?",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “The Swan of Tuonela”?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Scheherazade”?",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Flight of the Bumblebee”?",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Symphony No. 1 in C minor”?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Hungarian Dances”?",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “The Blue Danube”?",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “The Radetzky March”?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Barber of Seville”?",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “William Tell Overture”?",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “La traviata”?",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Aida”?",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Rigoletto”?",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Carmen”?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Pearl Fishers”?",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “The Nutcracker Suite”?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “The Sorcerer's Apprentice”?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Carnival of the Animals”?",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Symphony No. 3, Organ”?",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Danse macabre”?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Four Last Songs”?",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Also sprach Zarathustra”?",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Tristan und Isolde”?",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Parsifal”?",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “The Flying Dutchman”?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Orfeo ed Euridice”?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Orpheus in the Underworld”?",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Creation”?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Surprise Symphony”?",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Moonlight Sonata”?",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Fidelio”?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Emperor Concerto”?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Water Music”?",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Messiah”?",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Music for the Royal Fireworks”?",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “The Art of Fugue”?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Goldberg Variations”?",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Seasons, Op. 37a”?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Gymnopédies”?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Gnossiennes”?",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Hungarian Rhapsodies”?",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Les préludes”?",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Symphonie fantastique”?",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Trojans”?",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Piano Concerto in A minor, Op. 16”?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “The Lyric Pieces”?",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “The Lark Ascending”?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Fantasia on a Theme by Thomas Tallis”?",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Ruslan and Lyudmila”?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “A Life for the Tsar”?",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “The Love for Three Oranges”?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Peter and the Wolf”?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Romeo and Juliet, ballet”?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Who composed “Symphony No. 7, Leningrad”?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Jazz Suite No. 2”?",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “The Gadfly, suite”?",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Spartacus”?",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Gayane”?",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “Adagio for Strings”?",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Who composed “Appalachian Spring”?",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Rhapsody in Blue”?",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Who composed “An American in Paris”?",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Who composed “Porgy and Bess”?",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "¿Quién compuso «Symphony No. 5 in C minor»?",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Symphony No. 9 in D minor»?",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «The Four Seasons»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Well-Tempered Clavier»?",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Brandenburg Concertos»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Mass in B minor»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Eine kleine Nachtmusik»?",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Magic Flute»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Don Giovanni»?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Requiem in D minor, K. 626»?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Swan Lake»?",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Nutcracker»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «The Sleeping Beauty»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Symphony No. 6, Pathétique»?",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «The Rite of Spring»?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Firebird»?",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Petrushka»?",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Pictures at an Exhibition»?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Night on Bald Mountain»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Clair de lune»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «La Mer»?",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Boléro»?",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Daphnis et Chloé»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «The Planets»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Enigma Variations»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Symphony No. 9, From the New World»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Slavonic Dances»?",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «The Moldau»?",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Peer Gynt»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «In the Hall of the Mountain King»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Finlandia»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «The Swan of Tuonela»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Scheherazade»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Flight of the Bumblebee»?",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Symphony No. 1 in C minor»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Hungarian Dances»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «The Blue Danube»?",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «The Radetzky March»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Barber of Seville»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «William Tell Overture»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «La traviata»?",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Aida»?",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Rigoletto»?",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Carmen»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Pearl Fishers»?",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «The Nutcracker Suite»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «The Sorcerer's Apprentice»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Carnival of the Animals»?",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Symphony No. 3, Organ»?",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Danse macabre»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Four Last Songs»?",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Also sprach Zarathustra»?",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Tristan und Isolde»?",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Parsifal»?",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «The Flying Dutchman»?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Orfeo ed Euridice»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Orpheus in the Underworld»?",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Creation»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Surprise Symphony»?",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Moonlight Sonata»?",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Fidelio»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Emperor Concerto»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Water Music»?",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Messiah»?",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Music for the Royal Fireworks»?",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «The Art of Fugue»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Goldberg Variations»?",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Seasons, Op. 37a»?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Gymnopédies»?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Gnossiennes»?",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Hungarian Rhapsodies»?",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Les préludes»?",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Symphonie fantastique»?",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Trojans»?",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Piano Concerto in A minor, Op. 16»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «The Lyric Pieces»?",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «The Lark Ascending»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Fantasia on a Theme by Thomas Tallis»?",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Ruslan and Lyudmila»?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «A Life for the Tsar»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «The Love for Three Oranges»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Peter and the Wolf»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Romeo and Juliet, ballet»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Quién compuso «Symphony No. 7, Leningrad»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Jazz Suite No. 2»?",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «The Gadfly, suite»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Spartacus»?",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Gayane»?",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «Adagio for Strings»?",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Quién compuso «Appalachian Spring»?",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Rhapsody in Blue»?",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Quién compuso «An American in Paris»?",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Quién compuso «Porgy and Bess»?",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "谁创作了《Symphony No. 5 in C minor》？",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Symphony No. 9 in D minor》？",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《The Four Seasons》？",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Well-Tempered Clavier》？",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Brandenburg Concertos》？",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Mass in B minor》？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Eine kleine Nachtmusik》？",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Magic Flute》？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Don Giovanni》？",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Requiem in D minor, K. 626》？",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Swan Lake》？",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Nutcracker》？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《The Sleeping Beauty》？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Symphony No. 6, Pathétique》？",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《The Rite of Spring》？",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Firebird》？",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Petrushka》？",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Pictures at an Exhibition》？",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Night on Bald Mountain》？",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Clair de lune》？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《La Mer》？",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Boléro》？",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Daphnis et Chloé》？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《The Planets》？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Enigma Variations》？",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Symphony No. 9, From the New World》？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Slavonic Dances》？",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《The Moldau》？",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Peer Gynt》？",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《In the Hall of the Mountain King》？",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Finlandia》？",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《The Swan of Tuonela》？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Scheherazade》？",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Flight of the Bumblebee》？",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Symphony No. 1 in C minor》？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Hungarian Dances》？",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《The Blue Danube》？",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《The Radetzky March》？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Barber of Seville》？",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《William Tell Overture》？",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《La traviata》？",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Aida》？",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Rigoletto》？",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Carmen》？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Pearl Fishers》？",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《The Nutcracker Suite》？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《The Sorcerer's Apprentice》？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Carnival of the Animals》？",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Symphony No. 3, Organ》？",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Danse macabre》？",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Four Last Songs》？",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Also sprach Zarathustra》？",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Tristan und Isolde》？",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Parsifal》？",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《The Flying Dutchman》？",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Orfeo ed Euridice》？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Orpheus in the Underworld》？",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Creation》？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Surprise Symphony》？",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Moonlight Sonata》？",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Fidelio》？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Emperor Concerto》？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Water Music》？",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Messiah》？",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Music for the Royal Fireworks》？",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《The Art of Fugue》？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Goldberg Variations》？",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Seasons, Op. 37a》？",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Gymnopédies》？",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Gnossiennes》？",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Hungarian Rhapsodies》？",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Les préludes》？",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Symphonie fantastique》？",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Trojans》？",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Piano Concerto in A minor, Op. 16》？",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《The Lyric Pieces》？",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《The Lark Ascending》？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Fantasia on a Theme by Thomas Tallis》？",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Ruslan and Lyudmila》？",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《A Life for the Tsar》？",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《The Love for Three Oranges》？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Peter and the Wolf》？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Romeo and Juliet, ballet》？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "谁创作了《Symphony No. 7, Leningrad》？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Jazz Suite No. 2》？",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《The Gadfly, suite》？",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Spartacus》？",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Gayane》？",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《Adagio for Strings》？",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "谁创作了《Appalachian Spring》？",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Rhapsody in Blue》？",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "谁创作了《An American in Paris》？",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "谁创作了《Porgy and Bess》？",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "「Symphony No. 5 in C minor」の作曲者は誰ですか？",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Symphony No. 9 in D minor」の作曲者は誰ですか？",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「The Four Seasons」の作曲者は誰ですか？",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Well-Tempered Clavier」の作曲者は誰ですか？",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Brandenburg Concertos」の作曲者は誰ですか？",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Mass in B minor」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Eine kleine Nachtmusik」の作曲者は誰ですか？",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Magic Flute」の作曲者は誰ですか？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Don Giovanni」の作曲者は誰ですか？",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Requiem in D minor, K. 626」の作曲者は誰ですか？",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Swan Lake」の作曲者は誰ですか？",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Nutcracker」の作曲者は誰ですか？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「The Sleeping Beauty」の作曲者は誰ですか？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Symphony No. 6, Pathétique」の作曲者は誰ですか？",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「The Rite of Spring」の作曲者は誰ですか？",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Firebird」の作曲者は誰ですか？",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Petrushka」の作曲者は誰ですか？",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Pictures at an Exhibition」の作曲者は誰ですか？",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Night on Bald Mountain」の作曲者は誰ですか？",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Clair de lune」の作曲者は誰ですか？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「La Mer」の作曲者は誰ですか？",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Boléro」の作曲者は誰ですか？",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Daphnis et Chloé」の作曲者は誰ですか？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「The Planets」の作曲者は誰ですか？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Enigma Variations」の作曲者は誰ですか？",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Symphony No. 9, From the New World」の作曲者は誰ですか？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Slavonic Dances」の作曲者は誰ですか？",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「The Moldau」の作曲者は誰ですか？",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Peer Gynt」の作曲者は誰ですか？",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「In the Hall of the Mountain King」の作曲者は誰ですか？",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Finlandia」の作曲者は誰ですか？",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「The Swan of Tuonela」の作曲者は誰ですか？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Scheherazade」の作曲者は誰ですか？",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Flight of the Bumblebee」の作曲者は誰ですか？",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Symphony No. 1 in C minor」の作曲者は誰ですか？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Hungarian Dances」の作曲者は誰ですか？",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「The Blue Danube」の作曲者は誰ですか？",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「The Radetzky March」の作曲者は誰ですか？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Barber of Seville」の作曲者は誰ですか？",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「William Tell Overture」の作曲者は誰ですか？",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「La traviata」の作曲者は誰ですか？",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Aida」の作曲者は誰ですか？",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Rigoletto」の作曲者は誰ですか？",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Carmen」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Pearl Fishers」の作曲者は誰ですか？",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「The Nutcracker Suite」の作曲者は誰ですか？",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「The Sorcerer's Apprentice」の作曲者は誰ですか？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Carnival of the Animals」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Symphony No. 3, Organ」の作曲者は誰ですか？",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Danse macabre」の作曲者は誰ですか？",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Four Last Songs」の作曲者は誰ですか？",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Also sprach Zarathustra」の作曲者は誰ですか？",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Tristan und Isolde」の作曲者は誰ですか？",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Parsifal」の作曲者は誰ですか？",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「The Flying Dutchman」の作曲者は誰ですか？",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Orfeo ed Euridice」の作曲者は誰ですか？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Orpheus in the Underworld」の作曲者は誰ですか？",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Creation」の作曲者は誰ですか？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Surprise Symphony」の作曲者は誰ですか？",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Moonlight Sonata」の作曲者は誰ですか？",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Fidelio」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Emperor Concerto」の作曲者は誰ですか？",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Water Music」の作曲者は誰ですか？",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Messiah」の作曲者は誰ですか？",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Music for the Royal Fireworks」の作曲者は誰ですか？",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「The Art of Fugue」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Goldberg Variations」の作曲者は誰ですか？",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Seasons, Op. 37a」の作曲者は誰ですか？",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Gymnopédies」の作曲者は誰ですか？",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Gnossiennes」の作曲者は誰ですか？",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Hungarian Rhapsodies」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Les préludes」の作曲者は誰ですか？",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Symphonie fantastique」の作曲者は誰ですか？",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Trojans」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Piano Concerto in A minor, Op. 16」の作曲者は誰ですか？",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「The Lyric Pieces」の作曲者は誰ですか？",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「The Lark Ascending」の作曲者は誰ですか？",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Fantasia on a Theme by Thomas Tallis」の作曲者は誰ですか？",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Ruslan and Lyudmila」の作曲者は誰ですか？",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「A Life for the Tsar」の作曲者は誰ですか？",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「The Love for Three Oranges」の作曲者は誰ですか？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Peter and the Wolf」の作曲者は誰ですか？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Romeo and Juliet, ballet」の作曲者は誰ですか？",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "「Symphony No. 7, Leningrad」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Jazz Suite No. 2」の作曲者は誰ですか？",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「The Gadfly, suite」の作曲者は誰ですか？",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Spartacus」の作曲者は誰ですか？",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Gayane」の作曲者は誰ですか？",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「Adagio for Strings」の作曲者は誰ですか？",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "「Appalachian Spring」の作曲者は誰ですか？",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Rhapsody in Blue」の作曲者は誰ですか？",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "「An American in Paris」の作曲者は誰ですか？",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "「Porgy and Bess」の作曲者は誰ですか？",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Wer komponierte „Symphony No. 5 in C minor“?",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Symphony No. 9 in D minor“?",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „The Four Seasons“?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Well-Tempered Clavier“?",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Brandenburg Concertos“?",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Mass in B minor“?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Eine kleine Nachtmusik“?",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Magic Flute“?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Don Giovanni“?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Requiem in D minor, K. 626“?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Swan Lake“?",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Nutcracker“?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „The Sleeping Beauty“?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Symphony No. 6, Pathétique“?",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „The Rite of Spring“?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Firebird“?",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Petrushka“?",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Pictures at an Exhibition“?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Night on Bald Mountain“?",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Clair de lune“?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „La Mer“?",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Boléro“?",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Daphnis et Chloé“?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „The Planets“?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Enigma Variations“?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Symphony No. 9, From the New World“?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Slavonic Dances“?",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „The Moldau“?",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Peer Gynt“?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „In the Hall of the Mountain King“?",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Finlandia“?",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „The Swan of Tuonela“?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Scheherazade“?",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Flight of the Bumblebee“?",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Symphony No. 1 in C minor“?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Hungarian Dances“?",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „The Blue Danube“?",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „The Radetzky March“?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Barber of Seville“?",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „William Tell Overture“?",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „La traviata“?",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Aida“?",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Rigoletto“?",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Carmen“?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Pearl Fishers“?",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „The Nutcracker Suite“?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „The Sorcerer's Apprentice“?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Carnival of the Animals“?",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Symphony No. 3, Organ“?",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Danse macabre“?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Four Last Songs“?",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Also sprach Zarathustra“?",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Tristan und Isolde“?",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Parsifal“?",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „The Flying Dutchman“?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Orfeo ed Euridice“?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Orpheus in the Underworld“?",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Creation“?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Surprise Symphony“?",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Moonlight Sonata“?",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Fidelio“?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Emperor Concerto“?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Water Music“?",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Messiah“?",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Music for the Royal Fireworks“?",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „The Art of Fugue“?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Goldberg Variations“?",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Seasons, Op. 37a“?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Gymnopédies“?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Gnossiennes“?",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Hungarian Rhapsodies“?",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Les préludes“?",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Symphonie fantastique“?",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Trojans“?",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Piano Concerto in A minor, Op. 16“?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „The Lyric Pieces“?",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „The Lark Ascending“?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Fantasia on a Theme by Thomas Tallis“?",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Ruslan and Lyudmila“?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „A Life for the Tsar“?",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „The Love for Three Oranges“?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Peter and the Wolf“?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Romeo and Juliet, ballet“?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Wer komponierte „Symphony No. 7, Leningrad“?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Jazz Suite No. 2“?",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „The Gadfly, suite“?",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Spartacus“?",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Gayane“?",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „Adagio for Strings“?",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Wer komponierte „Appalachian Spring“?",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Rhapsody in Blue“?",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Wer komponierte „An American in Paris“?",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Wer komponierte „Porgy and Bess“?",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Qui a composé « Symphony No. 5 in C minor » ?",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Symphony No. 9 in D minor » ?",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « The Four Seasons » ?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Well-Tempered Clavier » ?",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Brandenburg Concertos » ?",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Mass in B minor » ?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Eine kleine Nachtmusik » ?",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Magic Flute » ?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Don Giovanni » ?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Requiem in D minor, K. 626 » ?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Swan Lake » ?",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Nutcracker » ?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « The Sleeping Beauty » ?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Symphony No. 6, Pathétique » ?",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « The Rite of Spring » ?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Firebird » ?",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Petrushka » ?",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Pictures at an Exhibition » ?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Night on Bald Mountain » ?",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Clair de lune » ?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « La Mer » ?",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Boléro » ?",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Daphnis et Chloé » ?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « The Planets » ?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Enigma Variations » ?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Symphony No. 9, From the New World » ?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Slavonic Dances » ?",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « The Moldau » ?",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Peer Gynt » ?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « In the Hall of the Mountain King » ?",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Finlandia » ?",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « The Swan of Tuonela » ?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Scheherazade » ?",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Flight of the Bumblebee » ?",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Symphony No. 1 in C minor » ?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Hungarian Dances » ?",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « The Blue Danube » ?",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « The Radetzky March » ?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Barber of Seville » ?",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « William Tell Overture » ?",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « La traviata » ?",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Aida » ?",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Rigoletto » ?",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Carmen » ?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Pearl Fishers » ?",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « The Nutcracker Suite » ?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « The Sorcerer's Apprentice » ?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Carnival of the Animals » ?",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Symphony No. 3, Organ » ?",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Danse macabre » ?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Four Last Songs » ?",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Also sprach Zarathustra » ?",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Tristan und Isolde » ?",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Parsifal » ?",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « The Flying Dutchman » ?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Orfeo ed Euridice » ?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Orpheus in the Underworld » ?",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Creation » ?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Surprise Symphony » ?",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Moonlight Sonata » ?",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Fidelio » ?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Emperor Concerto » ?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Water Music » ?",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Messiah » ?",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Music for the Royal Fireworks » ?",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « The Art of Fugue » ?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Goldberg Variations » ?",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Seasons, Op. 37a » ?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Gymnopédies » ?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Gnossiennes » ?",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Hungarian Rhapsodies » ?",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Les préludes » ?",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Symphonie fantastique » ?",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Trojans » ?",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Piano Concerto in A minor, Op. 16 » ?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « The Lyric Pieces » ?",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « The Lark Ascending » ?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Fantasia on a Theme by Thomas Tallis » ?",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Ruslan and Lyudmila » ?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « A Life for the Tsar » ?",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « The Love for Three Oranges » ?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Peter and the Wolf » ?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Romeo and Juliet, ballet » ?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Qui a composé « Symphony No. 7, Leningrad » ?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Jazz Suite No. 2 » ?",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « The Gadfly, suite » ?",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Spartacus » ?",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Gayane » ?",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « Adagio for Strings » ?",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Qui a composé « Appalachian Spring » ?",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Rhapsody in Blue » ?",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Qui a composé « An American in Paris » ?",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Qui a composé « Porgy and Bess » ?",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ],
+  [
+   {
+    "Text": "Quem compôs «Symphony No. 5 in C minor»?",
+    "Options": [
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Bedřich Smetana",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Symphony No. 9 in D minor»?",
+    "Options": [
+     "Samuel Barber",
+     "Ludwig van Beethoven",
+     "Gioachino Rossini",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «The Four Seasons»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Mikhail Glinka",
+     "Antonio Vivaldi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Well-Tempered Clavier»?",
+    "Options": [
+     "Johannes Brahms",
+     "Johann Sebastian Bach",
+     "Camille Saint-Saëns",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Brandenburg Concertos»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Johann Sebastian Bach",
+     "Joseph Haydn",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Mass in B minor»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Gustav Holst",
+     "Antonio Vivaldi",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Eine kleine Nachtmusik»?",
+    "Options": [
+     "Giuseppe Verdi",
+     "Paul Dukas",
+     "Richard Strauss",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Magic Flute»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Antonio Vivaldi",
+     "Wolfgang Amadeus Mozart",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Don Giovanni»?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Modest Mussorgsky",
+     "Igor Stravinsky",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Requiem in D minor, K. 626»?",
+    "Options": [
+     "Wolfgang Amadeus Mozart",
+     "Richard Strauss",
+     "Johannes Brahms",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Swan Lake»?",
+    "Options": [
+     "George Frideric Handel",
+     "Wolfgang Amadeus Mozart",
+     "Nikolai Rimsky-Korsakov",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Nutcracker»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Gustav Holst",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «The Sleeping Beauty»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johann Strauss I",
+     "Franz Liszt",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Symphony No. 6, Pathétique»?",
+    "Options": [
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «The Rite of Spring»?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Ludwig van Beethoven",
+     "Igor Stravinsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Firebird»?",
+    "Options": [
+     "Gustav Holst",
+     "Pyotr Ilyich Tchaikovsky",
+     "Igor Stravinsky",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Petrushka»?",
+    "Options": [
+     "Igor Stravinsky",
+     "Jean Sibelius",
+     "Johann Strauss II",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Pictures at an Exhibition»?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Georges Bizet",
+     "Gioachino Rossini",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Night on Bald Mountain»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Clair de lune»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Joseph Haydn",
+     "Camille Saint-Saëns",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «La Mer»?",
+    "Options": [
+     "Jacques Offenbach",
+     "Claude Debussy",
+     "George Gershwin",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Boléro»?",
+    "Options": [
+     "Maurice Ravel",
+     "Ralph Vaughan Williams",
+     "Paul Dukas",
+     "Claude Debussy"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Daphnis et Chloé»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Maurice Ravel",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «The Planets»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edvard Grieg",
+     "Gustav Holst",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Enigma Variations»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Edward Elgar",
+     "Pyotr Ilyich Tchaikovsky",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Symphony No. 9, From the New World»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Ludwig van Beethoven",
+     "Antonín Dvořák",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Slavonic Dances»?",
+    "Options": [
+     "Richard Strauss",
+     "Antonín Dvořák",
+     "Franz Liszt",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «The Moldau»?",
+    "Options": [
+     "Bedřich Smetana",
+     "Joseph Haydn",
+     "Samuel Barber",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Peer Gynt»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Jacques Offenbach",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «In the Hall of the Mountain King»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Modest Mussorgsky",
+     "Joseph Haydn",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Finlandia»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Jean Sibelius",
+     "Jacques Offenbach",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «The Swan of Tuonela»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Pyotr Ilyich Tchaikovsky",
+     "Jean Sibelius"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Scheherazade»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Mikhail Glinka",
+     "Richard Wagner",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Flight of the Bumblebee»?",
+    "Options": [
+     "Samuel Barber",
+     "Nikolai Rimsky-Korsakov",
+     "George Frideric Handel",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Symphony No. 1 in C minor»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Johannes Brahms",
+     "George Frideric Handel",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Hungarian Dances»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Dmitri Shostakovich",
+     "Johannes Brahms",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «The Blue Danube»?",
+    "Options": [
+     "Johannes Brahms",
+     "Claude Debussy",
+     "Johann Strauss II",
+     "Richard Wagner"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «The Radetzky March»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "Richard Strauss",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Barber of Seville»?",
+    "Options": [
+     "Antonín Dvořák",
+     "Gioachino Rossini",
+     "Richard Strauss",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «William Tell Overture»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Gustav Holst",
+     "Bedřich Smetana",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «La traviata»?",
+    "Options": [
+     "George Frideric Handel",
+     "Giuseppe Verdi",
+     "Johann Strauss II",
+     "Johannes Brahms"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Aida»?",
+    "Options": [
+     "Edvard Grieg",
+     "Giuseppe Verdi",
+     "Johann Sebastian Bach",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Rigoletto»?",
+    "Options": [
+     "Richard Wagner",
+     "Johann Sebastian Bach",
+     "Franz Liszt",
+     "Giuseppe Verdi"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Carmen»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Samuel Barber",
+     "Jacques Offenbach",
+     "Georges Bizet"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Pearl Fishers»?",
+    "Options": [
+     "Gustav Holst",
+     "Georges Bizet",
+     "Richard Wagner",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «The Nutcracker Suite»?",
+    "Options": [
+     "Pyotr Ilyich Tchaikovsky",
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «The Sorcerer's Apprentice»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Aram Khachaturian",
+     "Johann Strauss I",
+     "Paul Dukas"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Carnival of the Animals»?",
+    "Options": [
+     "Johann Strauss I",
+     "Paul Dukas",
+     "Camille Saint-Saëns",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Symphony No. 3, Organ»?",
+    "Options": [
+     "Claude Debussy",
+     "Richard Wagner",
+     "Camille Saint-Saëns",
+     "Richard Strauss"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Danse macabre»?",
+    "Options": [
+     "Gioachino Rossini",
+     "Aaron Copland",
+     "Richard Wagner",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Four Last Songs»?",
+    "Options": [
+     "Richard Strauss",
+     "Camille Saint-Saëns",
+     "Richard Wagner",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Also sprach Zarathustra»?",
+    "Options": [
+     "Aram Khachaturian",
+     "Richard Strauss",
+     "Mikhail Glinka",
+     "Gioachino Rossini"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Tristan und Isolde»?",
+    "Options": [
+     "Franz Liszt",
+     "Aram Khachaturian",
+     "Richard Wagner",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Parsifal»?",
+    "Options": [
+     "Richard Wagner",
+     "Gustav Holst",
+     "Jean Sibelius",
+     "Sergei Prokofiev"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «The Flying Dutchman»?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Pyotr Ilyich Tchaikovsky",
+     "Maurice Ravel"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Orfeo ed Euridice»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Joseph Haydn",
+     "Johannes Brahms",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Orpheus in the Underworld»?",
+    "Options": [
+     "Claude Debussy",
+     "Wolfgang Amadeus Mozart",
+     "Camille Saint-Saëns",
+     "Jacques Offenbach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Creation»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Camille Saint-Saëns",
+     "Aaron Copland",
+     "Joseph Haydn"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Surprise Symphony»?",
+    "Options": [
+     "George Gershwin",
+     "Nikolai Rimsky-Korsakov",
+     "Joseph Haydn",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Moonlight Sonata»?",
+    "Options": [
+     "Edward Elgar",
+     "George Gershwin",
+     "Ludwig van Beethoven",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Fidelio»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Ludwig van Beethoven",
+     "Paul Dukas",
+     "Ralph Vaughan Williams"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Emperor Concerto»?",
+    "Options": [
+     "Dmitri Shostakovich",
+     "Edward Elgar",
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Water Music»?",
+    "Options": [
+     "Aaron Copland",
+     "Modest Mussorgsky",
+     "George Frideric Handel",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Messiah»?",
+    "Options": [
+     "George Frideric Handel",
+     "Camille Saint-Saëns",
+     "Pyotr Ilyich Tchaikovsky",
+     "Edward Elgar"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Music for the Royal Fireworks»?",
+    "Options": [
+     "Hector Berlioz",
+     "Jean Sibelius",
+     "George Frideric Handel",
+     "Johann Strauss I"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «The Art of Fugue»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Gustav Holst"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Goldberg Variations»?",
+    "Options": [
+     "Ludwig van Beethoven",
+     "Christoph Willibald Gluck",
+     "George Gershwin",
+     "Johann Sebastian Bach"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Seasons, Op. 37a»?",
+    "Options": [
+     "Richard Wagner",
+     "Edvard Grieg",
+     "Aaron Copland",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Gymnopédies»?",
+    "Options": [
+     "Modest Mussorgsky",
+     "Erik Satie",
+     "Edvard Grieg",
+     "Camille Saint-Saëns"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Gnossiennes»?",
+    "Options": [
+     "Christoph Willibald Gluck",
+     "Richard Strauss",
+     "Nikolai Rimsky-Korsakov",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Hungarian Rhapsodies»?",
+    "Options": [
+     "Johann Strauss II",
+     "Georges Bizet",
+     "Erik Satie",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Les préludes»?",
+    "Options": [
+     "Jacques Offenbach",
+     "Franz Liszt",
+     "Mikhail Glinka",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Symphonie fantastique»?",
+    "Options": [
+     "Edward Elgar",
+     "Aram Khachaturian",
+     "Samuel Barber",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Trojans»?",
+    "Options": [
+     "Johann Strauss I",
+     "Edvard Grieg",
+     "Hector Berlioz",
+     "George Frideric Handel"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Piano Concerto in A minor, Op. 16»?",
+    "Options": [
+     "Antonio Vivaldi",
+     "Sergei Prokofiev",
+     "Johann Strauss II",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «The Lyric Pieces»?",
+    "Options": [
+     "Edvard Grieg",
+     "Camille Saint-Saëns",
+     "Richard Strauss",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «The Lark Ascending»?",
+    "Options": [
+     "Ralph Vaughan Williams",
+     "George Gershwin",
+     "Hector Berlioz",
+     "Wolfgang Amadeus Mozart"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Fantasia on a Theme by Thomas Tallis»?",
+    "Options": [
+     "Edward Elgar",
+     "Ralph Vaughan Williams",
+     "Wolfgang Amadeus Mozart",
+     "Erik Satie"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Ruslan and Lyudmila»?",
+    "Options": [
+     "Jean Sibelius",
+     "Pyotr Ilyich Tchaikovsky",
+     "Mikhail Glinka",
+     "Edvard Grieg"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «A Life for the Tsar»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Edvard Grieg",
+     "Johannes Brahms",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «The Love for Three Oranges»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johannes Brahms",
+     "Aaron Copland",
+     "Antonín Dvořák"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Peter and the Wolf»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Antonín Dvořák",
+     "Bedřich Smetana",
+     "Samuel Barber"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Romeo and Juliet, ballet»?",
+    "Options": [
+     "Sergei Prokofiev",
+     "Johann Strauss I",
+     "Pyotr Ilyich Tchaikovsky",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Quem compôs «Symphony No. 7, Leningrad»?",
+    "Options": [
+     "Johann Sebastian Bach",
+     "Dmitri Shostakovich",
+     "Igor Stravinsky",
+     "Mikhail Glinka"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Jazz Suite No. 2»?",
+    "Options": [
+     "Gustav Holst",
+     "Aram Khachaturian",
+     "Dmitri Shostakovich",
+     "Hector Berlioz"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «The Gadfly, suite»?",
+    "Options": [
+     "Mikhail Glinka",
+     "Dmitri Shostakovich",
+     "Antonio Vivaldi",
+     "Modest Mussorgsky"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Spartacus»?",
+    "Options": [
+     "Erik Satie",
+     "Modest Mussorgsky",
+     "Ludwig van Beethoven",
+     "Aram Khachaturian"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Gayane»?",
+    "Options": [
+     "Samuel Barber",
+     "Aram Khachaturian",
+     "Camille Saint-Saëns",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «Adagio for Strings»?",
+    "Options": [
+     "Johannes Brahms",
+     "Igor Stravinsky",
+     "Samuel Barber",
+     "Ludwig van Beethoven"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Quem compôs «Appalachian Spring»?",
+    "Options": [
+     "George Gershwin",
+     "Joseph Haydn",
+     "Johann Strauss I",
+     "Aaron Copland"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Rhapsody in Blue»?",
+    "Options": [
+     "Aram Khachaturian",
+     "George Gershwin",
+     "Christoph Willibald Gluck",
+     "Johann Strauss II"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Quem compôs «An American in Paris»?",
+    "Options": [
+     "Johann Strauss I",
+     "Antonio Vivaldi",
+     "Nikolai Rimsky-Korsakov",
+     "George Gershwin"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Quem compôs «Porgy and Bess»?",
+    "Options": [
+     "George Gershwin",
+     "Giuseppe Verdi",
+     "Gustav Holst",
+     "Franz Liszt"
+    ],
+    "CorrectIndex": 0
+   }
+  ]
+ ]
+}

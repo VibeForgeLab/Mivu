@@ -10,6 +10,16 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 Проводишь много времени за компьютером, а на учёбу всё не хватает времени? Mivu помогает найти место для коротких повторений в течение дня. Выбери темы, настрой частоту вопросов и подстрой обучение под свой график.
 
+## Что нового в Mivu 1.6
+
+**100 тем · 260 наборов · 32 112 заданий на каждом языке интерфейса.** Встроенный каталог работает без интернета. Найдите тему, выберите уровень и добавьте набор в свои вопросы. Можно учить флаги и столицы, решать задачи по физике и химии, практиковаться в Python, C# и командах Linux, изучать сольфеджио и историю живописи.
+
+- Восемь языков, по 711 карточек на каждый. Выберите слово по картинке и посмотрите перевод после ответа. Уровни A1–C2 условные. Упражнений на грамматику нет.
+- Теперь можно добавить сразу несколько уровней одной темы. Расширили практику Bash и исправили чередование вопросов с одинаковым заголовком.
+- При первом запуске уже есть одна тема для примера. В справке можно скопировать шаблон для своих TXT. Напоминание о работе в трее появляется один раз за всё время использования профиля.
+
+[Все наборы](catalog/inventory.tsv) · [1.6.0](https://github.com/VibeForgeLab/Mivu/releases/tag/v1.6.0) · [©](src/Assets/catalog-notices.txt)
+
 ## Запуск
 
 **1. [Скачать для Windows · MivuSetup.exe](https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe)**
@@ -21,7 +31,7 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 <details>
 <summary>2. Другой вариант · ZIP</summary>
 
-Скачайте и распакуйте [Mivu 1.5 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu-1.5.zip), затем запустите `Mivu.exe` из распакованной папки. Файлы должны лежать рядом. Нужен Windows 10/11 x64 и .NET Desktop Runtime 10 с сайта [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Скачайте и распакуйте [Mivu 1.6 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.6.0/Mivu-1.6.zip), затем запустите `Mivu.exe` из распакованной папки. Файлы должны лежать рядом. Нужен Windows 10/11 x64 и .NET Desktop Runtime 10 с сайта [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 </details>
 
@@ -42,7 +52,6 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 </details>
 
-**В планах** — встроенный каталог тем, из которого можно будет добавлять вопросы.
 
 ## Импорт вопросов
 

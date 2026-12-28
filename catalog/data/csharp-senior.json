@@ -1,0 +1,8034 @@
+{
+ "Id": "csharp-senior",
+ "Titles": [
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#",
+  "C#"
+ ],
+ "Category": "tech",
+ "Level": "senior",
+ "Count": 100,
+ "Questions": [
+  [
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Что выведет код?\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Что выведет код?\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Что выведет код?\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "What does this code print?\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "What does this code print?\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "What does this code print?\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "What does this code print?\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "¿Qué imprime este código?\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "¿Qué imprime este código?\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "这段代码输出什么？\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "这段代码输出什么？\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "这段代码输出什么？\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "このコードの出力は？\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "このコードの出力は？\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "このコードの出力は？\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Was gibt der Code aus?\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Was gibt der Code aus?\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Que produit ce code ?\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Que produit ce code ?\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Que produit ce code ?\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ],
+  [
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 2, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 3 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "11",
+     "12",
+     "14",
+     "13"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 4;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "6",
+     "7",
+     "4",
+     "5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 5 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 6).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "7",
+     "5",
+     "4",
+     "6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 7;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "7",
+     "8",
+     "6",
+     "9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 8 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "8",
+     "11",
+     "10",
+     "9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 9, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 10, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "10",
+     "12",
+     "9",
+     "11"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(11);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 12, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "24",
+     "27",
+     "26",
+     "25"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 13 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "32",
+     "33",
+     "34",
+     "31"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 14;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "15",
+     "17",
+     "16",
+     "14"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 15 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 16).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "16",
+     "14",
+     "17",
+     "15"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 17;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "16",
+     "19",
+     "17",
+     "18"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 18 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "19",
+     "18",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 19, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 20, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "22",
+     "19",
+     "20",
+     "21"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(21);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "0",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 22, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "47",
+     "45",
+     "44",
+     "46"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 23 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "52",
+     "54",
+     "51",
+     "53"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 24;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "24",
+     "27",
+     "25",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 25 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "26",
+     "24",
+     "25",
+     "27"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 26).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "26",
+     "25",
+     "27",
+     "24"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 27;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "28",
+     "29",
+     "27",
+     "26"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 28 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "28",
+     "29",
+     "31",
+     "30"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 29, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 30, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "31",
+     "29",
+     "32",
+     "30"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(31);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 32, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "66",
+     "65",
+     "64",
+     "67"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 33 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "74",
+     "71",
+     "73",
+     "72"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 34;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "36",
+     "37",
+     "34",
+     "35"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 35 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "34",
+     "35",
+     "37",
+     "36"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 36).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "36",
+     "35",
+     "34",
+     "37"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 37;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 38 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "40",
+     "38",
+     "39",
+     "41"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 39, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 40, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "42",
+     "40",
+     "41",
+     "39"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(41);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 42, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "86",
+     "85",
+     "87",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 43 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "94",
+     "92",
+     "93",
+     "91"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 44;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "47",
+     "46",
+     "44",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 45 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "47",
+     "44",
+     "46",
+     "45"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 46).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "46",
+     "45",
+     "47",
+     "44"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 47;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "47",
+     "46",
+     "48",
+     "49"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 48 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "51",
+     "48",
+     "50",
+     "49"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 49, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 50, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "49",
+     "51",
+     "50",
+     "52"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(51);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 52, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "105",
+     "107",
+     "106",
+     "104"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 53 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "111",
+     "112",
+     "114",
+     "113"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 54;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "54",
+     "56",
+     "55",
+     "57"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 55 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 56).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "55",
+     "57",
+     "54",
+     "56"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 57;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "58",
+     "59",
+     "56",
+     "57"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 58 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "58",
+     "61",
+     "60",
+     "59"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 59, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "1",
+     "3",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 60, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "59",
+     "62",
+     "60",
+     "61"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(61);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "0",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 62, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "124",
+     "125",
+     "126",
+     "127"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 63 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "133",
+     "134",
+     "132",
+     "131"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 64;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "64",
+     "67",
+     "65",
+     "66"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 65 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "65",
+     "67",
+     "66",
+     "64"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 66).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "67",
+     "66",
+     "65",
+     "64"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 67;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "67",
+     "69",
+     "68",
+     "66"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 68 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "68",
+     "71",
+     "70",
+     "69"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 69, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "4",
+     "3",
+     "1",
+     "2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 70, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "71",
+     "70",
+     "72",
+     "69"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(71);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 72, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "144",
+     "147",
+     "146",
+     "145"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 73 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "153",
+     "152",
+     "151",
+     "154"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 74;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "76",
+     "74",
+     "77",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 75 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "74",
+     "76",
+     "75",
+     "77"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 76).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "77",
+     "74",
+     "76",
+     "75"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 77;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "77",
+     "78",
+     "79",
+     "76"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 78 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "79",
+     "78",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 79, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 80, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "82",
+     "79",
+     "80",
+     "81"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(81);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "1",
+     "3",
+     "0",
+     "2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 82, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "165",
+     "164",
+     "166",
+     "167"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 83 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "172",
+     "174",
+     "173",
+     "171"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 84;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "85",
+     "87",
+     "84",
+     "86"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 85 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "87",
+     "85",
+     "86",
+     "84"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 86).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "84",
+     "86",
+     "85",
+     "87"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 87;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "86",
+     "87",
+     "89",
+     "88"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 88 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "88",
+     "90",
+     "91",
+     "89"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 89, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 90, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "92",
+     "91",
+     "90",
+     "89"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(91);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[] { 92, 3 };\nvar b = (int[])a.Clone();\nb[0]++;\nConsole.WriteLine(a[0] + b[0]);",
+    "Options": [
+     "184",
+     "185",
+     "187",
+     "186"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 93 };\nvar q = a.Select(x => x * 2);\na.Add(3);\nConsole.WriteLine(q.Sum());",
+    "Options": [
+     "193",
+     "191",
+     "194",
+     "192"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "O que este código imprime?\nint x = 94;\nFunc<int> f = () => x;\nx++;\nConsole.WriteLine(f());",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 95 };\nvar b = a.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "95",
+     "96",
+     "97",
+     "94"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = Enumerable.Range(0, 96).ToList();\nvar q = a.Where(x => x > 0).ToArray();\na.Clear();\nConsole.WriteLine(q.Length);",
+    "Options": [
+     "97",
+     "94",
+     "95",
+     "96"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new Dictionary<int,int>();\na[0] = 97;\nConsole.WriteLine(a.GetValueOrDefault(0));",
+    "Options": [
+     "99",
+     "97",
+     "96",
+     "98"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new List<int> { 98 };\nIEnumerable<int> q = a.Select(x => x + 1);\nvar b = q.ToArray();\na[0]++;\nConsole.WriteLine(b[0]);",
+    "Options": [
+     "99",
+     "98",
+     "100",
+     "101"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar a = new int[,] { { 99, 2 } };\nConsole.WriteLine(a.Length);",
+    "Options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "O que este código imprime?\nvar t = (A: 100, B: 2);\nvar u = t;\nu.A++;\nConsole.WriteLine(t.A);",
+    "Options": [
+     "101",
+     "100",
+     "99",
+     "102"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "O que este código imprime?\nvar s = new Stack<int>();\ns.Push(101);\nvar x = s.Peek();\nConsole.WriteLine(s.Count);",
+    "Options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "CorrectIndex": 1
+   }
+  ]
+ ]
+}

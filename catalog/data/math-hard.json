@@ -1,0 +1,9634 @@
+{
+ "Id": "math-hard",
+ "Titles": [
+  "Арифметика и алгебра",
+  "Arithmetic and algebra",
+  "Aritmética y álgebra",
+  "算术与代数",
+  "算数と代数",
+  "Arithmetik und Algebra",
+  "Arithmétique et algèbre",
+  "Aritmética e álgebra"
+ ],
+ "Category": "science",
+ "Level": "hard",
+ "Count": 120,
+ "Questions": [
+  [
+   {
+    "Text": "Найдите производную 2x^2 по x.",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 3x^2 по x.",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 4x^2 по x.",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 5x^2 по x.",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 6x^2 по x.",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 7x^2 по x.",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 8x^2 по x.",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 9x^2 по x.",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 10x^2 по x.",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 11x^2 по x.",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 12x^2 по x.",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 13x^2 по x.",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 2x^3 по x.",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 3x^3 по x.",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 4x^3 по x.",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 5x^3 по x.",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 6x^3 по x.",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 7x^3 по x.",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 8x^3 по x.",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 9x^3 по x.",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 10x^3 по x.",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 11x^3 по x.",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 12x^3 по x.",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 13x^3 по x.",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 2x^4 по x.",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 3x^4 по x.",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 4x^4 по x.",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 5x^4 по x.",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 6x^4 по x.",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 7x^4 по x.",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 8x^4 по x.",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 9x^4 по x.",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 10x^4 по x.",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 11x^4 по x.",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 12x^4 по x.",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 13x^4 по x.",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 2x^5 по x.",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 3x^5 по x.",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 4x^5 по x.",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 5x^5 по x.",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 6x^5 по x.",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 7x^5 по x.",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 8x^5 по x.",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 9x^5 по x.",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 10x^5 по x.",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 11x^5 по x.",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 12x^5 по x.",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 13x^5 по x.",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 2x^6 по x.",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 3x^6 по x.",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 4x^6 по x.",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 5x^6 по x.",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 6x^6 по x.",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 7x^6 по x.",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 8x^6 по x.",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 9x^6 по x.",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 10x^6 по x.",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 11x^6 по x.",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 12x^6 по x.",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 13x^6 по x.",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 2x^7 по x.",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 3x^7 по x.",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 4x^7 по x.",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 5x^7 по x.",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 6x^7 по x.",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 7x^7 по x.",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 8x^7 по x.",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 9x^7 по x.",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 10x^7 по x.",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 11x^7 по x.",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 12x^7 по x.",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 13x^7 по x.",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 2x^8 по x.",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 3x^8 по x.",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 4x^8 по x.",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 5x^8 по x.",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 6x^8 по x.",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 7x^8 по x.",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 8x^8 по x.",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 9x^8 по x.",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 10x^8 по x.",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 11x^8 по x.",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 12x^8 по x.",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 13x^8 по x.",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 2x^9 по x.",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 3x^9 по x.",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 4x^9 по x.",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 5x^9 по x.",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 6x^9 по x.",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 7x^9 по x.",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 8x^9 по x.",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 9x^9 по x.",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 10x^9 по x.",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 11x^9 по x.",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 12x^9 по x.",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 13x^9 по x.",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 2x^10 по x.",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 3x^10 по x.",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 4x^10 по x.",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 5x^10 по x.",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 6x^10 по x.",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 7x^10 по x.",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 8x^10 по x.",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 9x^10 по x.",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 10x^10 по x.",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 11x^10 по x.",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 12x^10 по x.",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 13x^10 по x.",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 2x^11 по x.",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 3x^11 по x.",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 4x^11 по x.",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 5x^11 по x.",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 6x^11 по x.",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Найдите производную 7x^11 по x.",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Найдите производную 8x^11 по x.",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 9x^11 по x.",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 10x^11 по x.",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 11x^11 по x.",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Найдите производную 12x^11 по x.",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Найдите производную 13x^11 по x.",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Differentiate 2x^2 with respect to x.",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 3x^2 with respect to x.",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 4x^2 with respect to x.",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 5x^2 with respect to x.",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 6x^2 with respect to x.",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 7x^2 with respect to x.",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 8x^2 with respect to x.",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 9x^2 with respect to x.",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 10x^2 with respect to x.",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 11x^2 with respect to x.",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 12x^2 with respect to x.",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 13x^2 with respect to x.",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 2x^3 with respect to x.",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 3x^3 with respect to x.",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 4x^3 with respect to x.",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 5x^3 with respect to x.",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 6x^3 with respect to x.",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 7x^3 with respect to x.",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 8x^3 with respect to x.",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 9x^3 with respect to x.",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 10x^3 with respect to x.",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 11x^3 with respect to x.",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 12x^3 with respect to x.",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 13x^3 with respect to x.",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 2x^4 with respect to x.",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 3x^4 with respect to x.",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 4x^4 with respect to x.",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 5x^4 with respect to x.",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 6x^4 with respect to x.",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 7x^4 with respect to x.",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 8x^4 with respect to x.",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 9x^4 with respect to x.",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 10x^4 with respect to x.",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 11x^4 with respect to x.",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 12x^4 with respect to x.",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 13x^4 with respect to x.",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 2x^5 with respect to x.",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 3x^5 with respect to x.",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 4x^5 with respect to x.",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 5x^5 with respect to x.",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 6x^5 with respect to x.",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 7x^5 with respect to x.",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 8x^5 with respect to x.",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 9x^5 with respect to x.",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 10x^5 with respect to x.",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 11x^5 with respect to x.",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 12x^5 with respect to x.",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 13x^5 with respect to x.",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 2x^6 with respect to x.",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 3x^6 with respect to x.",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 4x^6 with respect to x.",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 5x^6 with respect to x.",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 6x^6 with respect to x.",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 7x^6 with respect to x.",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 8x^6 with respect to x.",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 9x^6 with respect to x.",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 10x^6 with respect to x.",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 11x^6 with respect to x.",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 12x^6 with respect to x.",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 13x^6 with respect to x.",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 2x^7 with respect to x.",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 3x^7 with respect to x.",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 4x^7 with respect to x.",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 5x^7 with respect to x.",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 6x^7 with respect to x.",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 7x^7 with respect to x.",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 8x^7 with respect to x.",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 9x^7 with respect to x.",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 10x^7 with respect to x.",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 11x^7 with respect to x.",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 12x^7 with respect to x.",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 13x^7 with respect to x.",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 2x^8 with respect to x.",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 3x^8 with respect to x.",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 4x^8 with respect to x.",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 5x^8 with respect to x.",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 6x^8 with respect to x.",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 7x^8 with respect to x.",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 8x^8 with respect to x.",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 9x^8 with respect to x.",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 10x^8 with respect to x.",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 11x^8 with respect to x.",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 12x^8 with respect to x.",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 13x^8 with respect to x.",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 2x^9 with respect to x.",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 3x^9 with respect to x.",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 4x^9 with respect to x.",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 5x^9 with respect to x.",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 6x^9 with respect to x.",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 7x^9 with respect to x.",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 8x^9 with respect to x.",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 9x^9 with respect to x.",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 10x^9 with respect to x.",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 11x^9 with respect to x.",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 12x^9 with respect to x.",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 13x^9 with respect to x.",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 2x^10 with respect to x.",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 3x^10 with respect to x.",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 4x^10 with respect to x.",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 5x^10 with respect to x.",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 6x^10 with respect to x.",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 7x^10 with respect to x.",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 8x^10 with respect to x.",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 9x^10 with respect to x.",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 10x^10 with respect to x.",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 11x^10 with respect to x.",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 12x^10 with respect to x.",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 13x^10 with respect to x.",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 2x^11 with respect to x.",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 3x^11 with respect to x.",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 4x^11 with respect to x.",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 5x^11 with respect to x.",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 6x^11 with respect to x.",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Differentiate 7x^11 with respect to x.",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Differentiate 8x^11 with respect to x.",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 9x^11 with respect to x.",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 10x^11 with respect to x.",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 11x^11 with respect to x.",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Differentiate 12x^11 with respect to x.",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Differentiate 13x^11 with respect to x.",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Deriva 2x^2 respecto de x.",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 3x^2 respecto de x.",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 4x^2 respecto de x.",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 5x^2 respecto de x.",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 6x^2 respecto de x.",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 7x^2 respecto de x.",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 8x^2 respecto de x.",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 9x^2 respecto de x.",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 10x^2 respecto de x.",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 11x^2 respecto de x.",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 12x^2 respecto de x.",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 13x^2 respecto de x.",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 2x^3 respecto de x.",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 3x^3 respecto de x.",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 4x^3 respecto de x.",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 5x^3 respecto de x.",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 6x^3 respecto de x.",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 7x^3 respecto de x.",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 8x^3 respecto de x.",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 9x^3 respecto de x.",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 10x^3 respecto de x.",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 11x^3 respecto de x.",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 12x^3 respecto de x.",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 13x^3 respecto de x.",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 2x^4 respecto de x.",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 3x^4 respecto de x.",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 4x^4 respecto de x.",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 5x^4 respecto de x.",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 6x^4 respecto de x.",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 7x^4 respecto de x.",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 8x^4 respecto de x.",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 9x^4 respecto de x.",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 10x^4 respecto de x.",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 11x^4 respecto de x.",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 12x^4 respecto de x.",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 13x^4 respecto de x.",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 2x^5 respecto de x.",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 3x^5 respecto de x.",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 4x^5 respecto de x.",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 5x^5 respecto de x.",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 6x^5 respecto de x.",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 7x^5 respecto de x.",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 8x^5 respecto de x.",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 9x^5 respecto de x.",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 10x^5 respecto de x.",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 11x^5 respecto de x.",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 12x^5 respecto de x.",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 13x^5 respecto de x.",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 2x^6 respecto de x.",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 3x^6 respecto de x.",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 4x^6 respecto de x.",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 5x^6 respecto de x.",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 6x^6 respecto de x.",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 7x^6 respecto de x.",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 8x^6 respecto de x.",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 9x^6 respecto de x.",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 10x^6 respecto de x.",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 11x^6 respecto de x.",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 12x^6 respecto de x.",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 13x^6 respecto de x.",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 2x^7 respecto de x.",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 3x^7 respecto de x.",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 4x^7 respecto de x.",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 5x^7 respecto de x.",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 6x^7 respecto de x.",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 7x^7 respecto de x.",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 8x^7 respecto de x.",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 9x^7 respecto de x.",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 10x^7 respecto de x.",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 11x^7 respecto de x.",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 12x^7 respecto de x.",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 13x^7 respecto de x.",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 2x^8 respecto de x.",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 3x^8 respecto de x.",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 4x^8 respecto de x.",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 5x^8 respecto de x.",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 6x^8 respecto de x.",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 7x^8 respecto de x.",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 8x^8 respecto de x.",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 9x^8 respecto de x.",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 10x^8 respecto de x.",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 11x^8 respecto de x.",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 12x^8 respecto de x.",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 13x^8 respecto de x.",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 2x^9 respecto de x.",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 3x^9 respecto de x.",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 4x^9 respecto de x.",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 5x^9 respecto de x.",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 6x^9 respecto de x.",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 7x^9 respecto de x.",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 8x^9 respecto de x.",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 9x^9 respecto de x.",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 10x^9 respecto de x.",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 11x^9 respecto de x.",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 12x^9 respecto de x.",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 13x^9 respecto de x.",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 2x^10 respecto de x.",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 3x^10 respecto de x.",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 4x^10 respecto de x.",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 5x^10 respecto de x.",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 6x^10 respecto de x.",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 7x^10 respecto de x.",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 8x^10 respecto de x.",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 9x^10 respecto de x.",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 10x^10 respecto de x.",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 11x^10 respecto de x.",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 12x^10 respecto de x.",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 13x^10 respecto de x.",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 2x^11 respecto de x.",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 3x^11 respecto de x.",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 4x^11 respecto de x.",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 5x^11 respecto de x.",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 6x^11 respecto de x.",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Deriva 7x^11 respecto de x.",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Deriva 8x^11 respecto de x.",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 9x^11 respecto de x.",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 10x^11 respecto de x.",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 11x^11 respecto de x.",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Deriva 12x^11 respecto de x.",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Deriva 13x^11 respecto de x.",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "求 2x^2 对 x 的导数。",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 3x^2 对 x 的导数。",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 4x^2 对 x 的导数。",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 5x^2 对 x 的导数。",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 6x^2 对 x 的导数。",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 7x^2 对 x 的导数。",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 8x^2 对 x 的导数。",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 9x^2 对 x 的导数。",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 10x^2 对 x 的导数。",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 11x^2 对 x 的导数。",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 12x^2 对 x 的导数。",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 13x^2 对 x 的导数。",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 2x^3 对 x 的导数。",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 3x^3 对 x 的导数。",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 4x^3 对 x 的导数。",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 5x^3 对 x 的导数。",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 6x^3 对 x 的导数。",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 7x^3 对 x 的导数。",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 8x^3 对 x 的导数。",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 9x^3 对 x 的导数。",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 10x^3 对 x 的导数。",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 11x^3 对 x 的导数。",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 12x^3 对 x 的导数。",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 13x^3 对 x 的导数。",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 2x^4 对 x 的导数。",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 3x^4 对 x 的导数。",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 4x^4 对 x 的导数。",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 5x^4 对 x 的导数。",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 6x^4 对 x 的导数。",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 7x^4 对 x 的导数。",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 8x^4 对 x 的导数。",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 9x^4 对 x 的导数。",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 10x^4 对 x 的导数。",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 11x^4 对 x 的导数。",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 12x^4 对 x 的导数。",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 13x^4 对 x 的导数。",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 2x^5 对 x 的导数。",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 3x^5 对 x 的导数。",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 4x^5 对 x 的导数。",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 5x^5 对 x 的导数。",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 6x^5 对 x 的导数。",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 7x^5 对 x 的导数。",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 8x^5 对 x 的导数。",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 9x^5 对 x 的导数。",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 10x^5 对 x 的导数。",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 11x^5 对 x 的导数。",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 12x^5 对 x 的导数。",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 13x^5 对 x 的导数。",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 2x^6 对 x 的导数。",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 3x^6 对 x 的导数。",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 4x^6 对 x 的导数。",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 5x^6 对 x 的导数。",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 6x^6 对 x 的导数。",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 7x^6 对 x 的导数。",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 8x^6 对 x 的导数。",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 9x^6 对 x 的导数。",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 10x^6 对 x 的导数。",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 11x^6 对 x 的导数。",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 12x^6 对 x 的导数。",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 13x^6 对 x 的导数。",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 2x^7 对 x 的导数。",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 3x^7 对 x 的导数。",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 4x^7 对 x 的导数。",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 5x^7 对 x 的导数。",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 6x^7 对 x 的导数。",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 7x^7 对 x 的导数。",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 8x^7 对 x 的导数。",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 9x^7 对 x 的导数。",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 10x^7 对 x 的导数。",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 11x^7 对 x 的导数。",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 12x^7 对 x 的导数。",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 13x^7 对 x 的导数。",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 2x^8 对 x 的导数。",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 3x^8 对 x 的导数。",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 4x^8 对 x 的导数。",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 5x^8 对 x 的导数。",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 6x^8 对 x 的导数。",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 7x^8 对 x 的导数。",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 8x^8 对 x 的导数。",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 9x^8 对 x 的导数。",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 10x^8 对 x 的导数。",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 11x^8 对 x 的导数。",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 12x^8 对 x 的导数。",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 13x^8 对 x 的导数。",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 2x^9 对 x 的导数。",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 3x^9 对 x 的导数。",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 4x^9 对 x 的导数。",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 5x^9 对 x 的导数。",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 6x^9 对 x 的导数。",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 7x^9 对 x 的导数。",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 8x^9 对 x 的导数。",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 9x^9 对 x 的导数。",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 10x^9 对 x 的导数。",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 11x^9 对 x 的导数。",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 12x^9 对 x 的导数。",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 13x^9 对 x 的导数。",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 2x^10 对 x 的导数。",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 3x^10 对 x 的导数。",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 4x^10 对 x 的导数。",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 5x^10 对 x 的导数。",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 6x^10 对 x 的导数。",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 7x^10 对 x 的导数。",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 8x^10 对 x 的导数。",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 9x^10 对 x 的导数。",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 10x^10 对 x 的导数。",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 11x^10 对 x 的导数。",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 12x^10 对 x 的导数。",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 13x^10 对 x 的导数。",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 2x^11 对 x 的导数。",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 3x^11 对 x 的导数。",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 4x^11 对 x 的导数。",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 5x^11 对 x 的导数。",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 6x^11 对 x 的导数。",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "求 7x^11 对 x 的导数。",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "求 8x^11 对 x 的导数。",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 9x^11 对 x 的导数。",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 10x^11 对 x 的导数。",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 11x^11 对 x 的导数。",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "求 12x^11 对 x 的导数。",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "求 13x^11 对 x 的导数。",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "2x^2 を x で微分してください。",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "3x^2 を x で微分してください。",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "4x^2 を x で微分してください。",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5x^2 を x で微分してください。",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "6x^2 を x で微分してください。",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "7x^2 を x で微分してください。",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8x^2 を x で微分してください。",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "9x^2 を x で微分してください。",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "10x^2 を x で微分してください。",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "11x^2 を x で微分してください。",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "12x^2 を x で微分してください。",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "13x^2 を x で微分してください。",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "2x^3 を x で微分してください。",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "3x^3 を x で微分してください。",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "4x^3 を x で微分してください。",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5x^3 を x で微分してください。",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "6x^3 を x で微分してください。",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7x^3 を x で微分してください。",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8x^3 を x で微分してください。",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "9x^3 を x で微分してください。",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10x^3 を x で微分してください。",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "11x^3 を x で微分してください。",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "12x^3 を x で微分してください。",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13x^3 を x で微分してください。",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2x^4 を x で微分してください。",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "3x^4 を x で微分してください。",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4x^4 を x で微分してください。",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5x^4 を x で微分してください。",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "6x^4 を x で微分してください。",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "7x^4 を x で微分してください。",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "8x^4 を x で微分してください。",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "9x^4 を x で微分してください。",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10x^4 を x で微分してください。",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "11x^4 を x で微分してください。",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "12x^4 を x で微分してください。",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "13x^4 を x で微分してください。",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2x^5 を x で微分してください。",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "3x^5 を x で微分してください。",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "4x^5 を x で微分してください。",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5x^5 を x で微分してください。",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "6x^5 を x で微分してください。",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "7x^5 を x で微分してください。",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "8x^5 を x で微分してください。",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "9x^5 を x で微分してください。",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10x^5 を x で微分してください。",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "11x^5 を x で微分してください。",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "12x^5 を x で微分してください。",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "13x^5 を x で微分してください。",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2x^6 を x で微分してください。",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "3x^6 を x で微分してください。",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "4x^6 を x で微分してください。",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "5x^6 を x で微分してください。",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "6x^6 を x で微分してください。",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "7x^6 を x で微分してください。",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8x^6 を x で微分してください。",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "9x^6 を x で微分してください。",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10x^6 を x で微分してください。",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "11x^6 を x で微分してください。",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "12x^6 を x で微分してください。",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13x^6 を x で微分してください。",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "2x^7 を x で微分してください。",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "3x^7 を x で微分してください。",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4x^7 を x で微分してください。",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "5x^7 を x で微分してください。",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "6x^7 を x で微分してください。",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "7x^7 を x で微分してください。",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8x^7 を x で微分してください。",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "9x^7 を x で微分してください。",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10x^7 を x で微分してください。",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "11x^7 を x で微分してください。",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "12x^7 を x で微分してください。",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "13x^7 を x で微分してください。",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "2x^8 を x で微分してください。",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "3x^8 を x で微分してください。",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4x^8 を x で微分してください。",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5x^8 を x で微分してください。",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "6x^8 を x で微分してください。",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7x^8 を x で微分してください。",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "8x^8 を x で微分してください。",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "9x^8 を x で微分してください。",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "10x^8 を x で微分してください。",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "11x^8 を x で微分してください。",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "12x^8 を x で微分してください。",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "13x^8 を x で微分してください。",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "2x^9 を x で微分してください。",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "3x^9 を x で微分してください。",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "4x^9 を x で微分してください。",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "5x^9 を x で微分してください。",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "6x^9 を x で微分してください。",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "7x^9 を x で微分してください。",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "8x^9 を x で微分してください。",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "9x^9 を x で微分してください。",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "10x^9 を x で微分してください。",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "11x^9 を x で微分してください。",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "12x^9 を x で微分してください。",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13x^9 を x で微分してください。",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "2x^10 を x で微分してください。",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "3x^10 を x で微分してください。",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "4x^10 を x で微分してください。",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5x^10 を x で微分してください。",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "6x^10 を x で微分してください。",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7x^10 を x で微分してください。",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "8x^10 を x で微分してください。",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "9x^10 を x で微分してください。",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "10x^10 を x で微分してください。",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "11x^10 を x で微分してください。",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "12x^10 を x で微分してください。",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "13x^10 を x で微分してください。",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "2x^11 を x で微分してください。",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "3x^11 を x で微分してください。",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "4x^11 を x で微分してください。",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "5x^11 を x で微分してください。",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "6x^11 を x で微分してください。",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "7x^11 を x で微分してください。",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "8x^11 を x で微分してください。",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "9x^11 を x で微分してください。",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "10x^11 を x で微分してください。",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "11x^11 を x で微分してください。",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "12x^11 を x で微分してください。",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "13x^11 を x で微分してください。",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Leite 2x^2 nach x ab.",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 3x^2 nach x ab.",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 4x^2 nach x ab.",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 5x^2 nach x ab.",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 6x^2 nach x ab.",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 7x^2 nach x ab.",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 8x^2 nach x ab.",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 9x^2 nach x ab.",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 10x^2 nach x ab.",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 11x^2 nach x ab.",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 12x^2 nach x ab.",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 13x^2 nach x ab.",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 2x^3 nach x ab.",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 3x^3 nach x ab.",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 4x^3 nach x ab.",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 5x^3 nach x ab.",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 6x^3 nach x ab.",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 7x^3 nach x ab.",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 8x^3 nach x ab.",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 9x^3 nach x ab.",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 10x^3 nach x ab.",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 11x^3 nach x ab.",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 12x^3 nach x ab.",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 13x^3 nach x ab.",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 2x^4 nach x ab.",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 3x^4 nach x ab.",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 4x^4 nach x ab.",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 5x^4 nach x ab.",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 6x^4 nach x ab.",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 7x^4 nach x ab.",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 8x^4 nach x ab.",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 9x^4 nach x ab.",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 10x^4 nach x ab.",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 11x^4 nach x ab.",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 12x^4 nach x ab.",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 13x^4 nach x ab.",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 2x^5 nach x ab.",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 3x^5 nach x ab.",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 4x^5 nach x ab.",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 5x^5 nach x ab.",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 6x^5 nach x ab.",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 7x^5 nach x ab.",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 8x^5 nach x ab.",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 9x^5 nach x ab.",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 10x^5 nach x ab.",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 11x^5 nach x ab.",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 12x^5 nach x ab.",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 13x^5 nach x ab.",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 2x^6 nach x ab.",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 3x^6 nach x ab.",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 4x^6 nach x ab.",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 5x^6 nach x ab.",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 6x^6 nach x ab.",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 7x^6 nach x ab.",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 8x^6 nach x ab.",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 9x^6 nach x ab.",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 10x^6 nach x ab.",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 11x^6 nach x ab.",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 12x^6 nach x ab.",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 13x^6 nach x ab.",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 2x^7 nach x ab.",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 3x^7 nach x ab.",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 4x^7 nach x ab.",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 5x^7 nach x ab.",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 6x^7 nach x ab.",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 7x^7 nach x ab.",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 8x^7 nach x ab.",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 9x^7 nach x ab.",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 10x^7 nach x ab.",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 11x^7 nach x ab.",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 12x^7 nach x ab.",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 13x^7 nach x ab.",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 2x^8 nach x ab.",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 3x^8 nach x ab.",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 4x^8 nach x ab.",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 5x^8 nach x ab.",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 6x^8 nach x ab.",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 7x^8 nach x ab.",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 8x^8 nach x ab.",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 9x^8 nach x ab.",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 10x^8 nach x ab.",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 11x^8 nach x ab.",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 12x^8 nach x ab.",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 13x^8 nach x ab.",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 2x^9 nach x ab.",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 3x^9 nach x ab.",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 4x^9 nach x ab.",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 5x^9 nach x ab.",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 6x^9 nach x ab.",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 7x^9 nach x ab.",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 8x^9 nach x ab.",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 9x^9 nach x ab.",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 10x^9 nach x ab.",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 11x^9 nach x ab.",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 12x^9 nach x ab.",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 13x^9 nach x ab.",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 2x^10 nach x ab.",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 3x^10 nach x ab.",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 4x^10 nach x ab.",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 5x^10 nach x ab.",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 6x^10 nach x ab.",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 7x^10 nach x ab.",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 8x^10 nach x ab.",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 9x^10 nach x ab.",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 10x^10 nach x ab.",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 11x^10 nach x ab.",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 12x^10 nach x ab.",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 13x^10 nach x ab.",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 2x^11 nach x ab.",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 3x^11 nach x ab.",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 4x^11 nach x ab.",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 5x^11 nach x ab.",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 6x^11 nach x ab.",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Leite 7x^11 nach x ab.",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Leite 8x^11 nach x ab.",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 9x^11 nach x ab.",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 10x^11 nach x ab.",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 11x^11 nach x ab.",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Leite 12x^11 nach x ab.",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Leite 13x^11 nach x ab.",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Dérive 2x^2 par rapport à x.",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 3x^2 par rapport à x.",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 4x^2 par rapport à x.",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 5x^2 par rapport à x.",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 6x^2 par rapport à x.",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 7x^2 par rapport à x.",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 8x^2 par rapport à x.",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 9x^2 par rapport à x.",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 10x^2 par rapport à x.",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 11x^2 par rapport à x.",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 12x^2 par rapport à x.",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 13x^2 par rapport à x.",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 2x^3 par rapport à x.",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 3x^3 par rapport à x.",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 4x^3 par rapport à x.",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 5x^3 par rapport à x.",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 6x^3 par rapport à x.",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 7x^3 par rapport à x.",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 8x^3 par rapport à x.",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 9x^3 par rapport à x.",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 10x^3 par rapport à x.",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 11x^3 par rapport à x.",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 12x^3 par rapport à x.",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 13x^3 par rapport à x.",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 2x^4 par rapport à x.",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 3x^4 par rapport à x.",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 4x^4 par rapport à x.",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 5x^4 par rapport à x.",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 6x^4 par rapport à x.",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 7x^4 par rapport à x.",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 8x^4 par rapport à x.",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 9x^4 par rapport à x.",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 10x^4 par rapport à x.",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 11x^4 par rapport à x.",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 12x^4 par rapport à x.",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 13x^4 par rapport à x.",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 2x^5 par rapport à x.",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 3x^5 par rapport à x.",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 4x^5 par rapport à x.",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 5x^5 par rapport à x.",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 6x^5 par rapport à x.",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 7x^5 par rapport à x.",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 8x^5 par rapport à x.",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 9x^5 par rapport à x.",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 10x^5 par rapport à x.",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 11x^5 par rapport à x.",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 12x^5 par rapport à x.",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 13x^5 par rapport à x.",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 2x^6 par rapport à x.",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 3x^6 par rapport à x.",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 4x^6 par rapport à x.",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 5x^6 par rapport à x.",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 6x^6 par rapport à x.",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 7x^6 par rapport à x.",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 8x^6 par rapport à x.",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 9x^6 par rapport à x.",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 10x^6 par rapport à x.",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 11x^6 par rapport à x.",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 12x^6 par rapport à x.",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 13x^6 par rapport à x.",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 2x^7 par rapport à x.",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 3x^7 par rapport à x.",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 4x^7 par rapport à x.",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 5x^7 par rapport à x.",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 6x^7 par rapport à x.",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 7x^7 par rapport à x.",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 8x^7 par rapport à x.",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 9x^7 par rapport à x.",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 10x^7 par rapport à x.",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 11x^7 par rapport à x.",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 12x^7 par rapport à x.",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 13x^7 par rapport à x.",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 2x^8 par rapport à x.",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 3x^8 par rapport à x.",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 4x^8 par rapport à x.",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 5x^8 par rapport à x.",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 6x^8 par rapport à x.",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 7x^8 par rapport à x.",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 8x^8 par rapport à x.",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 9x^8 par rapport à x.",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 10x^8 par rapport à x.",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 11x^8 par rapport à x.",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 12x^8 par rapport à x.",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 13x^8 par rapport à x.",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 2x^9 par rapport à x.",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 3x^9 par rapport à x.",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 4x^9 par rapport à x.",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 5x^9 par rapport à x.",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 6x^9 par rapport à x.",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 7x^9 par rapport à x.",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 8x^9 par rapport à x.",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 9x^9 par rapport à x.",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 10x^9 par rapport à x.",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 11x^9 par rapport à x.",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 12x^9 par rapport à x.",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 13x^9 par rapport à x.",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 2x^10 par rapport à x.",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 3x^10 par rapport à x.",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 4x^10 par rapport à x.",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 5x^10 par rapport à x.",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 6x^10 par rapport à x.",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 7x^10 par rapport à x.",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 8x^10 par rapport à x.",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 9x^10 par rapport à x.",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 10x^10 par rapport à x.",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 11x^10 par rapport à x.",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 12x^10 par rapport à x.",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 13x^10 par rapport à x.",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 2x^11 par rapport à x.",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 3x^11 par rapport à x.",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 4x^11 par rapport à x.",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 5x^11 par rapport à x.",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 6x^11 par rapport à x.",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Dérive 7x^11 par rapport à x.",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Dérive 8x^11 par rapport à x.",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 9x^11 par rapport à x.",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 10x^11 par rapport à x.",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 11x^11 par rapport à x.",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Dérive 12x^11 par rapport à x.",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Dérive 13x^11 par rapport à x.",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ],
+  [
+   {
+    "Text": "Derive 2x^2 em relação a x.",
+    "Options": [
+     "3x",
+     "4x",
+     "5x",
+     "6x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 3x^2 em relação a x.",
+    "Options": [
+     "8x",
+     "6x",
+     "5x",
+     "7x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 4x^2 em relação a x.",
+    "Options": [
+     "9x",
+     "7x",
+     "10x",
+     "8x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 5x^2 em relação a x.",
+    "Options": [
+     "12x",
+     "10x",
+     "9x",
+     "11x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 6x^2 em relação a x.",
+    "Options": [
+     "11x",
+     "12x",
+     "14x",
+     "13x"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 7x^2 em relação a x.",
+    "Options": [
+     "14x",
+     "15x",
+     "16x",
+     "13x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 8x^2 em relação a x.",
+    "Options": [
+     "18x",
+     "15x",
+     "17x",
+     "16x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 9x^2 em relação a x.",
+    "Options": [
+     "20x",
+     "19x",
+     "18x",
+     "17x"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 10x^2 em relação a x.",
+    "Options": [
+     "20x",
+     "19x",
+     "22x",
+     "21x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 11x^2 em relação a x.",
+    "Options": [
+     "22x",
+     "23x",
+     "21x",
+     "24x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 12x^2 em relação a x.",
+    "Options": [
+     "26x",
+     "23x",
+     "25x",
+     "24x"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 13x^2 em relação a x.",
+    "Options": [
+     "26x",
+     "27x",
+     "25x",
+     "28x"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 2x^3 em relação a x.",
+    "Options": [
+     "6x^2",
+     "5x^2",
+     "7x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 3x^3 em relação a x.",
+    "Options": [
+     "11x^2",
+     "9x^2",
+     "10x^2",
+     "8x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 4x^3 em relação a x.",
+    "Options": [
+     "13x^2",
+     "14x^2",
+     "11x^2",
+     "12x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 5x^3 em relação a x.",
+    "Options": [
+     "17x^2",
+     "14x^2",
+     "15x^2",
+     "16x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 6x^3 em relação a x.",
+    "Options": [
+     "18x^2",
+     "20x^2",
+     "19x^2",
+     "17x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 7x^3 em relação a x.",
+    "Options": [
+     "21x^2",
+     "20x^2",
+     "22x^2",
+     "23x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 8x^3 em relação a x.",
+    "Options": [
+     "23x^2",
+     "26x^2",
+     "24x^2",
+     "25x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 9x^3 em relação a x.",
+    "Options": [
+     "28x^2",
+     "29x^2",
+     "26x^2",
+     "27x^2"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 10x^3 em relação a x.",
+    "Options": [
+     "29x^2",
+     "30x^2",
+     "32x^2",
+     "31x^2"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 11x^3 em relação a x.",
+    "Options": [
+     "33x^2",
+     "32x^2",
+     "35x^2",
+     "34x^2"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 12x^3 em relação a x.",
+    "Options": [
+     "38x^2",
+     "35x^2",
+     "36x^2",
+     "37x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 13x^3 em relação a x.",
+    "Options": [
+     "40x^2",
+     "41x^2",
+     "39x^2",
+     "38x^2"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 2x^4 em relação a x.",
+    "Options": [
+     "9x^3",
+     "8x^3",
+     "7x^3",
+     "10x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 3x^4 em relação a x.",
+    "Options": [
+     "13x^3",
+     "11x^3",
+     "12x^3",
+     "14x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 4x^4 em relação a x.",
+    "Options": [
+     "18x^3",
+     "16x^3",
+     "15x^3",
+     "17x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 5x^4 em relação a x.",
+    "Options": [
+     "20x^3",
+     "21x^3",
+     "19x^3",
+     "22x^3"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 6x^4 em relação a x.",
+    "Options": [
+     "25x^3",
+     "26x^3",
+     "23x^3",
+     "24x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 7x^4 em relação a x.",
+    "Options": [
+     "30x^3",
+     "27x^3",
+     "29x^3",
+     "28x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 8x^4 em relação a x.",
+    "Options": [
+     "33x^3",
+     "32x^3",
+     "34x^3",
+     "31x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 9x^4 em relação a x.",
+    "Options": [
+     "35x^3",
+     "38x^3",
+     "37x^3",
+     "36x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 10x^4 em relação a x.",
+    "Options": [
+     "41x^3",
+     "39x^3",
+     "42x^3",
+     "40x^3"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 11x^4 em relação a x.",
+    "Options": [
+     "46x^3",
+     "44x^3",
+     "43x^3",
+     "45x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 12x^4 em relação a x.",
+    "Options": [
+     "49x^3",
+     "48x^3",
+     "50x^3",
+     "47x^3"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 13x^4 em relação a x.",
+    "Options": [
+     "54x^3",
+     "53x^3",
+     "52x^3",
+     "51x^3"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 2x^5 em relação a x.",
+    "Options": [
+     "11x^4",
+     "12x^4",
+     "10x^4",
+     "9x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 3x^5 em relação a x.",
+    "Options": [
+     "16x^4",
+     "17x^4",
+     "14x^4",
+     "15x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 4x^5 em relação a x.",
+    "Options": [
+     "19x^4",
+     "20x^4",
+     "21x^4",
+     "22x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 5x^5 em relação a x.",
+    "Options": [
+     "25x^4",
+     "24x^4",
+     "27x^4",
+     "26x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 6x^5 em relação a x.",
+    "Options": [
+     "31x^4",
+     "30x^4",
+     "29x^4",
+     "32x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 7x^5 em relação a x.",
+    "Options": [
+     "34x^4",
+     "35x^4",
+     "36x^4",
+     "37x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 8x^5 em relação a x.",
+    "Options": [
+     "39x^4",
+     "41x^4",
+     "42x^4",
+     "40x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 9x^5 em relação a x.",
+    "Options": [
+     "44x^4",
+     "47x^4",
+     "46x^4",
+     "45x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 10x^5 em relação a x.",
+    "Options": [
+     "51x^4",
+     "50x^4",
+     "49x^4",
+     "52x^4"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 11x^5 em relação a x.",
+    "Options": [
+     "55x^4",
+     "57x^4",
+     "56x^4",
+     "54x^4"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 12x^5 em relação a x.",
+    "Options": [
+     "59x^4",
+     "62x^4",
+     "61x^4",
+     "60x^4"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 13x^5 em relação a x.",
+    "Options": [
+     "67x^4",
+     "66x^4",
+     "65x^4",
+     "64x^4"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 2x^6 em relação a x.",
+    "Options": [
+     "14x^5",
+     "13x^5",
+     "12x^5",
+     "11x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 3x^6 em relação a x.",
+    "Options": [
+     "20x^5",
+     "17x^5",
+     "19x^5",
+     "18x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 4x^6 em relação a x.",
+    "Options": [
+     "24x^5",
+     "23x^5",
+     "25x^5",
+     "26x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 5x^6 em relação a x.",
+    "Options": [
+     "32x^5",
+     "30x^5",
+     "29x^5",
+     "31x^5"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 6x^6 em relação a x.",
+    "Options": [
+     "38x^5",
+     "37x^5",
+     "36x^5",
+     "35x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 7x^6 em relação a x.",
+    "Options": [
+     "42x^5",
+     "41x^5",
+     "44x^5",
+     "43x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 8x^6 em relação a x.",
+    "Options": [
+     "48x^5",
+     "47x^5",
+     "50x^5",
+     "49x^5"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 9x^6 em relação a x.",
+    "Options": [
+     "55x^5",
+     "53x^5",
+     "56x^5",
+     "54x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 10x^6 em relação a x.",
+    "Options": [
+     "62x^5",
+     "59x^5",
+     "61x^5",
+     "60x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 11x^6 em relação a x.",
+    "Options": [
+     "65x^5",
+     "68x^5",
+     "67x^5",
+     "66x^5"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 12x^6 em relação a x.",
+    "Options": [
+     "74x^5",
+     "71x^5",
+     "72x^5",
+     "73x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 13x^6 em relação a x.",
+    "Options": [
+     "77x^5",
+     "80x^5",
+     "78x^5",
+     "79x^5"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 2x^7 em relação a x.",
+    "Options": [
+     "16x^6",
+     "14x^6",
+     "15x^6",
+     "13x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 3x^7 em relação a x.",
+    "Options": [
+     "22x^6",
+     "20x^6",
+     "21x^6",
+     "23x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 4x^7 em relação a x.",
+    "Options": [
+     "30x^6",
+     "27x^6",
+     "28x^6",
+     "29x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 5x^7 em relação a x.",
+    "Options": [
+     "35x^6",
+     "34x^6",
+     "36x^6",
+     "37x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 6x^7 em relação a x.",
+    "Options": [
+     "41x^6",
+     "43x^6",
+     "42x^6",
+     "44x^6"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 7x^7 em relação a x.",
+    "Options": [
+     "49x^6",
+     "48x^6",
+     "50x^6",
+     "51x^6"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 8x^7 em relação a x.",
+    "Options": [
+     "58x^6",
+     "55x^6",
+     "57x^6",
+     "56x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 9x^7 em relação a x.",
+    "Options": [
+     "62x^6",
+     "64x^6",
+     "65x^6",
+     "63x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 10x^7 em relação a x.",
+    "Options": [
+     "71x^6",
+     "70x^6",
+     "69x^6",
+     "72x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 11x^7 em relação a x.",
+    "Options": [
+     "78x^6",
+     "76x^6",
+     "79x^6",
+     "77x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 12x^7 em relação a x.",
+    "Options": [
+     "86x^6",
+     "83x^6",
+     "85x^6",
+     "84x^6"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 13x^7 em relação a x.",
+    "Options": [
+     "92x^6",
+     "91x^6",
+     "93x^6",
+     "90x^6"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 2x^8 em relação a x.",
+    "Options": [
+     "17x^7",
+     "18x^7",
+     "15x^7",
+     "16x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 3x^8 em relação a x.",
+    "Options": [
+     "26x^7",
+     "25x^7",
+     "24x^7",
+     "23x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 4x^8 em relação a x.",
+    "Options": [
+     "31x^7",
+     "34x^7",
+     "33x^7",
+     "32x^7"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 5x^8 em relação a x.",
+    "Options": [
+     "40x^7",
+     "41x^7",
+     "39x^7",
+     "42x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 6x^8 em relação a x.",
+    "Options": [
+     "48x^7",
+     "50x^7",
+     "49x^7",
+     "47x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 7x^8 em relação a x.",
+    "Options": [
+     "58x^7",
+     "56x^7",
+     "57x^7",
+     "55x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 8x^8 em relação a x.",
+    "Options": [
+     "63x^7",
+     "66x^7",
+     "64x^7",
+     "65x^7"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 9x^8 em relação a x.",
+    "Options": [
+     "72x^7",
+     "71x^7",
+     "74x^7",
+     "73x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 10x^8 em relação a x.",
+    "Options": [
+     "80x^7",
+     "82x^7",
+     "81x^7",
+     "79x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 11x^8 em relação a x.",
+    "Options": [
+     "88x^7",
+     "87x^7",
+     "89x^7",
+     "90x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 12x^8 em relação a x.",
+    "Options": [
+     "96x^7",
+     "95x^7",
+     "98x^7",
+     "97x^7"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 13x^8 em relação a x.",
+    "Options": [
+     "103x^7",
+     "104x^7",
+     "105x^7",
+     "106x^7"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 2x^9 em relação a x.",
+    "Options": [
+     "20x^8",
+     "19x^8",
+     "18x^8",
+     "17x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 3x^9 em relação a x.",
+    "Options": [
+     "29x^8",
+     "27x^8",
+     "26x^8",
+     "28x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 4x^9 em relação a x.",
+    "Options": [
+     "38x^8",
+     "37x^8",
+     "35x^8",
+     "36x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 5x^9 em relação a x.",
+    "Options": [
+     "47x^8",
+     "45x^8",
+     "44x^8",
+     "46x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 6x^9 em relação a x.",
+    "Options": [
+     "53x^8",
+     "55x^8",
+     "54x^8",
+     "56x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 7x^9 em relação a x.",
+    "Options": [
+     "65x^8",
+     "64x^8",
+     "62x^8",
+     "63x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 8x^9 em relação a x.",
+    "Options": [
+     "74x^8",
+     "72x^8",
+     "71x^8",
+     "73x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 9x^9 em relação a x.",
+    "Options": [
+     "82x^8",
+     "83x^8",
+     "80x^8",
+     "81x^8"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 10x^9 em relação a x.",
+    "Options": [
+     "90x^8",
+     "91x^8",
+     "89x^8",
+     "92x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 11x^9 em relação a x.",
+    "Options": [
+     "99x^8",
+     "100x^8",
+     "98x^8",
+     "101x^8"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 12x^9 em relação a x.",
+    "Options": [
+     "107x^8",
+     "110x^8",
+     "108x^8",
+     "109x^8"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 13x^9 em relação a x.",
+    "Options": [
+     "116x^8",
+     "117x^8",
+     "119x^8",
+     "118x^8"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 2x^10 em relação a x.",
+    "Options": [
+     "20x^9",
+     "22x^9",
+     "21x^9",
+     "19x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 3x^10 em relação a x.",
+    "Options": [
+     "30x^9",
+     "29x^9",
+     "32x^9",
+     "31x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 4x^10 em relação a x.",
+    "Options": [
+     "41x^9",
+     "40x^9",
+     "42x^9",
+     "39x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 5x^10 em relação a x.",
+    "Options": [
+     "49x^9",
+     "50x^9",
+     "51x^9",
+     "52x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 6x^10 em relação a x.",
+    "Options": [
+     "60x^9",
+     "59x^9",
+     "62x^9",
+     "61x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 7x^10 em relação a x.",
+    "Options": [
+     "70x^9",
+     "72x^9",
+     "69x^9",
+     "71x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 8x^10 em relação a x.",
+    "Options": [
+     "80x^9",
+     "82x^9",
+     "79x^9",
+     "81x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 9x^10 em relação a x.",
+    "Options": [
+     "91x^9",
+     "90x^9",
+     "89x^9",
+     "92x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 10x^10 em relação a x.",
+    "Options": [
+     "101x^9",
+     "99x^9",
+     "102x^9",
+     "100x^9"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 11x^10 em relação a x.",
+    "Options": [
+     "111x^9",
+     "110x^9",
+     "112x^9",
+     "109x^9"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 12x^10 em relação a x.",
+    "Options": [
+     "119x^9",
+     "121x^9",
+     "120x^9",
+     "122x^9"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 13x^10 em relação a x.",
+    "Options": [
+     "130x^9",
+     "132x^9",
+     "129x^9",
+     "131x^9"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 2x^11 em relação a x.",
+    "Options": [
+     "24x^10",
+     "22x^10",
+     "21x^10",
+     "23x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 3x^11 em relação a x.",
+    "Options": [
+     "35x^10",
+     "34x^10",
+     "33x^10",
+     "32x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 4x^11 em relação a x.",
+    "Options": [
+     "45x^10",
+     "44x^10",
+     "43x^10",
+     "46x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 5x^11 em relação a x.",
+    "Options": [
+     "55x^10",
+     "54x^10",
+     "57x^10",
+     "56x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 6x^11 em relação a x.",
+    "Options": [
+     "66x^10",
+     "67x^10",
+     "65x^10",
+     "68x^10"
+    ],
+    "CorrectIndex": 0
+   },
+   {
+    "Text": "Derive 7x^11 em relação a x.",
+    "Options": [
+     "79x^10",
+     "78x^10",
+     "76x^10",
+     "77x^10"
+    ],
+    "CorrectIndex": 3
+   },
+   {
+    "Text": "Derive 8x^11 em relação a x.",
+    "Options": [
+     "90x^10",
+     "88x^10",
+     "87x^10",
+     "89x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 9x^11 em relação a x.",
+    "Options": [
+     "100x^10",
+     "101x^10",
+     "99x^10",
+     "98x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 10x^11 em relação a x.",
+    "Options": [
+     "111x^10",
+     "112x^10",
+     "110x^10",
+     "109x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 11x^11 em relação a x.",
+    "Options": [
+     "123x^10",
+     "120x^10",
+     "121x^10",
+     "122x^10"
+    ],
+    "CorrectIndex": 2
+   },
+   {
+    "Text": "Derive 12x^11 em relação a x.",
+    "Options": [
+     "131x^10",
+     "132x^10",
+     "134x^10",
+     "133x^10"
+    ],
+    "CorrectIndex": 1
+   },
+   {
+    "Text": "Derive 13x^11 em relação a x.",
+    "Options": [
+     "145x^10",
+     "144x^10",
+     "143x^10",
+     "142x^10"
+    ],
+    "CorrectIndex": 2
+   }
+  ]
+ ]
+}
