@@ -1,12 +1,12 @@
 <h1 align="center"><img src="src/Assets/mivu-logo.png" width="56" alt=""><br>Mivu</h1>
 <p align="center"><b>利用片刻，记得更久。</b></p>
-<p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases"><img alt="发布版本" src="https://img.shields.io/github/v/release/VibeForgeLab/Mivu?color=8652ef"></a> <img alt="Windows x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4"> <a href="https://github.com/VibeForgeLab/Mivu/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/VibeForgeLab/Mivu/total?color=47856d"></a></p>
+<p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><img alt="下载 Windows 版 · Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4?style=for-the-badge" title="下载 Windows 版"></a></p>
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[发布版本](https://github.com/VibeForgeLab/Mivu/releases)**
 
-[![观看演示 · 30 s](docs/images/Watch.png)](https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu.mp4)
+https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
-<p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><b>↓ 下载 Windows 版</b></a>　·　<a href="https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu.mp4">▶ 观看演示 · MP4</a>　·　<a href="https://github.com/VibeForgeLab/Mivu/releases">发布版本</a></p>
+<p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu.mp4">下载视频 · MP4</a></p>
 
 经常使用电脑，却很难抽出时间学习？Mivu 在一天中定时显示简短问题，帮你建立适合工作或学习节奏的复习习惯。选择主题并调整问题出现的频率。
 
