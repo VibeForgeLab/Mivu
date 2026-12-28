@@ -2,7 +2,11 @@
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md)
 
-Mivu is a Windows desktop app for practicing material through periodic multiple-choice questions. It runs in the system tray and shows a small interactive card near the taskbar.
+Spend a lot of time at your computer but struggle to find time to study? Mivu helps you make room for learning with short questions throughout the day. Pick your own topics, set how often questions appear, and build a routine that fits your work or studies.
+
+Import your own TXT lists for vocabulary, exam prep, driving theory or any subject you care about. Choose a light, dark, neon, forest or warm theme, adjust the card size, and get instant feedback right beside your taskbar.
+
+**Planned** — an in-app catalog of question topics to discover and add.
 
 ## Why Mivu?
 

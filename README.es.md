@@ -2,7 +2,11 @@
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md)
 
-Mivu es una aplicación para Windows que ayuda a estudiar mediante preguntas periódicas de opción múltiple. Funciona en la bandeja del sistema y muestra una tarjeta interactiva junto a la barra de tareas.
+¿Pasas mucho tiempo frente al ordenador y te cuesta encontrar tiempo para estudiar? Mivu te ayuda a repasar con preguntas breves durante el día. Elige tus temas, ajusta la frecuencia y crea una rutina que encaje con tu trabajo o tus estudios.
+
+Importa tus propias listas TXT para aprender vocabulario, preparar exámenes, estudiar teoría de conducción o cualquier otro tema. Elige un estilo claro, oscuro, neón, bosque o cálido, ajusta el tamaño de la tarjeta y comprueba tus respuestas al instante junto a la barra de tareas.
+
+**En preparación** — un catálogo de temas dentro de la aplicación para descubrir y añadir preguntas.
 
 ## ¿Para qué sirve Mivu?
 
