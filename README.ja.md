@@ -1,3 +1,5 @@
+<img src="./src/Assets/mivu-logo.png" width="72" alt="Mivu">
+
 # Mivu
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md)
@@ -29,7 +31,7 @@ PC の前で過ごす時間は長いのに、勉強の時間が取れないこ�
 
 ## ダウンロードと起動
 
-[Mivu 1.3](https://github.com/VibeForgeLab/Mivu/releases/download/v1.3.0/Mivu-1.3.zip) をダウンロードして展開し、フォルダー内の `Mivu.exe` を実行します。ファイルは同じフォルダーに置いてください。Windows 10/11 x64 と [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) の .NET Desktop Runtime 10 が必要です。
+[Mivu 1.4](https://github.com/VibeForgeLab/Mivu/releases/download/v1.4.0/Mivu-1.4.zip) をダウンロードして展開し、フォルダー内の `Mivu.exe` を実行します。ファイルは同じフォルダーに置いてください。Windows 10/11 x64 と [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) の .NET Desktop Runtime 10 が必要です。
 
 ## 問題の読み込み
 
@@ -54,3 +56,16 @@ Windows に .NET 10 SDK をインストールし、リポジトリのルート�
 ## ライセンス
 
 [English](LICENSE) · [Русский](LICENSE.ru.md) · [Español](LICENSE.es.md) · [简体中文](LICENSE.zh.md) · [日本語](LICENSE.ja.md)
+
+---
+
+![Mivu](./docs/images/Mivu-1.png)
+
+<details>
+<summary> Mivu </summary>
+
+![Mivu](./docs/images/Mivu-2.png)
+
+![Mivu](./docs/images/Mivu-3.png)
+
+</details>

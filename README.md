@@ -1,3 +1,5 @@
+<img src="./src/Assets/mivu-logo.png" width="72" alt="Mivu">
+
 # Mivu
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md)
@@ -29,7 +31,7 @@ Long study sessions are easy to postpone. Mivu brings short practice questions i
 
 ## Download and run
 
-Download and extract [Mivu 1.3](https://github.com/VibeForgeLab/Mivu/releases/download/v1.3.0/Mivu-1.3.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Download and extract [Mivu 1.4](https://github.com/VibeForgeLab/Mivu/releases/download/v1.4.0/Mivu-1.4.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ## Import questions
 
@@ -54,3 +56,16 @@ Install the .NET 10 SDK on Windows. From the repository root run `dotnet build s
 ## License
 
 [English](LICENSE) · [Русский](LICENSE.ru.md) · [Español](LICENSE.es.md) · [简体中文](LICENSE.zh.md) · [日本語](LICENSE.ja.md)
+
+---
+
+![Mivu](./docs/images/Mivu-1.png)
+
+<details>
+<summary> Mivu </summary>
+
+![Mivu](./docs/images/Mivu-2.png)
+
+![Mivu](./docs/images/Mivu-3.png)
+
+</details>

@@ -1,3 +1,5 @@
+<img src="./src/Assets/mivu-logo.png" width="72" alt="Mivu">
+
 # Mivu
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md)
@@ -29,7 +31,7 @@
 
 ## 下载与运行
 
-下载并解压 [Mivu 1.3](https://github.com/VibeForgeLab/Mivu/releases/download/v1.3.0/Mivu-1.3.zip)，运行文件夹中的 `Mivu.exe`。请保留所有文件在同一文件夹内。需要 Windows 10/11 x64 和 [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) 的 .NET Desktop Runtime 10。
+下载并解压 [Mivu 1.4](https://github.com/VibeForgeLab/Mivu/releases/download/v1.4.0/Mivu-1.4.zip)，运行文件夹中的 `Mivu.exe`。请保留所有文件在同一文件夹内。需要 Windows 10/11 x64 和 [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) 的 .NET Desktop Runtime 10。
 
 ## 导入问题
 
@@ -54,3 +56,16 @@ Answer: B
 ## 许可证
 
 [English](LICENSE) · [Русский](LICENSE.ru.md) · [Español](LICENSE.es.md) · [简体中文](LICENSE.zh.md) · [日本語](LICENSE.ja.md)
+
+---
+
+![Mivu](./docs/images/Mivu-1.png)
+
+<details>
+<summary> Mivu </summary>
+
+![Mivu](./docs/images/Mivu-2.png)
+
+![Mivu](./docs/images/Mivu-3.png)
+
+</details>
