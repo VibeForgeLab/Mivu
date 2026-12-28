@@ -25,7 +25,7 @@ Es fácil posponer una sesión larga de estudio. Mivu muestra preguntas breves d
 
 ## Descargar y ejecutar
 
-Descarga y extrae [Mivu 1.3](downloads/Mivu-1.3.zip) y ejecuta `Mivu.exe` dentro de la carpeta. Conserva los archivos juntos. Se requiere Windows 10/11 x64 y .NET Desktop Runtime 10 de [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Descarga y extrae [Mivu 1.3](https://github.com/VibeForgeLab/Mivu/releases/download/v1.3.0/Mivu-1.3.zip) y ejecuta `Mivu.exe` dentro de la carpeta. Conserva los archivos juntos. Se requiere Windows 10/11 x64 y .NET Desktop Runtime 10 de [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ## Importar preguntas
 

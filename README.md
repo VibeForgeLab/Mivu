@@ -25,7 +25,7 @@ Long study sessions are easy to postpone. Mivu brings short practice questions i
 
 ## Download and run
 
-Download and extract [Mivu 1.3](downloads/Mivu-1.3.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Download and extract [Mivu 1.3](https://github.com/VibeForgeLab/Mivu/releases/download/v1.3.0/Mivu-1.3.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ## Import questions
 

@@ -25,7 +25,7 @@ Mivu — приложение для Windows, которое помогает з
 
 ## Запуск
 
-Скачайте и распакуйте [Mivu 1.3](downloads/Mivu-1.3.zip), затем запустите `Mivu.exe` из распакованной папки. Файлы должны лежать рядом. Нужен Windows 10/11 x64 и .NET Desktop Runtime 10 с сайта [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Скачайте и распакуйте [Mivu 1.3](https://github.com/VibeForgeLab/Mivu/releases/download/v1.3.0/Mivu-1.3.zip), затем запустите `Mivu.exe` из распакованной папки. Файлы должны лежать рядом. Нужен Windows 10/11 x64 и .NET Desktop Runtime 10 с сайта [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ## Импорт вопросов
 
