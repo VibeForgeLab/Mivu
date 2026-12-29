@@ -19,6 +19,7 @@ public partial class MainWindow
         intro.Children.Add(LabelText(LibraryText.T("catalog"), 22));
         intro.Children.Add(LabelText(LibraryText.T("local")));
         var notices = new Button { Content = "ⓘ", ToolTip = "Sources / Licenses", HorizontalAlignment = System.Windows.HorizontalAlignment.Right, VerticalAlignment = VerticalAlignment.Top, Margin = new Thickness(0,0,0,8) };
+        notices.Content=Glyph(notices,"M22 12 A10 10 0 1 1 2 12 A10 10 0 1 1 22 12 M12 11 V17 M12 7 V7.5");
         notices.Click += (_, _) =>
         {
             using var stream = typeof(CatalogLibrary).Assembly.GetManifestResourceStream("Mivu.catalog-notices.txt");
@@ -58,15 +59,19 @@ public partial class MainWindow
                 .OrderBy(s => s.Titles[CatalogLibrary.DisplayIndex]).ThenBy(s => Array.IndexOf(levels, s.Level)))
             {
                 string title = set.Titles[CatalogLibrary.DisplayIndex];
-                var card = new Border { Background = ThemeManager.Get("RowBg"), BorderBrush = ThemeManager.Get("Line"), BorderThickness = new Thickness(1),
+                var card = new Border { Background = ThemeManager.Get("WindowBg"), BorderBrush = ThemeManager.Get("Line"), BorderThickness = new Thickness(1),
                     CornerRadius = new CornerRadius(10), Padding = new Thickness(12), Margin = new Thickness(0, 0, 0, 8) };
                 var row = new StackPanel();
                 row.Children.Add(LabelText(title, 17));
+                var detail=LabelText(set.Descriptions[CatalogLibrary.DisplayIndex],14);
+                detail.Foreground=ThemeManager.Get("Muted");
+                row.Children.Add(detail);
                 row.Children.Add(LabelText($"{LibraryText.T(set.Category)} · {LevelName(set.Level)} · {set.Count} · {CatalogLibrary.LanguageNames[lang]}", 12));
                 string topicName = title + (set.Level=="general" ? "" : " · "+LevelName(set.Level)) + " · " + CatalogLibrary.LanguageNames[lang];
                 string key = set.Id + "/" + CatalogLibrary.Data.Languages[lang];
                 bool exists = data.Topics.Any(t => t.CatalogKey == key);
                 var add = new Button { Content = LibraryText.T(exists ? "added" : "add"), IsEnabled = !exists, HorizontalAlignment = System.Windows.HorizontalAlignment.Left };
+                if(!exists){add.Background=ThemeManager.Get("Accent");add.Foreground=ThemeManager.Get("AccentText");}
                 add.Click += (_, _) =>
                 {
                     var questions = CatalogLibrary.Load(set.Id, lang);

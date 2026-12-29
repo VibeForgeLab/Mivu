@@ -26,6 +26,7 @@ public static class ExtraLanguages
         ["open"]=["Mivu öffnen","Ouvrir Mivu","Abrir Mivu"], ["exit"]=["Beenden","Quitter","Sair"],
         ["trayTitle"]=["Mivu läuft weiter","Mivu reste actif","Mivu continua ativo"],
         ["trayText"]=["Du findest Mivu im Infobereich.","Retrouvez Mivu dans la zone de notification.","Encontre o Mivu na área de notificação."],
+        ["deleteConfirm"]=["Thema „{0}“ löschen?","Supprimer le thème « {0} » ?","Excluir o tema “{0}”?"],
         ["delete"]=["Thema löschen","Supprimer le thème","Excluir tema"],
         ["newName"]=["Neuer Name","Nouveau nom","Novo nome"], ["filesTitle"]=["TXT-Dateien wählen","Choisir des fichiers TXT","Escolher arquivos TXT"],
         ["saveError"]=["Speichern fehlgeschlagen: {0}","Échec de l’enregistrement : {0}","Falha ao salvar: {0}"],

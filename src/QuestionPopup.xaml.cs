@@ -67,6 +67,9 @@ public partial class QuestionPopup : Window
             };
             button.Click += (_, _) => Choose(index);
             choices.Add(button);
+            button.SetResourceReference(Button.BackgroundProperty,"WindowBg");
+            button.SetResourceReference(Button.ForegroundProperty,"Ink");
+            button.SetResourceReference(Button.BorderBrushProperty,"Line");
             OptionsPanel.Children.Add(button);
         }
         countdown.Tick += (_, _) => UpdateCountdown();

@@ -16,6 +16,7 @@ public sealed class CatalogEntry
     public string[] Titles { get; set; } = [];
     public string Category { get; set; } = "";
     public string Level { get; set; } = "";
+    public string[] Descriptions { get; set; } = [];
     public int Count { get; set; }
 }
 public static class CatalogLibrary

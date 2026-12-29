@@ -10,7 +10,18 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 PC の前で過ごす時間は長いのに、勉強の時間が取れないことはありませんか。Mivu は一日の中で短い問題を表示し、仕事や学習に合った復習習慣を作る手助けをします。テーマと表示間隔を自由に選べます。
 
-## Mivu 1.6 の新機能
+## Mivu 1.7 の新機能
+
+- サイドバーでテーマを管理し、選択肢を並べて確認できます。テーマ名の横の **⋯** から削除を選んで確認すれば、最後の問題までスクロールする必要はありません。
+- 6 種類の配色はポップアップにも反映されます。歯車から言語、音、自動終了、カードサイズ、更新を設定できます。
+- オフラインカタログの各セットに 8 言語で説明や例題を追加しました。アイコン、メニュー、スイッチ、スクロールバーを刷新し、デスクトップのショートカットに専用アイコンを設定しました。
+
+**Lavender · Midnight · Mint · Orchid · Terracotta · Forest**
+
+![Mivu 1.7](docs/images/Mivu17.png)
+
+
+### Mivu 1.6 の新機能
 
 **100 テーマ・260 セット・表示言語ごとに 32,112 問。** オフラインカタログで検索し、難易度で絞り込めます。国旗、首都、物理、化学、Python、C#、Linux コマンド、音楽、美術などを収録。
 
@@ -29,7 +40,7 @@ Windows 11 でテスト済みです。Windows 10 バージョン 1809 以降も�
 <details>
 <summary>2. 別の方法 · ZIP</summary>
 
-[Mivu 1.6 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.6.0/Mivu-1.6.zip) をダウンロードして展開し、フォルダー内の `Mivu.exe` を実行します。ファイルは同じフォルダーに置いてください。Windows 10/11 x64 と [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) の .NET Desktop Runtime 10 が必要です。
+[Mivu 1.7 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.7.0/Mivu-1.7.zip) をダウンロードして展開し、フォルダー内の `Mivu.exe` を実行します。ファイルは同じフォルダーに置いてください。Windows 10/11 x64 と [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) の .NET Desktop Runtime 10 が必要です。
 
 </details>
 

@@ -1,60 +1,33 @@
-<Window x:Class="RecallBell.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:RecallBell" Title="Mivu" Width="1040" Height="760" MinWidth="870" MinHeight="630" WindowStartupLocation="CenterScreen" Background="{DynamicResource WindowBg}" FontFamily="Segoe UI" Icon="Assets/mivu.ico">
-  <Grid Margin="27">
-    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="18"/><RowDefinition Height="*"/><RowDefinition Height="18"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
-    <Grid Grid.Row="0">
-      <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="14"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
-      <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-      <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-        <local:Logo/>
-        <StackPanel Margin="12,0,0,0"><TextBlock Text="Mivu" FontSize="24" FontWeight="Bold" Foreground="{DynamicResource Ink}"/><TextBlock x:Name="TaglineText" TextWrapping="Wrap" MaxWidth="260" FontSize="12" Foreground="{DynamicResource Muted}"/></StackPanel>
-      </StackPanel>
-      <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
-        <Button x:Name="CatalogButton" Click="Catalog_Click" Margin="0,14,10,0" VerticalAlignment="Center" Padding="12,7"/>
-        <Button x:Name="FormatButton" Content="?" Padding="0" FontSize="17" Click="Help_Click" Width="36" Height="36" Margin="0,14,12,0" VerticalAlignment="Center"/>
-        <StackPanel Margin="0,0,12,0"><TextBlock x:Name="LanguageLabel" FontSize="11" Foreground="{DynamicResource Muted}" Margin="0,0,0,4"/><ComboBox x:Name="LanguageBox" Width="130" SelectionChanged="LanguageBox_SelectionChanged"/></StackPanel>
-        <StackPanel><TextBlock x:Name="ThemeLabel" FontSize="11" Foreground="{DynamicResource Muted}" Margin="0,0,0,4"/><ComboBox x:Name="ThemeBox" Width="130" SelectionChanged="ThemeBox_SelectionChanged"/></StackPanel>
-      </StackPanel>
-      <Grid Grid.Row="2" Grid.ColumnSpan="2"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-        <StackPanel Orientation="Horizontal"><Button x:Name="Updates" Click="CheckNow" Padding="12,6"/><CheckBox x:Name="Daily" VerticalAlignment="Center" Margin="14,0" Checked="DailyChanged" Unchecked="DailyChanged"/></StackPanel>
-        <Button x:Name="ImportButton" Grid.Column="1" Click="Import_Click" Background="{DynamicResource Accent}" Foreground="{DynamicResource AccentText}" BorderThickness="0" Padding="18,11"/>
-      </Grid>
-    </Grid>
-    <Grid Grid.Row="2">
-      <Grid.ColumnDefinitions><ColumnDefinition Width="0.43*"/><ColumnDefinition Width="18"/><ColumnDefinition Width="0.57*"/></Grid.ColumnDefinitions>
-      <Border Grid.Column="0" Background="{DynamicResource CardBg}" CornerRadius="17" BorderBrush="{DynamicResource Line}" BorderThickness="1" Padding="20">
-        <Grid><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="14"/><RowDefinition Height="*"/><RowDefinition Height="12"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
-          <StackPanel><TextBlock x:Name="TopicsTitle" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource Ink}"/><TextBlock x:Name="TopicsCount" FontSize="12" Foreground="{DynamicResource Muted}" Margin="0,4,0,0"/></StackPanel>
-          <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto"><StackPanel x:Name="TopicsPanel"/></ScrollViewer>
-          <TextBlock x:Name="SelectedHint" Grid.Row="4" TextWrapping="Wrap" FontSize="12" Foreground="{DynamicResource Muted}"/>
-        </Grid>
-      </Border>
-      <Border Grid.Column="2" Background="{DynamicResource CardBg}" CornerRadius="17" BorderBrush="{DynamicResource Line}" BorderThickness="1" Padding="20">
-        <Grid><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="16"/><RowDefinition Height="*"/></Grid.RowDefinitions>
-          <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-            <StackPanel><TextBlock x:Name="PreviewTitle" TextWrapping="Wrap" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource Ink}"/><TextBlock x:Name="PreviewSubtitle" FontSize="12" Foreground="{DynamicResource Muted}" Margin="0,4,0,0"/></StackPanel>
-            <Button x:Name="RenameButton" Grid.Column="1" Click="Rename_Click" Visibility="Collapsed" Padding="11,7"/>
-          </Grid>
-          <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto"><StackPanel x:Name="QuestionsPanel"/></ScrollViewer>
-        </Grid>
-      </Border>
-    </Grid>
-    <Border Grid.Row="4" Background="{DynamicResource CardBg}" CornerRadius="17" BorderBrush="{DynamicResource Line}" BorderThickness="1" Padding="18,14">
-      <Grid><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="12"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
-        <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="12"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="12"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-          <StackPanel VerticalAlignment="Center"><TextBlock x:Name="IntervalTitle" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource Ink}"/><TextBlock x:Name="MinutesHint" FontSize="11" Foreground="{DynamicResource Muted}"/></StackPanel>
-          <TextBox x:Name="IntervalBox" Grid.Column="2" Width="82" HorizontalContentAlignment="Center" VerticalAlignment="Center" PreviewTextInput="IntervalBox_PreviewTextInput"/>
-          <Button x:Name="SaveButton" Grid.Column="4" Click="SaveInterval_Click" HorizontalAlignment="Left" VerticalAlignment="Center"/>
-          <StackPanel Grid.Column="5" Orientation="Horizontal"><Button x:Name="ShowNowButton" Click="ShowNow_Click" Margin="0,0,8,0"/><Button x:Name="HelpButton" Click="Help_Click"/></StackPanel>
-        </Grid>
-        <WrapPanel Grid.Row="2" VerticalAlignment="Center">
-          <CheckBox x:Name="AutoCloseBox" VerticalAlignment="Center" Checked="AutoCloseBox_Changed" Unchecked="AutoCloseBox_Changed" Margin="0,0,22,6"/>
-          <CheckBox x:Name="SoundsBox" VerticalAlignment="Center" Checked="SoundsBox_Changed" Unchecked="SoundsBox_Changed" Margin="0,0,22,6"/>
-          <StackPanel Orientation="Horizontal" Margin="0,0,0,4" VerticalAlignment="Center">
-            <TextBlock x:Name="PopupSizeLabel" Foreground="{DynamicResource Muted}" FontSize="12" VerticalAlignment="Center" Margin="0,0,9,0"/>
-            <ComboBox x:Name="PopupSizeBox" Width="125" MinHeight="30" SelectionChanged="PopupSizeBox_SelectionChanged"/>
-          </StackPanel>
-        </WrapPanel>
-      </Grid>
-    </Border>
-  </Grid>
-</Window>
+<Window x:Class="RecallBell.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:RecallBell" Title="Mivu" Width="1060" Height="700" UseLayoutRounding="True" TextOptions.TextFormattingMode="Display" MinWidth="870" MinHeight="630" WindowStartupLocation="CenterScreen" Background="{DynamicResource WindowBg}" FontFamily="Segoe UI" Icon="Assets/mivu.ico">
+<Grid><Grid.ColumnDefinitions><ColumnDefinition Width="0.29*"/><ColumnDefinition Width="0.71*"/></Grid.ColumnDefinitions>
+<Border Background="{DynamicResource CardBg}" Padding="20,26,18,22">
+<DockPanel><StackPanel DockPanel.Dock="Top">
+<StackPanel Orientation="Horizontal"><local:Logo Width="34" Height="34"/><TextBlock Text="Mivu" Foreground="{DynamicResource Ink}" FontSize="26" FontWeight="Bold" Margin="10,0"/></StackPanel>
+<TextBlock x:Name="TaglineText" Visibility="Collapsed"/>
+<TextBlock x:Name="TopicsTitle" FontSize="17" FontWeight="SemiBold" Foreground="{DynamicResource Ink}" Margin="6,32,0,3"/>
+<TextBlock x:Name="TopicsCount" FontSize="12" Foreground="{DynamicResource Muted}" Margin="0,4,0,0"/></StackPanel>
+<StackPanel DockPanel.Dock="Bottom"><TextBlock x:Name="SelectedHint" Grid.Row="4" TextWrapping="Wrap" FontSize="12" Foreground="{DynamicResource Muted}"/><Button x:Name="ImportButton" Margin="0,14,0,0" Click="Import_Click" Background="{DynamicResource Accent}" Foreground="{DynamicResource AccentText}" BorderThickness="0" Padding="18,11"/></StackPanel>
+<ScrollViewer Margin="0,16,0,12" VerticalScrollBarVisibility="Auto"><StackPanel x:Name="TopicsPanel"/></ScrollViewer></DockPanel></Border>
+<DockPanel Grid.Column="1" Margin="25,22">
+<DockPanel DockPanel.Dock="Top">
+<StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+<Button x:Name="CatalogButton" Click="Catalog_Click" Margin="10,0"/>
+<Button x:Name="FormatButton" Click="Help_Click" Width="40" Padding="0"/>
+<Button x:Name="Prefs" Click="TogglePrefs" Width="42" Margin="10,0,0,0" Padding="0"/>
+</StackPanel>
+<Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+<TextBlock x:Name="PreviewTitle" TextWrapping="Wrap" FontSize="21" FontWeight="SemiBold" Foreground="{DynamicResource Ink}" VerticalAlignment="Center"/>
+<Button x:Name="RenameButton" Grid.Column="1" Click="Rename_Click" Padding="7" BorderThickness="0" Background="Transparent"/></Grid></DockPanel>
+<TextBlock x:Name="PreviewSubtitle" FontSize="12" Foreground="{DynamicResource Muted}" DockPanel.Dock="Top" Margin="0,6,0,18"/>
+<DockPanel DockPanel.Dock="Bottom" Margin="0,15,0,0">
+<Button DockPanel.Dock="Right" x:Name="ShowNowButton" Click="ShowNow_Click" Background="{DynamicResource Accent}" Foreground="{DynamicResource AccentText}" BorderThickness="0" Padding="16,11"/>
+<WrapPanel VerticalAlignment="Center">
+<Path Data="M21 12 A9 9 0 1 1 3 12 A9 9 0 1 1 21 12 M12 7 V12 L16 14" Stroke="{DynamicResource Ink}" StrokeThickness="1.8" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Width="24" Height="24" VerticalAlignment="Center" Margin="0,0,8,0"/><StackPanel VerticalAlignment="Center"><TextBlock x:Name="IntervalTitle" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource Ink}"/><TextBlock x:Name="MinutesHint" FontSize="11" Foreground="{DynamicResource Muted}"/></StackPanel><TextBox x:Name="IntervalBox" Grid.Column="2" Width="65" Margin="10,0" HorizontalContentAlignment="Center" VerticalAlignment="Center" PreviewTextInput="IntervalBox_PreviewTextInput"/><Button x:Name="SaveButton" Grid.Column="4" Click="SaveInterval_Click" HorizontalAlignment="Left" VerticalAlignment="Center"/></WrapPanel></DockPanel>
+<ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel x:Name="QuestionsPanel"/></ScrollViewer>
+</DockPanel>
+<Grid Grid.ColumnSpan="2" x:Name="SettingsPane" Visibility="Collapsed" Background="#550B1023" KeyboardNavigation.TabNavigation="Cycle">
+<Border Background="{DynamicResource WindowBg}" Width="420" HorizontalAlignment="Right" Padding="28">
+<ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel>
+<DockPanel><Button DockPanel.Dock="Right" Content="×" Click="TogglePrefs" FontSize="19" Padding="11,3"/><TextBlock x:Name="PrefsTitle" FontSize="22" FontWeight="SemiBold" Foreground="{DynamicResource Ink}"/></DockPanel>
+<Border Margin="0,12,0,0"><TextBlock x:Name="LanguageLabel" FontSize="14" Foreground="{DynamicResource Muted}" Margin="0,0,0,4"/></Border><Border Margin="0,12,0,0"><ComboBox x:Name="LanguageBox"  SelectionChanged="LanguageBox_SelectionChanged"/></Border><Border Margin="0,12,0,0"><TextBlock x:Name="ThemeLabel" FontSize="14" Foreground="{DynamicResource Muted}" Margin="0,0,0,4"/></Border><Border Margin="0,12,0,0"><ComboBox x:Name="ThemeBox"  SelectionChanged="ThemeBox_SelectionChanged"/></Border><Border Margin="0,12,0,0"><TextBlock x:Name="PopupSizeLabel" Foreground="{DynamicResource Muted}" FontSize="12" VerticalAlignment="Center" Margin="0,0,9,0"/></Border><Border Margin="0,12,0,0"><ComboBox x:Name="PopupSizeBox"  MinHeight="30" SelectionChanged="PopupSizeBox_SelectionChanged"/></Border><Border Margin="0,12,0,0"><CheckBox Style="{StaticResource Switch}" x:Name="AutoCloseBox" VerticalAlignment="Center" Checked="AutoCloseBox_Changed" Unchecked="AutoCloseBox_Changed" Margin="0"/></Border><Border Margin="0,12,0,0"><CheckBox Style="{StaticResource Switch}" x:Name="SoundsBox" VerticalAlignment="Center" Checked="SoundsBox_Changed" Unchecked="SoundsBox_Changed" Margin="0"/></Border><Border Margin="0,12,0,0"><CheckBox Style="{StaticResource Switch}" x:Name="Daily" VerticalAlignment="Center" Margin="0" Checked="DailyChanged" Unchecked="DailyChanged"/></Border><Border Margin="0,12,0,0"><Button x:Name="Updates" Click="CheckNow" Padding="12,6"/></Border><Border Margin="0,12,0,0"><Button x:Name="HelpButton" Click="Help_Click"/></Border>
+</StackPanel></ScrollViewer></Border></Grid></Grid></Window>

@@ -102,10 +102,10 @@ public partial class MainWindow
             var current = typeof(MainWindow).Assembly.GetName().Version!;
             if (version <= new Version(current.Major,current.Minor,current.Build))
             {
-                if (manual) System.Windows.MessageBox.Show(this,U(2),"Mivu "+current.ToString(3));
+                if (manual) Notice(U(2),"Mivu "+current.ToString(3));
                 return;
             }
-            if (System.Windows.MessageBox.Show(U(3),"Mivu "+version,MessageBoxButton.YesNo,MessageBoxImage.Information,MessageBoxResult.No)!=MessageBoxResult.Yes) return;
+            if (Notice(U(3),"Mivu "+version,MessageBoxButton.YesNo,MessageBoxImage.Information,MessageBoxResult.No)!=MessageBoxResult.Yes) return;
             Updates.Content = U(5);
             var path = await ReleaseFeed.Download(version,hash);
             if (exiting) return;
@@ -113,7 +113,7 @@ public partial class MainWindow
             if (setup == null) throw new IOException();
             Exit();
         }
-        catch (Exception) { if (!exiting && (manual || Updates.Content as string == U(5))) System.Windows.MessageBox.Show(U(4),"Mivu"); }
+        catch (Exception) { if (!exiting && (manual || Updates.Content as string == U(5))) Notice(U(4),"Mivu"); }
         finally { checking=false; Updates.Content=U(0); Updates.IsEnabled=true; }
     }
 }

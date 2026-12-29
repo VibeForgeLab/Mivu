@@ -86,14 +86,14 @@ public static class I18n
 
 public static class ThemeManager
 {
-    public static readonly string[] Names = ["light", "dark", "neon", "forest", "sand"];
-    private static readonly Dictionary<string, string[]> Colors = new()
-    {
-        ["light"] = ["#F6F8FC", "#FFFFFF", "#182338", "#69778C", "#4667D8", "#FFFFFF", "#E4EAF2", "#EEF2FF", "#FFFFFF", "#FFFFFF", "#FFFFFF"],
-        ["dark"] = ["#111721", "#1B2431", "#EDF2FA", "#A4B0C0", "#7F9BFA", "#162037", "#344154", "#293756", "#202C3A", "#1B2431", "#1B2431"],
-        ["neon"] = ["#0C1020", "#151B2F", "#F4F7FF", "#A3B4D3", "#59E3D0", "#102137", "#33405F", "#223953", "#1B2940", "#151B2F", "#151B2F"],
-        ["forest"] = ["#EFF5EF", "#FCFFFC", "#1D3328", "#64796B", "#428B65", "#FFFFFF", "#D6E6D9", "#E1F1E5", "#FCFFFC", "#FCFFFC", "#FCFFFC"],
-        ["sand"] = ["#FAF4ED", "#FFFDFC", "#3B2E2B", "#85716C", "#B86F50", "#FFFFFF", "#EBDDD2", "#F8E9DB", "#FFFDFC", "#FFFDFC", "#FFFDFC"]
+    public static readonly string[] Names = ["light", "dark", "mint", "neon", "sand", "forest"];
+    private static readonly Dictionary<string,string[]> Colors = new(){
+        ["light"] = ["#ffffff", "#f6f4ff", "#171831", "#62637b", "#6434de", "#ffffff", "#e5e3ef", "#e9e2ff", "#f6f4ff", "#ffffff", "#f6f4ff"],
+        ["dark"] = ["#151b2b", "#20283c", "#f5f6ff", "#b6bfd8", "#a9baff", "#131932", "#38435c", "#374877", "#20283c", "#151b2b", "#20283c"],
+        ["mint"] = ["#ffffff", "#eafaf6", "#102e30", "#496a68", "#00685f", "#ffffff", "#d6e9e5", "#c4efe5", "#eafaf6", "#ffffff", "#eafaf6"],
+        ["neon"] = ["#30132f", "#401f3d", "#fff6ff", "#e0bfdc", "#f6a8ed", "#311128", "#654161", "#69375e", "#401f3d", "#30132f", "#401f3d"],
+        ["sand"] = ["#fffcf8", "#fff2e5", "#38201a", "#7b574a", "#ad390c", "#ffffff", "#efded1", "#ffdec6", "#fff2e5", "#fffcf8", "#fff2e5"],
+        ["forest"] = ["#161e21", "#202f2b", "#f1fff9", "#b0c8bf", "#92f4bd", "#10261e", "#384946", "#325846", "#202f2b", "#161e21", "#202f2b"],
     };
     private static readonly string[] Keys = ["WindowBg", "CardBg", "Ink", "Muted", "Accent", "AccentText", "Line", "SelectedBg", "RowBg", "InputBg", "PopupBg"];
     public static bool IsDark { get; private set; }
@@ -101,7 +101,7 @@ public static class ThemeManager
     public static void Apply(string name)
     {
         if (!Colors.TryGetValue(name, out var colors)) colors = Colors["light"];
-        IsDark = name is "dark" or "neon";
+        IsDark = name is "dark" or "neon" or "forest";
         for (var i = 0; i < Keys.Length; i++)
             System.Windows.Application.Current.Resources[Keys[i]] = new SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString(colors[i]));
     }

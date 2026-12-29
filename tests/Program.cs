@@ -25,6 +25,7 @@ class Checks {
     var catalog=CatalogLibrary.Data;
     int count=0;
     foreach(var s in catalog.Sets){
+      Check(s.Descriptions.Length==8 && s.Descriptions.All(x=>!string.IsNullOrWhiteSpace(x)),s.Id);
       var asm=typeof(App).Assembly;
       using var raw=asm.GetManifestResourceStream("catalog-set."+s.Id+".gz")!;
       using var gz=new System.IO.Compression.GZipStream(raw,System.IO.Compression.CompressionMode.Decompress);
@@ -44,7 +45,7 @@ class Checks {
     w.Show();Check(DataStore.Load().Topics.Count==1,"starter");
     foreach(var lang in I18n.Languages){
        w.LanguageBox.SelectedIndex=Array.IndexOf(I18n.Languages,lang);
-       w.ThemeBox.SelectedIndex=w.LanguageBox.SelectedIndex%5;
+       w.ThemeBox.SelectedIndex=w.LanguageBox.SelectedIndex%6;
        Check(QuestionParser.Parse(LibraryText.Template).Count==2,lang+" template");
        var c=w.CreateCatalog();c.WindowStartupLocation=WindowStartupLocation.Manual;c.Left=-8000;c.ShowActivated=false;c.ShowInTaskbar=false;c.Show();
        var g=(Grid)c.Content;var filters=((WrapPanel)g.Children[2]).Children.OfType<ComboBox>().ToList();
@@ -63,9 +64,36 @@ class Checks {
          pop.Show();Shot(pop,"word");Click((Button)pop.OptionsPanel.Children[(q.CorrectIndex+1)%4]);
          Check(pop.FeedbackText.Text.Contains(q.Gloss!),"gloss");pop.Close();
        }
+       if(lang=="ru"){
+          for(int i=0;i<6;i++){
+            w.ThemeBox.SelectedIndex=i; Shot(w,"palette"+i);
+            Click(w.Prefs);Shot(w,"settings"+i);Click(w.Prefs);
+            var view=new QuestionPopup(new Topic{Name="English"},CatalogLibrary.Load("vocab-en-A1",0)[1],false,false){ShowActivated=false};
+            view.Show();Shot(view,"popup"+i);view.Close();
+          }
+          w.ThemeBox.SelectedIndex=0;
+       }
        Shot(w,"main-"+lang);Shot(c,"catalog-"+lang);
        c.Close();Console.WriteLine(lang+" OK");
     }
+    void RemoveFirst(bool yes){
+        var row=(Grid)((Border)w.TopicsPanel.Children[0]).Child;
+        var more=(Button)row.Children[2];
+        Click(more);Check(more.ContextMenu!.IsOpen,"menu");
+        var action=(MenuItem)more.ContextMenu.Items[0];
+        more.ContextMenu.IsOpen=false;
+        w.Dispatcher.BeginInvoke(new Action(()=>{
+           var dlg=app.Windows.OfType<Window>().Single(x=>x.Owner==w && x.IsVisible);
+           dlg.DialogResult=yes;
+        }));
+        action.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
+    }
+    var title=w.PreviewTitle.Text;
+    var before=DataStore.Load().Topics;
+    RemoveFirst(false);Check(DataStore.Load().Topics.Count==before.Count,"cancel");
+    RemoveFirst(true);Check(DataStore.Load().Topics.Select(t=>t.Id).SequenceEqual(before.Skip(1).Select(t=>t.Id)) && title==w.PreviewTitle.Text,"target");
+    Check(!w.QuestionsPanel.Children.OfType<Button>().Any(),"no bottom delete");
+    Console.WriteLine("Topic menu OK");
     w.Close();Check(DataStore.Load().TrayNoticeShown,"notice");
     w.Show();w.Close();Check(DataStore.Load().TrayNoticeShown,"notice remembered");
     Console.WriteLine("OK");app.Shutdown();

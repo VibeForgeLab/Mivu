@@ -10,7 +10,18 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 ¿Pasas mucho tiempo frente al ordenador y te cuesta encontrar tiempo para estudiar? Mivu te ayuda a repasar con preguntas breves durante el día. Elige tus temas, ajusta la frecuencia y crea una rutina que encaje con tu trabajo o tus estudios.
 
-## Novedades de Mivu 1.6
+## Novedades de Mivu 1.7
+
+- Los temas están en la barra lateral y las respuestas aparecen juntas. Para eliminar un tema, pulsa **⋯** junto al nombre y confirma sin desplazarte hasta el final.
+- Los seis temas visuales también se aplican a las preguntas emergentes. Ajustes reúne idioma, sonido, cierre automático, tamaño y actualizaciones.
+- Cada conjunto del catálogo sin conexión incluye una descripción o ejemplo en los ocho idiomas. Renovamos iconos, menús, interruptores y barras de desplazamiento. El acceso directo tiene un icono propio.
+
+**Lavender · Midnight · Mint · Orchid · Terracotta · Forest**
+
+![Mivu 1.7](docs/images/Mivu17.png)
+
+
+### Novedades de Mivu 1.6
 
 **100 temas · 260 conjuntos · 32 112 ejercicios por idioma de interfaz.** Busca y filtra por nivel sin conexión. Hay banderas, capitales, física, química, Python, C#, comandos de Linux, música y arte.
 
@@ -29,7 +40,7 @@ Probado en Windows 11. Diseñado también para Windows 10 a partir de 1809, aún
 <details>
 <summary>2. Otra opción · ZIP</summary>
 
-Descarga y extrae [Mivu 1.6 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.6.0/Mivu-1.6.zip) y ejecuta `Mivu.exe` dentro de la carpeta. Conserva los archivos juntos. Se requiere Windows 10/11 x64 y .NET Desktop Runtime 10 de [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Descarga y extrae [Mivu 1.7 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.7.0/Mivu-1.7.zip) y ejecuta `Mivu.exe` dentro de la carpeta. Conserva los archivos juntos. Se requiere Windows 10/11 x64 y .NET Desktop Runtime 10 de [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 </details>
 

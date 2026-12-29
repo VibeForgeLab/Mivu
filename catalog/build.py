@@ -1,3 +1,4 @@
+from descriptions import describe
 """Build the embedded offline lessons. Python 3.10+, no network or third party packages."""
 from pathlib import Path
 import gzip, json, random, re, collections
@@ -126,7 +127,7 @@ def compile_catalog():
         n=len(valid[0])
         assert 0<n<=(500 if entry['Category']=='language' else 300),(key,n)
         write(out/(key+'.gz'),valid)
-        index.append({k:v for k,v in entry.items() if k!='Questions'}|{'Count':n})
+        index.append({k:v for k,v in entry.items() if k!='Questions'}|{'Count':n,'Descriptions':describe(entry,valid)})
     write(assets/'catalog-index.json.gz',dict(Languages=languages,Sets=index))
     report='\n'.join(f"{e['Id']}\t{e['Titles'][0]}\t{e['Level']}\t{e['Count']}" for e in index)
     (here/'inventory.tsv').write_text('ID\tТема\tУровень\tВопросы\n'+report+'\n',encoding='utf-8-sig')

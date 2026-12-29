@@ -7,6 +7,8 @@ public partial class App : System.Windows.Application
 {
     protected override void OnStartup(StartupEventArgs e)
     {
+        if(e.Args.Contains("--preview"))
+            DataStore.TestFolder=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Mivu-Preview");
         base.OnStartup(e);
         DispatcherUnhandledException += (_, args) =>
         {

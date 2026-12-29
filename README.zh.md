@@ -10,7 +10,18 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 经常使用电脑，却很难抽出时间学习？Mivu 在一天中定时显示简短问题，帮你建立适合工作或学习节奏的复习习惯。选择主题并调整问题出现的频率。
 
-## Mivu 1.6 新功能
+## Mivu 1.7 更新内容
+
+- 在侧边栏管理主题，并排查看答案。点击主题旁的 **⋯** 并确认即可删除，无需滚动到底部。
+- 六种配色也适用于弹出问题。点击齿轮可设置语言、声音、自动关闭、卡片大小和更新。
+- 离线目录的每套题都提供八种界面语言的简介或示例。更新了图标、菜单、开关和滚动条。安装程序为桌面快捷方式指定独立图标。
+
+**Lavender · Midnight · Mint · Orchid · Terracotta · Forest**
+
+![Mivu 1.7](docs/images/Mivu17.png)
+
+
+### Mivu 1.6 新功能
 
 **100 个主题 · 260 套题 · 每种界面语言 32,112 道练习。** 离线目录支持搜索和按难度筛选，可学习国旗、首都、物理、化学、Python、C#、Linux 命令、音乐和艺术。
 
@@ -29,7 +40,7 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 <details>
 <summary>2. 其他方式 · ZIP</summary>
 
-下载并解压 [Mivu 1.6 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.6.0/Mivu-1.6.zip)，运行文件夹中的 `Mivu.exe`。请保留所有文件在同一文件夹内。需要 Windows 10/11 x64 和 [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) 的 .NET Desktop Runtime 10。
+下载并解压 [Mivu 1.7 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.7.0/Mivu-1.7.zip)，运行文件夹中的 `Mivu.exe`。请保留所有文件在同一文件夹内。需要 Windows 10/11 x64 和 [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) 的 .NET Desktop Runtime 10。
 
 </details>
 

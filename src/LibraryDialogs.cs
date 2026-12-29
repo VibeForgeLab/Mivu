@@ -107,7 +107,7 @@ public partial class MainWindow
         void CopyText(string value, Button button, string original)
         {
             try { System.Windows.Clipboard.SetText(value); button.Content = LibraryText.T("copied"); }
-            catch (Exception) { System.Windows.MessageBox.Show(LibraryText.T("copyError"), LibraryText.T("guide")); }
+            catch (Exception) { Notice(LibraryText.T("copyError"), LibraryText.T("guide")); }
         }
         copy.Click += (_, _) => CopyText(LibraryText.Template, copy, LibraryText.T("copy"));
         panel.Children.Add(copy);

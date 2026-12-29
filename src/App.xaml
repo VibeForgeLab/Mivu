@@ -11,7 +11,7 @@
     <SolidColorBrush x:Key="RowBg" Color="#FFFFFF"/>
     <SolidColorBrush x:Key="InputBg" Color="#FFFFFF"/>
     <SolidColorBrush x:Key="PopupBg" Color="#FFFFFF"/>
-    <Style TargetType="Button">
+    <Style TargetType="Button"><Setter Property="HorizontalContentAlignment" Value="Center"/><Setter Property="FontWeight" Value="SemiBold"/>
       <Setter Property="FontFamily" Value="Segoe UI"/>
       <Setter Property="FontSize" Value="13"/>
       <Setter Property="Cursor" Value="Hand"/>
@@ -24,7 +24,7 @@
         <Setter.Value>
           <ControlTemplate TargetType="Button">
             <Border x:Name="B" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="10" Padding="{TemplateBinding Padding}">
-              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+              <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center"/>
             </Border>
             <ControlTemplate.Triggers>
               <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="B" Property="Opacity" Value="0.82"/></Trigger>
@@ -35,6 +35,8 @@
       </Setter>
     </Style>
     <Style TargetType="TextBox">
+<Setter Property="CaretBrush" Value="{DynamicResource Ink}"/>
+<Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TextBox"><Border x:Name="Frame" CornerRadius="9" BorderThickness="1" BorderBrush="{TemplateBinding BorderBrush}" Background="{TemplateBinding Background}"><ScrollViewer x:Name="PART_ContentHost"/></Border><ControlTemplate.Triggers><Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Frame" Property="BorderBrush" Value="{DynamicResource Accent}"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
       <Setter Property="FontFamily" Value="Segoe UI"/>
       <Setter Property="FontSize" Value="14"/>
       <Setter Property="Foreground" Value="{DynamicResource Ink}"/>
@@ -106,7 +108,7 @@
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="Thumb">
-            <Border x:Name="Grip" Background="{DynamicResource Muted}" Opacity="0.48" CornerRadius="5" Margin="2"/>
+            <Border x:Name="Grip" Background="{DynamicResource Muted}" Opacity="0.48" CornerRadius="4" Margin="4,1" MaxWidth="7"/>
             <ControlTemplate.Triggers>
               <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Grip" Property="Opacity" Value="0.85"/></Trigger>
               <Trigger Property="IsDragging" Value="True"><Setter TargetName="Grip" Property="Background" Value="{DynamicResource Accent}"/><Setter TargetName="Grip" Property="Opacity" Value="1"/></Trigger>
@@ -124,7 +126,7 @@
             <Border Background="{TemplateBinding Background}" CornerRadius="6">
               <Track x:Name="PART_Track" IsDirectionReversed="True" Orientation="{TemplateBinding Orientation}">
                 <Track.DecreaseRepeatButton><RepeatButton Style="{StaticResource MivuTrackPage}" Command="ScrollBar.PageUpCommand"/></Track.DecreaseRepeatButton>
-                <Track.Thumb><Thumb Style="{StaticResource MivuScrollThumb}" MinHeight="24"/></Track.Thumb>
+                <Track.Thumb><Thumb Style="{StaticResource MivuScrollThumb}"/></Track.Thumb>
                 <Track.IncreaseRepeatButton><RepeatButton Style="{StaticResource MivuTrackPage}" Command="ScrollBar.PageDownCommand"/></Track.IncreaseRepeatButton>
               </Track>
             </Border>
@@ -141,9 +143,37 @@
       </Style.Triggers>
     </Style>
     <Style TargetType="CheckBox">
+<Setter Property="Cursor" Value="Hand"/>
+<Setter Property="Template"><Setter.Value><ControlTemplate TargetType="CheckBox">
+<StackPanel Orientation="Horizontal" Background="Transparent">
+<Border x:Name="Box" Width="20" Height="20" CornerRadius="6" Background="{DynamicResource InputBg}" BorderBrush="{DynamicResource Muted}" BorderThickness="1"><Path x:Name="Tick" Data="M1,6 L5,10 L13,2" Stroke="{DynamicResource AccentText}" StrokeThickness="2" StrokeLineJoin="Round" StrokeEndLineCap="Round" StrokeStartLineCap="Round" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Hidden"/></Border>
+<ContentPresenter VerticalAlignment="Center" Margin="7,0,0,0"/></StackPanel>
+<ControlTemplate.Triggers><Trigger Property="IsChecked" Value="True"><Setter TargetName="Box" Property="Background" Value="{DynamicResource Accent}"/><Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource Accent}"/><Setter TargetName="Tick" Property="Visibility" Value="Visible"/></Trigger></ControlTemplate.Triggers>
+</ControlTemplate></Setter.Value></Setter>
       <Setter Property="Foreground" Value="{DynamicResource Ink}"/>
       <Setter Property="FontFamily" Value="Segoe UI"/>
       <Setter Property="FontSize" Value="12"/>
     </Style>
-  </Application.Resources>
+  <Style x:Key="Switch" TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
+<Setter Property="FontSize" Value="14"/>
+<Setter Property="Template"><Setter.Value><ControlTemplate TargetType="CheckBox">
+<DockPanel Background="Transparent">
+<Border DockPanel.Dock="Right" x:Name="Track" Background="{DynamicResource Muted}" Width="40" Height="22" CornerRadius="11">
+<Ellipse x:Name="Knob" Fill="{DynamicResource WindowBg}" Width="16" Height="16" Margin="3" HorizontalAlignment="Left"/>
+</Border><ContentPresenter VerticalAlignment="Center"/></DockPanel>
+<ControlTemplate.Triggers><Trigger Property="IsChecked" Value="True"><Setter TargetName="Knob" Property="HorizontalAlignment" Value="Right"/><Setter TargetName="Track" Property="Background" Value="{DynamicResource Accent}"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+</Style>
+<Style TargetType="ToolTip"><Setter Property="Background" Value="{DynamicResource CardBg}"/><Setter Property="Foreground" Value="{DynamicResource Ink}"/><Setter Property="BorderBrush" Value="{DynamicResource Line}"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ToolTip"><Border CornerRadius="8" Padding="10,6" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1"><ContentPresenter/></Border></ControlTemplate></Setter.Value></Setter></Style>
+<Style TargetType="ContextMenu">
+<Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ContextMenu">
+<Border Background="{DynamicResource CardBg}" CornerRadius="10" BorderThickness="1" BorderBrush="{DynamicResource Line}" Padding="4"><ItemsPresenter/></Border>
+</ControlTemplate></Setter.Value></Setter></Style>
+<Style TargetType="MenuItem">
+<Setter Property="Cursor" Value="Hand"/>
+<Setter Property="Template"><Setter.Value><ControlTemplate TargetType="MenuItem">
+<Border x:Name="Item" Padding="14,9" Background="Transparent" CornerRadius="7">
+<StackPanel Orientation="Horizontal"><Path Data="M2 4 H18 M7 4 V1 H13 V4 M4 5 L5 18 H15 L16 5 M8 8 V15 M12 8 V15" Stroke="{DynamicResource Ink}" StrokeThickness="1.5" StrokeLineJoin="Round" Margin="0,0,9,0"/><ContentPresenter ContentSource="Header" TextElement.Foreground="{DynamicResource Ink}" VerticalAlignment="Center"/></StackPanel></Border>
+<ControlTemplate.Triggers><Trigger Property="IsHighlighted" Value="True"><Setter TargetName="Item" Property="Background" Value="{DynamicResource SelectedBg}"/></Trigger></ControlTemplate.Triggers>
+</ControlTemplate></Setter.Value></Setter></Style>
+</Application.Resources>
 </Application>
