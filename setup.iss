@@ -6,7 +6,8 @@ VersionInfoVersion=1.8.0.0
 AppPublisher=VibeForgeLab
 AppPublisherURL=https://github.com/VibeForgeLab/Mivu
 DefaultDirName={localappdata}\Programs\Mivu
-DisableDirPage=yes
+DisableDirPage=no
+UsePreviousAppDir=yes
 DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
@@ -42,6 +43,7 @@ Source: "src\Assets\mivu.ico"; DestDir: "{app}"; Flags: ignoreversion
 [Icons]
 Name: "{userprograms}\Mivu"; Filename: "{app}\Mivu.exe"; IconFilename: "{app}\mivu.ico"
 Name: "{userdesktop}\Mivu"; Filename: "{app}\Mivu.exe"; IconFilename: "{app}\mivu.ico"; Tasks: desktopicon
+Name: "{userstartup}\Mivu"; Filename: "{app}\Mivu.exe"; Parameters: "--startup"; WorkingDir: "{app}"; IconFilename: "{app}\mivu.ico"; Check: HasStartup
 [UninstallDelete]
 Type: files; Name: "{userstartup}\Mivu.lnk"
 [Run]
@@ -51,6 +53,12 @@ Filename: "{app}\Mivu.exe"; Flags: nowait; Check: WizardSilent
 var
   Consent: TNewCheckBox;
   UpdateInstall: TNewButton;
+  UpdatePath: TNewEdit;
+
+function HasStartup(): Boolean;
+begin
+  Result := FileExists(ExpandConstant('{userstartup}\Mivu.lnk'));
+end;
 
 function InitializeSetup(): Boolean;
 begin
@@ -62,18 +70,27 @@ begin
   UpdateInstall.Enabled := TNewCheckBox(Sender).Checked;
 end;
 
+procedure BrowseUpdate(Sender: TObject);
+var
+  Folder: String;
+begin
+  Folder := UpdatePath.Text;
+  if BrowseForFolder(SetupMessage(msgWizardSelectDir), Folder, True) then
+    UpdatePath.Text := Folder;
+end;
+
 function AskOnUpdate(): Boolean;
 var
   Form: TSetupForm;
   Terms: TNewMemo;
   Check: TNewCheckBox;
-  OKButton, CancelBtn: TNewButton;
+  OKButton, CancelBtn, Browse: TNewButton;
 begin
-  Form := CreateCustomForm(580,420,False,True);
+  Form := CreateCustomForm(580,474,False,True);
   try
     Form.Caption := 'Mivu 1.8.0';
     Form.ClientWidth := ScaleX(580);
-    Form.ClientHeight := ScaleY(420);
+    Form.ClientHeight := ScaleY(474);
     Form.Position := poScreenCenter;
     Terms := TNewMemo.Create(Form);
     Terms.Parent := Form;
@@ -88,21 +105,31 @@ begin
     Check.SetBounds(ScaleX(14), ScaleY(332), ScaleX(552), ScaleY(30));
     Check.Caption := Consent.Caption;
     Check.Checked := False;
+    UpdatePath := TNewEdit.Create(Form);
+    UpdatePath.Parent := Form;
+    UpdatePath.SetBounds(ScaleX(14), ScaleY(376), ScaleX(418), ScaleY(26));
+    UpdatePath.Text := WizardForm.DirEdit.Text;
+    Browse := TNewButton.Create(Form);
+    Browse.Parent := Form;
+    Browse.SetBounds(ScaleX(440), ScaleY(374), ScaleX(126), ScaleY(30));
+    Browse.Caption := SetupMessage(msgButtonBrowse);
+    Browse.OnClick := @BrowseUpdate;
     OKButton := TNewButton.Create(Form);
     UpdateInstall := OKButton;
     OKButton.Parent := Form;
-    OKButton.SetBounds(ScaleX(254), ScaleY(374), ScaleX(150), ScaleY(30));
+    OKButton.SetBounds(ScaleX(254), ScaleY(428), ScaleX(150), ScaleY(30));
     OKButton.Caption := SetupMessage(msgButtonInstall);
     OKButton.Enabled := False;
     OKButton.ModalResult := mrOk;
     CancelBtn := TNewButton.Create(Form);
     CancelBtn.Parent := Form;
-    CancelBtn.SetBounds(ScaleX(416), ScaleY(374), ScaleX(150), ScaleY(30));
-    CancelBtn.Caption := WizardForm.CancelButton.Caption;
+    CancelBtn.SetBounds(ScaleX(416), ScaleY(428), ScaleX(150), ScaleY(30));
+    CancelBtn.Caption := SetupMessage(msgButtonCancel);
     CancelBtn.Cancel := True;
     CancelBtn.ModalResult := mrCancel;
     Check.OnClick := @UpdateAcceptClick;
     Result := (Length(Terms.Text) > 0) and (Form.ShowModal = mrOk) and Check.Checked;
+    if Result then WizardForm.DirEdit.Text := Trim(UpdatePath.Text);
   finally
     Form.Free;
   end;

@@ -90,6 +90,11 @@ class Checks {
        Check(QuestionParser.Parse(LibraryText.Template).Count==2,lang+" template");
        using(var terms=typeof(App).Assembly.GetManifestResourceStream("Mivu.terms."+lang+".txt"))
            Check(terms!=null && terms.Length>800 && w.TermsButton.Content!=null,"terms "+lang);
+       var about=w.CreateAbout();
+       about.WindowStartupLocation=WindowStartupLocation.Manual;about.Left=-8000;about.ShowActivated=false;about.Show();
+       Check(((StackPanel)about.Content).Children.OfType<TextBlock>().Any(x=>x.Text.Contains(typeof(App).Assembly.GetName().Version!.ToString(3))),"about");
+       if(lang=="ru")Shot(about,"about");
+       about.Close();
        var c=w.CreateCatalog();c.WindowStartupLocation=WindowStartupLocation.Manual;c.Left=-8000;c.ShowActivated=false;c.ShowInTaskbar=false;c.Show();
        var g=(Grid)c.Content;var filters=((WrapPanel)g.Children[2]).Children.OfType<ComboBox>().ToList();
        var search=(TextBox)((StackPanel)g.Children[1]).Children[1];

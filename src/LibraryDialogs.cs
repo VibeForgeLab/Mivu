@@ -95,6 +95,31 @@ public partial class MainWindow
         WindowStartupLocation = WindowStartupLocation.CenterOwner,
         Background = ThemeManager.Get("CardBg"), Content = content
     };
+    internal Window CreateAbout()
+    {
+        var panel=new StackPanel{Margin=new Thickness(26)};
+        var version=typeof(App).Assembly.GetName().Version!.ToString(3);
+        panel.Children.Add(new Logo{Width=54,Height=54,HorizontalAlignment=System.Windows.HorizontalAlignment.Center});
+        foreach(var line in new[]{"Mivu  "+version,L("Разработчик|Developer|Desarrollador|开发者|開発元|Entwickler|Développeur|Desenvolvedor")+" · VibeForgeLab"}){
+            var label=LabelText(line,line.StartsWith("Mivu")?23:15);
+            label.TextAlignment=TextAlignment.Center;
+            label.Margin=new Thickness(0,12,0,0);
+            panel.Children.Add(label);
+        }
+        const string url="https://github.com/VibeForgeLab/Mivu";
+        var link=new Button{Content="GitHub  ↗",ToolTip=url,Margin=new Thickness(0,20,0,0),Background=ThemeManager.Get("Accent"),Foreground=ThemeManager.Get("AccentText")};
+        link.Click+=(_,_)=>{
+            try{System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(url){UseShellExecute=true});}
+            catch{Notice(url,"Mivu");}
+        };
+        panel.Children.Add(link);
+        var dialog=Dialog(AboutButton.Content.ToString()!,390,320,panel);
+        dialog.SizeToContent=SizeToContent.Height;
+        dialog.ResizeMode=ResizeMode.NoResize;
+        return dialog;
+    }
+    private void About_Click(object sender,RoutedEventArgs e)=>CreateAbout().ShowDialog();
+
     private void Terms_Click(object sender,RoutedEventArgs e)
     {
         using var reader=new System.IO.StreamReader(typeof(MainWindow).Assembly.GetManifestResourceStream("Mivu.terms."+I18n.Language+".txt")!);

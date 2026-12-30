@@ -13,6 +13,7 @@ Spend a lot of time at your computer but struggle to find time to study? Mivu he
 
 ## What’s new in Mivu 1.8.0
 
+- Choose the installation folder or keep the suggested path. Settings → About Mivu shows the version, VibeForgeLab and the GitHub link. Already using 1.8.0? Run the updated installer manually.
 - **Cover every question first.** Mivu works through the active pool without repeats and remembers your place after a restart. Mistakes and skipped cards return sooner. Correct streaks space reviews further apart.
 - **See your progress.** Compare topics or combine them on a chart for today, 7 days or 30 days. Track cards shown, answers, accuracy and mistakes. Closing a card does not count as a mistake.
 - **Choose when to study.** Start in the tray with Windows, set local active hours across midnight and choose how often one question appears. Manual practice is always available.

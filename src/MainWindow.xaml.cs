@@ -115,6 +115,7 @@ public partial class MainWindow : Window
         Updates.Content = U(0);
         Daily.Content = U(1);
         PreferenceLabels();
+        AboutButton.Content=L("О приложении|About Mivu|Acerca de Mivu|关于 Mivu|Mivu について|Über Mivu|À propos de Mivu|Sobre o Mivu");
         TermsButton.Content=L("Условия использования|Terms of use|Condiciones de uso|使用条款|利用規約|Nutzungsbedingungen|Conditions d’utilisation|Termos de uso");
         TaglineText.Text = I18n.T("tagline");
         ImportButton.Content = I18n.T("import");

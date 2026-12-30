@@ -13,6 +13,7 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 ## Novedades de Mivu 1.8.0
 
+- Elige la carpeta de instalación. En Ajustes → Acerca de Mivu verás la versión, VibeForgeLab y el enlace a GitHub. Si ya tienes la versión 1.8.0, ejecuta el nuevo instalador manualmente.
 - Mivu recorre todas las preguntas activas sin repetir y guarda el progreso al cerrar. Los errores y las omisiones vuelven antes. Los aciertos seguidos espacian el repaso.
 - Compara o suma temas en gráficos de hoy, 7 y 30 días con tarjetas mostradas, respuestas, precisión y errores. Omitir no cuenta como error.
 - Inicio opcional con Windows, horario local incluso de noche y práctica manual a cualquier hora. Elige el idioma de las pistas visuales y encuentra categorías por color.
