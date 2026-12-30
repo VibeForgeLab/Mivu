@@ -1,6 +1,7 @@
 <h1 align="center"><img src="src/Assets/mivu-logo.png" width="56" alt=""><br>Mivu</h1>
 <p align="center"><b>すきま時間に、記憶に残る学びを。</b></p>
 <p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><img alt="Windows 版をダウンロード · Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4?style=for-the-badge" title="Windows 版をダウンロード"></a></p>
+<p align="center"><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><strong>💜 Boosty で Mivu を応援</strong></a></p>
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[リリース](https://github.com/VibeForgeLab/Mivu/releases)**
 

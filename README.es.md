@@ -1,6 +1,7 @@
 <h1 align="center"><img src="src/Assets/mivu-logo.png" width="56" alt=""><br>Mivu</h1>
 <p align="center"><b>Pausas breves. Recuerdos duraderos.</b></p>
 <p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><img alt="Descargar para Windows · Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4?style=for-the-badge" title="Descargar para Windows"></a></p>
+<p align="center"><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><strong>💜 Apoya a Mivu en Boosty</strong></a></p>
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[Versiones](https://github.com/VibeForgeLab/Mivu/releases)**
 
