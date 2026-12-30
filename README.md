@@ -5,9 +5,9 @@
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[Releases](https://github.com/VibeForgeLab/Mivu/releases)** · **[♡ Sponsors](./SPONSORS.md)**
 
-https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
+https://github.com/user-attachments/assets/3e93a49d-522e-4a34-84f0-8e837fed8b5b
 
-<p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu.mp4">Download video · MP4</a></p>
+<p align="center"><a href="https://vibeforgelab.github.io/films/Mivu-Promo-EN.mp4">Download video · Full HD · 1:06 · EN</a></p>
 
 Spend a lot of time at your computer but struggle to find time to study? Mivu helps you make room for learning with short questions throughout the day. Pick your own topics, set how often questions appear, and build a routine that fits your work or studies.
 

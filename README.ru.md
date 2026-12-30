@@ -5,9 +5,9 @@
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[Релизы](https://github.com/VibeForgeLab/Mivu/releases)** · **[♡ Спонсоры](./SPONSORS.ru.md)**
 
-https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
+https://github.com/user-attachments/assets/e3c834f6-5c0e-4532-90d9-a8d1e71ffc54
 
-<p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu.mp4">Скачать видео · MP4</a></p>
+<p align="center"><a href="https://vibeforgelab.github.io/films/Mivu-Promo-RU.mp4">Скачать видео · Full HD · 1:06 · RU</a></p>
 
 Проводишь много времени за компьютером, а на учёбу всё не хватает времени? Mivu помогает найти место для коротких повторений в течение дня. Выбери темы, настрой частоту вопросов и подстрой обучение под свой график.
 

@@ -5,9 +5,9 @@
 
 [English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[发布版本](https://github.com/VibeForgeLab/Mivu/releases)** · **[♡ 赞助](./SPONSORS.zh.md)**
 
-https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
+https://github.com/user-attachments/assets/3e93a49d-522e-4a34-84f0-8e837fed8b5b
 
-<p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/download/v1.5.0/Mivu.mp4">下载视频 · MP4</a></p>
+<p align="center"><a href="https://vibeforgelab.github.io/films/Mivu-Promo-EN.mp4">下载视频 · Full HD · 1:06 · EN</a></p>
 
 经常使用电脑，却很难抽出时间学习？Mivu 在一天中定时显示简短问题，帮你建立适合工作或学习节奏的复习习惯。选择主题并调整问题出现的频率。
 
