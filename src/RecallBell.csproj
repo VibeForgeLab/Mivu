@@ -9,6 +9,14 @@
     <ApplicationIcon>Assets\mivu.ico</ApplicationIcon>
     <AssemblyName>Mivu</AssemblyName>
     <Version>1.8.0</Version>
+    <Product>Mivu</Product>
+    <Company>VibeForgeLab</Company>
+    <Authors>VibeForgeLab</Authors>
+    <AssemblyTitle>Mivu — Desktop Learning Assistant</AssemblyTitle>
+    <Description>Mivu — Desktop Learning Assistant</Description>
+    <Copyright>© 2026 VibeForgeLab. All rights reserved.</Copyright>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <InformationalVersion>1.8.0</InformationalVersion>
   </PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="../terms/*.txt" LogicalName="Mivu.terms.%(Filename).txt" WithCulture="false" />
