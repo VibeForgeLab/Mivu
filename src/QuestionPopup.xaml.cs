@@ -20,12 +20,14 @@ public partial class QuestionPopup : Window
     private readonly DispatcherTimer countdown = new() { Interval = TimeSpan.FromMilliseconds(35) };
     private readonly Stopwatch stopwatch = new();
     private bool answered;
+    internal event Action<bool>? Answered;
+    private readonly string? hint;
     private readonly Brush green;
     private readonly Brush greenBg;
     private readonly Brush red;
     private readonly Brush redBg;
 
-    public QuestionPopup(Topic topic, Question question, bool autoClose, bool sounds, string size = "medium")
+    public QuestionPopup(Topic topic, Question question, bool autoClose, bool sounds, string size = "medium",string? native=null)
     {
         InitializeComponent();
         var area = SystemParameters.WorkArea;
@@ -49,6 +51,11 @@ public partial class QuestionPopup : Window
         {
             FlagImage.Source = flag;
             FlagImage.Visibility = Visibility.Visible;
+        }
+        hint=MainWindow.Hint(question,native);
+        if(question.Picture!=null && hint!=null && !question.Options.Contains(hint,StringComparer.OrdinalIgnoreCase)){
+            PictureHint.Text=hint;
+            PictureHint.Visibility=Visibility.Visible;
         }
         DoneButton.Content = I18n.T("done");
         for (var i = 0; i < question.Options.Count; i++)
@@ -104,9 +111,10 @@ public partial class QuestionPopup : Window
             wrong.BorderBrush = red;
         }
         FeedbackText.Text = index == question.CorrectIndex ? "✦  " + I18n.T("correct") : I18n.T("incorrect");
-        if (question.Gloss is { } gloss) FeedbackText.Text += " · " + gloss;
+        if (hint is { } gloss) FeedbackText.Text += " · " + gloss;
         FeedbackText.Foreground = index == question.CorrectIndex ? green : red;
         FeedbackText.Visibility = Visibility.Visible;
+        Answered?.Invoke(index==question.CorrectIndex);
         if (sounds) AudioFx.Play(index == question.CorrectIndex ? "correct" : "wrong");
         if (autoClose)
         {

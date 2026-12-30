@@ -1,0 +1,16 @@
+﻿Mivu   /   1.8.0
+
+Conditions d’utilisation · Santé et attention
+
+Mivu est une aide à l’apprentissage. Elle ne sert ni à diagnostiquer, ni à prévenir, ni à traiter des maladies. Aucune amélioration de la mémoire, de l’attention, du bien-être ou des résultats n’est garantie.
+
+Vous décidez librement si Mivu convient à votre âge, votre santé et votre situation. Vous choisissez les horaires, la fréquence, le volume, la durée et les pauses et en assumez les risques dans les limites légales.
+
+Les alertes et les sons peuvent distraire. Quittez Mivu depuis la zone de notification avant de conduire, de manipuler des machines ou de réaliser une activité où une distraction présente un danger. Arrêtez en cas de fatigue, de gêne visuelle, d’irritation ou de malaise. Les parents ou responsables légaux devraient vérifier les contenus, régler les horaires et encadrer les enfants selon leur âge et leurs besoins.
+
+Dans les limites autorisées, VibeForgeLab décline toute responsabilité pour les distractions, perturbations du travail ou du repos, malaises, dommages physiques, psychiques, moraux ou matériels liés à l’utilisation. Aucune responsabilité impérative, notamment en cas de décès, blessure ou faute intentionnelle, ni aucun droit inaliénable ne sont exclus.
+
+Usage personnel, éducatif et professionnel gratuit, copies nécessaires et sauvegardes autorisées. Vente, location, sous-licence et redistribution du programme, du code ou des modifications interdites sans accord écrit préalable. Liens officiels et forks conformes aux règles GitHub autorisés. Ne retirez pas les mentions de propriété et ne revendiquez pas la création d’autrui. Les licences tierces restent applicables. Aucune garantie dans les limites légales. La LICENSE anglaise prévaut en cas de divergence.
+
+© 2026 VibeForgeLab · philsnuffing@gmail.com
+https://github.com/VibeForgeLab/Mivu

@@ -10,6 +10,7 @@
       <TextBlock x:Name="TopicText" Margin="0,16,0,5" Foreground="{DynamicResource Accent}" FontSize="12" FontWeight="SemiBold" TextWrapping="Wrap"/>
       <TextBlock x:Name="QuestionText" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource Ink}" TextWrapping="Wrap" Margin="0,0,0,16"/>
       <Image x:Name="FlagImage" Height="64" Stretch="Uniform" HorizontalAlignment="Left" Margin="0,0,0,12" Visibility="Collapsed"/>
+      <TextBlock x:Name="PictureHint" Visibility="Collapsed" Foreground="{DynamicResource Ink}" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,12" TextWrapping="Wrap"/>
       <StackPanel x:Name="OptionsPanel"/>
       <Grid Margin="0,10,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
         <TextBlock x:Name="FeedbackText" FontSize="13" FontWeight="SemiBold" VerticalAlignment="Center" Visibility="Collapsed" TextWrapping="Wrap"/>

@@ -62,16 +62,24 @@ public partial class MainWindow
                 var card = new Border { Background = ThemeManager.Get("WindowBg"), BorderBrush = ThemeManager.Get("Line"), BorderThickness = new Thickness(1),
                     CornerRadius = new CornerRadius(10), Padding = new Thickness(12), Margin = new Thickness(0, 0, 0, 8) };
                 var row = new StackPanel();
-                row.Children.Add(LabelText(title, 17));
+                var tone=SeriesColor(Math.Max(0,Array.IndexOf(categories,set.Category)-1));
+                var strip=new DockPanel{Margin=new Thickness(0,0,0,9)};
+                var shade=tone.Clone();shade.Opacity=.13;
+                var chip=new Border{CornerRadius=new CornerRadius(8),Background=shade,Padding=new Thickness(9,4,9,4),Margin=new Thickness(8,0,0,0),Child=Caption(LibraryText.T(set.Category),12,tone,true)};
+                DockPanel.SetDock(chip,Dock.Right);strip.Children.Add(chip);
+                strip.Children.Add(Caption(title,18,null,true));
+                row.Children.Add(strip);
                 var detail=LabelText(set.Descriptions[CatalogLibrary.DisplayIndex],14);
                 detail.Foreground=ThemeManager.Get("Muted");
                 row.Children.Add(detail);
-                row.Children.Add(LabelText($"{LibraryText.T(set.Category)} · {LevelName(set.Level)} · {set.Count} · {CatalogLibrary.LanguageNames[lang]}", 12));
+                var meta=Caption($"{LevelName(set.Level)}   ·   {I18n.T("questions")} · {set.Count}   ·   {CatalogLibrary.LanguageNames[lang]}",13,tone,true);
+                meta.Margin=new Thickness(0,0,0,12);
+                row.Children.Add(meta);
                 string topicName = title + (set.Level=="general" ? "" : " · "+LevelName(set.Level)) + " · " + CatalogLibrary.LanguageNames[lang];
                 string key = set.Id + "/" + CatalogLibrary.Data.Languages[lang];
                 bool exists = data.Topics.Any(t => t.CatalogKey == key);
                 var add = new Button { Content = LibraryText.T(exists ? "added" : "add"), IsEnabled = !exists, HorizontalAlignment = System.Windows.HorizontalAlignment.Left };
-                if(!exists){add.Background=ThemeManager.Get("Accent");add.Foreground=ThemeManager.Get("AccentText");}
+                if(!exists){add.Background=shade;add.Foreground=tone;add.BorderBrush=shade;}
                 add.Click += (_, _) =>
                 {
                     var questions = CatalogLibrary.Load(set.Id, lang);

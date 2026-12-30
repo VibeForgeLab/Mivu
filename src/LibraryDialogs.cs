@@ -95,6 +95,13 @@ public partial class MainWindow
         WindowStartupLocation = WindowStartupLocation.CenterOwner,
         Background = ThemeManager.Get("CardBg"), Content = content
     };
+    private void Terms_Click(object sender,RoutedEventArgs e)
+    {
+        using var reader=new System.IO.StreamReader(typeof(MainWindow).Assembly.GetManifestResourceStream("Mivu.terms."+I18n.Language+".txt")!);
+        var text=new TextBox{Text=reader.ReadToEnd(),IsReadOnly=true,TextWrapping=TextWrapping.Wrap,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,Margin=new Thickness(16),Padding=new Thickness(16)};
+        Dialog(TermsButton.Content.ToString()!,Math.Min(680,SystemParameters.WorkArea.Width-36),Math.Min(680,SystemParameters.WorkArea.Height-42),text).ShowDialog();
+    }
+
     private void ShowFormatGuide()
     {
         var panel = new StackPanel { Margin = new Thickness(22) };

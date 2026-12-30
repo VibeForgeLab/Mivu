@@ -11,6 +11,18 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 Spend a lot of time at your computer but struggle to find time to study? Mivu helps you make room for learning with short questions throughout the day. Pick your own topics, set how often questions appear, and build a routine that fits your work or studies.
 
+## What’s new in Mivu 1.8.0
+
+- **Cover every question first.** Mivu works through the active pool without repeats and remembers your place after a restart. Mistakes and skipped cards return sooner. Correct streaks space reviews further apart.
+- **See your progress.** Compare topics or combine them on a chart for today, 7 days or 30 days. Track cards shown, answers, accuracy and mistakes. Closing a card does not count as a mistake.
+- **Choose when to study.** Start in the tray with Windows, set local active hours across midnight and choose how often one question appears. Manual practice is always available.
+- **Understand each picture.** Choose a hint language independently of the interface. Hints that reveal an option wait until you answer. Color-coded categories make the offline catalog easier to scan.
+
+![Mivu 1.8.0](docs/images/Mivu18.png)
+
+<details>
+<summary>Previous versions</summary>
+
 ## What’s new in Mivu 1.7
 
 - Manage topics in the sidebar and review answers side by side. To remove a topic, open **⋯** beside its name and confirm. No more scrolling to the last question.
@@ -32,6 +44,8 @@ Spend a lot of time at your computer but struggle to find time to study? Mivu he
 
 [All sets](catalog/inventory.tsv) · [1.6.0](https://github.com/VibeForgeLab/Mivu/releases/tag/v1.6.0) · [©](src/Assets/catalog-notices.txt)
 
+</details>
+
 ## Download and run
 
 **1. [Download for Windows · MivuSetup.exe](https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe)**
@@ -43,7 +57,7 @@ Verified on Windows 11. Windows 10 version 1809 or later is targeted but unteste
 <details>
 <summary>2. Other option · ZIP</summary>
 
-Download and extract [Mivu 1.7 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.7.0/Mivu-1.7.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
+Download and extract [Mivu 1.8 ZIP](https://github.com/VibeForgeLab/Mivu/releases/latest/download/Mivu-1.8.zip), then run `Mivu.exe` inside the extracted folder. Keep the files together. Windows 10/11 x64 with .NET Desktop Runtime 10 is required. Get it from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 </details>
 

@@ -19,9 +19,10 @@ public partial class MainWindow : Window
     private readonly Forms.NotifyIcon tray;
     private Topic? selected;
     private QuestionPopup? popup;
+    private bool initialHide;
     private bool exiting;
     private bool ready;
-    private Question? previousQuestion;
+
 
     private static readonly string[] SizeNames = ["small", "medium", "large"];
 
@@ -40,7 +41,7 @@ public partial class MainWindow : Window
         tray.ContextMenuStrip.Items.Add(new Forms.ToolStripSeparator());
         tray.ContextMenuStrip.Items.Add("", null, (_, _) => Dispatcher.Invoke(Exit));
         tray.DoubleClick += (_, _) => Dispatcher.Invoke(ShowMain);
-        try { data = DataStore.Load(); }
+        try { data = DataStore.Load(); practice=Practice.Load(); }
         catch (Exception ex)
         {
             Notice(ex.Message, "Mivu", MessageBoxButton.OK, MessageBoxImage.Warning);
@@ -78,7 +79,15 @@ public partial class MainWindow : Window
         RefreshThemeChoices();
         RefreshSizeChoices();
         RefreshLabels();
-        timer.Tick += (_, _) => ShowQuestion();
+        InitPreferences();
+        Title=DataStore.LocalCopy?"Mivu 1.8 · Local":"Mivu 1.8";
+        tray.Text=Title;
+        selected=data.Topics.FirstOrDefault(t=>t.Enabled)??data.Topics.FirstOrDefault();
+        timer.Tick += (_, _) => Tick();
+        if(Environment.GetCommandLineArgs().Contains("--startup")){
+            ShowActivated=false;
+            Loaded+=(_,_)=>{ if(!initialHide){initialHide=true;Hide();} };
+        }
         if(Environment.GetCommandLineArgs().Contains("--preview"))Title="Mivu · Preview";
         else ResetTimer();
         RefreshTopics();
@@ -96,7 +105,8 @@ public partial class MainWindow : Window
     private void ResetTimer()
     {
         timer.Stop();
-        timer.Interval = TimeSpan.FromMinutes(data.IntervalMinutes);
+        nextUtc=DateTime.UtcNow.AddMinutes(data.IntervalMinutes);
+        timer.Interval = TimeSpan.FromSeconds(2);
         timer.Start();
     }
 
@@ -104,6 +114,8 @@ public partial class MainWindow : Window
     {
         Updates.Content = U(0);
         Daily.Content = U(1);
+        PreferenceLabels();
+        TermsButton.Content=L("Условия использования|Terms of use|Condiciones de uso|使用条款|利用規約|Nutzungsbedingungen|Conditions d’utilisation|Termos de uso");
         TaglineText.Text = I18n.T("tagline");
         ImportButton.Content = I18n.T("import");
         LanguageLabel.Text = I18n.T("language");
@@ -141,6 +153,7 @@ public partial class MainWindow : Window
     }
     protected override void OnKeyDown(System.Windows.Input.KeyEventArgs e){
         base.OnKeyDown(e);
+        if(e.Key==System.Windows.Input.Key.Escape && StatsPane.IsVisible){CloseStats();e.Handled=true;return;}
         if(e.Key==System.Windows.Input.Key.Escape && SettingsPane.IsVisible){SettingsPane.Visibility=Visibility.Collapsed;Prefs.Focus();e.Handled=true;}
     }
 
@@ -277,7 +290,7 @@ public partial class MainWindow : Window
             stack.Children.Add(new TextBlock { Text = $"{i + 1}. {q.Text}", FontSize = 16, FontWeight = FontWeights.SemiBold, Foreground = ThemeManager.Get("Ink"), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 7) });
             if (CatalogLibrary.Picture(q) is { } flag)
                 stack.Children.Add(new System.Windows.Controls.Image { Source = flag, Height = 50, HorizontalAlignment = System.Windows.HorizontalAlignment.Left, Margin = new Thickness(0, 0, 0, 8) });
-            if (q.Gloss is { } gloss) stack.Children.Add(new TextBlock { Text = gloss, Foreground = ThemeManager.Get("Muted") });
+            if (Hint(q,data.NativeLanguage) is { } gloss) stack.Children.Add(new TextBlock { Text = gloss, Foreground = ThemeManager.Get("Muted") });
             var choices=new System.Windows.Controls.Primitives.UniformGrid{Columns=q.Options.Any(x=>x.Length>28)?1:q.Options.Count>4 || q.Options.Any(x=>x.Length>15)?2:q.Options.Count};
             for(var j=0;j<q.Options.Count;j++){
                 bool ok=j==q.CorrectIndex;
@@ -331,6 +344,7 @@ public partial class MainWindow : Window
     private void DeleteTopic(Topic topic)
     {
         if (Notice(I18n.T("deleteConfirm", topic.Name), "Mivu", MessageBoxButton.YesNo, MessageBoxImage.Question) != MessageBoxResult.Yes) return;
+        if(practice.History.TryGetValue(topic.Id,out var record)){record.Name=topic.Name;StoreProgress();}
         data.Topics.Remove(topic);
         if (selected == topic) selected = data.Topics.FirstOrDefault();
         Save();
@@ -357,17 +371,20 @@ public partial class MainWindow : Window
     private void ShowQuestion()
     {
         if (popup is { IsVisible: true }) { popup.Activate(); return; }
-        var pool = data.Topics.Where(t => t.Enabled).SelectMany(t => t.Questions.Select(q => (topic: t, question: q))).ToList();
-        if (pool.Count == 0)
-        {
-            if (IsVisible) Notice(I18n.T("needTopic"), "Mivu", MessageBoxButton.OK, MessageBoxImage.Information);
+        var card=practice.Next(data.Topics);
+        if(card==null){
+            if(IsVisible)Notice(I18n.T("needTopic"),"Mivu");
             return;
         }
-        var candidates = pool.Where(p => !ReferenceEquals(p.question, previousQuestion)).ToList();
-        if (candidates.Count == 0) candidates = pool;
-        var choice = candidates[Random.Shared.Next(candidates.Count)];
-        previousQuestion = choice.question;
-        popup = new QuestionPopup(choice.topic, choice.question, data.AutoClose, data.Sounds, data.PopupSize);
+        popup=new QuestionPopup(card.Topic,card.Question,data.AutoClose,data.Sounds,data.PopupSize,data.NativeLanguage);
+        popup.Answered+=right=>{
+            practice.Answer(card,right,DateTime.Now);
+            StoreProgress();
+            UpdateReport?.Invoke();
+        };
+        practice.MarkShown(card,DateTime.Now);
+        StoreProgress();
+        UpdateReport?.Invoke();
         popup.Closed += (_, _) => popup = null;
         popup.Show();
         popup.Activate();

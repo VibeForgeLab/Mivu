@@ -25,6 +25,10 @@ public sealed class Topic
 
 public sealed class Settings
 {
+    public bool Limited { get; set; }
+    public int StartMinute { get; set; } = 540;
+    public int EndMinute { get; set; } = 1260;
+    public string? NativeLanguage { get; set; }
     public bool TrayNoticeShown { get; set; }
     public bool StarterInitialized { get; set; }
     public bool CheckDaily { get; set; } = true;
@@ -41,7 +45,8 @@ public sealed class Settings
 public static class DataStore
 {
     internal static string? TestFolder { get; set; }
-    public static string Folder => TestFolder ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Mivu");
+    internal static bool LocalCopy => Environment.GetCommandLineArgs().Contains("--local18");
+    public static string Folder => TestFolder ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),LocalCopy?"Mivu-Local18":"Mivu");
     public static string FilePath => Path.Combine(Folder, "data.json");
     private static string LegacyFilePath => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "RecallBell", "data.json");
 

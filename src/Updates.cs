@@ -109,7 +109,7 @@ public partial class MainWindow
             Updates.Content = U(5);
             var path = await ReleaseFeed.Download(version,hash);
             if (exiting) return;
-            var setup = Process.Start(new ProcessStartInfo(path,"/SILENT /NORESTART /UPDATE=1"){UseShellExecute=true});
+            var setup = Process.Start(new ProcessStartInfo(path,"/NORESTART /UPDATE=1"){UseShellExecute=true});
             if (setup == null) throw new IOException();
             Exit();
         }

@@ -1,0 +1,47 @@
+﻿Mivu · Terms of use   /   1.8.0
+
+Health, attention and user responsibility
+
+Mivu is a study aid. It is not intended to diagnose, prevent or treat disease. VibeForgeLab does not guarantee improvements in memory, attention, well-being or learning outcomes.
+
+You voluntarily decide whether Mivu is suitable for your age, health and circumstances. You choose the timing and frequency of prompts, device volume, session length and breaks. You assume the risks of those choices to the extent permitted by law.
+
+Pop-ups and sounds may distract you. Exit Mivu from the system tray before driving, operating machinery or doing anything where distraction could cause injury or damage. Stop using Mivu if you experience fatigue, eye strain, irritation or other discomfort.
+
+Parents or legal guardians should review the content, choose suitable settings and supervise children's use according to their age and individual needs.
+
+Limitation of liability
+
+To the extent permitted by applicable law, VibeForgeLab disclaims liability for consequences of using Mivu, including distraction, disruption of study or rest, reduced well-being, physical or mental harm, emotional distress, non-material harm and property damage.
+
+These terms do not exclude or limit liability for death, injury, non-material harm, intentional misconduct or any other consequence where such exclusion or limitation is prohibited by law. Acceptance does not waive any non-waivable rights.
+
+Mivu Free Use License
+
+Copyright (c) 2026 VibeForgeLab
+Contact for permissions: philsnuffing@gmail.com
+
+Permission
+You may download Mivu from the official repository and releases at
+https://github.com/VibeForgeLab/Mivu and use it free of charge for personal,
+educational or business purposes. You may make copies needed for installation,
+backup and your own use.
+
+Restrictions
+Without prior written permission from VibeForgeLab, you may not sell, resell,
+rent or sublicense Mivu, or redistribute or publish its source code, binaries
+or modified versions on other websites, repositories, stores or services.
+You may share links to the official repository and releases. You may not claim
+ownership of the original project or remove existing copyright notices.
+
+GitHub and legal exceptions
+This license does not restrict viewing or forking the public repository through
+GitHub as permitted by GitHub's terms, or rights that applicable law does not
+allow to be restricted. Third-party components remain subject to their own terms.
+All rights not expressly granted are reserved.
+
+Mivu is provided "as is", without warranties to the extent permitted by law.
+
+Translations
+Translations are provided in LICENSE.ru.md, LICENSE.es.md, LICENSE.zh.md and
+LICENSE.ja.md. If they differ, the English text of this file governs.

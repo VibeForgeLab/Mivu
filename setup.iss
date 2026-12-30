@@ -1,8 +1,8 @@
-[Setup]
+﻿[Setup]
 AppId=VibeForgeLab.Mivu
 AppName=Mivu
-AppVersion=1.7.0
-VersionInfoVersion=1.7.0.0
+AppVersion=1.8.0
+VersionInfoVersion=1.8.0.0
 AppPublisher=VibeForgeLab
 AppPublisherURL=https://github.com/VibeForgeLab/Mivu
 DefaultDirName={localappdata}\Programs\Mivu
@@ -23,14 +23,18 @@ CloseApplications=yes
 RestartApplications=no
 AllowNoIcons=yes
 [Languages]
-Name: "english"; MessagesFile: "compiler:Default.isl"
-Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
-Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
-Name: "chinese"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
-Name: "japanese"; MessagesFile: "compiler:Languages\Japanese.isl"
+Name: "english"; MessagesFile: "compiler:Default.isl"; LicenseFile: "terms\en.txt"
+Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"; LicenseFile: "terms\ru.txt"
+Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"; LicenseFile: "terms\es.txt"
+Name: "chinese"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"; LicenseFile: "terms\zh.txt"
+Name: "japanese"; MessagesFile: "compiler:Languages\Japanese.isl"; LicenseFile: "terms\ja.txt"
+Name: "german"; MessagesFile: "compiler:Languages\German.isl"; LicenseFile: "terms\de.txt"
+Name: "french"; MessagesFile: "compiler:Languages\French.isl"; LicenseFile: "terms\fr.txt"
+Name: "portuguese"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"; LicenseFile: "terms\pt.txt"
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; Flags: unchecked
 [Files]
+Source: "terms\*.txt"; DestDir: "{app}\terms"; Flags: ignoreversion
 Source: "artifacts\portable\Mivu.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "example.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "LICENSE*"; DestDir: "{app}"; Flags: ignoreversion
@@ -38,12 +42,112 @@ Source: "src\Assets\mivu.ico"; DestDir: "{app}"; Flags: ignoreversion
 [Icons]
 Name: "{userprograms}\Mivu"; Filename: "{app}\Mivu.exe"; IconFilename: "{app}\mivu.ico"
 Name: "{userdesktop}\Mivu"; Filename: "{app}\Mivu.exe"; IconFilename: "{app}\mivu.ico"; Tasks: desktopicon
+[UninstallDelete]
+Type: files; Name: "{userstartup}\Mivu.lnk"
 [Run]
-Filename: "{app}\Mivu.exe"; Description: "{cm:LaunchProgram,Mivu}"; Flags: nowait postinstall skipifsilent
-Filename: "{app}\Mivu.exe"; Flags: nowait; Check: IsUpdate
+Filename: "{app}\Mivu.exe"; Description: "{cm:LaunchProgram,Mivu}"; Flags: nowait postinstall
+Filename: "{app}\Mivu.exe"; Flags: nowait; Check: WizardSilent
 [Code]
-function IsUpdate: Boolean;
+var
+  Consent: TNewCheckBox;
+  UpdateInstall: TNewButton;
+
+function InitializeSetup(): Boolean;
 begin
-  Result := ExpandConstant('{param:UPDATE|0}') = '1';
+  Result := (not WizardSilent) or (ExpandConstant('{param:UPDATE|0}') = '1');
 end;
 
+procedure UpdateAcceptClick(Sender: TObject);
+begin
+  UpdateInstall.Enabled := TNewCheckBox(Sender).Checked;
+end;
+
+function AskOnUpdate(): Boolean;
+var
+  Form: TSetupForm;
+  Terms: TNewMemo;
+  Check: TNewCheckBox;
+  OKButton, CancelBtn: TNewButton;
+begin
+  Form := CreateCustomForm(580,420,False,True);
+  try
+    Form.Caption := 'Mivu 1.8.0';
+    Form.ClientWidth := ScaleX(580);
+    Form.ClientHeight := ScaleY(420);
+    Form.Position := poScreenCenter;
+    Terms := TNewMemo.Create(Form);
+    Terms.Parent := Form;
+    Terms.SetBounds(ScaleX(14), ScaleY(14), ScaleX(552), ScaleY(310));
+    Terms.ReadOnly := True;
+    Terms.ScrollBars := ssVertical;
+    Terms.WordWrap := True;
+    Terms.Text := WizardForm.LicenseMemo.Text;
+    Terms.SelStart := 0;
+    Check := TNewCheckBox.Create(Form);
+    Check.Parent := Form;
+    Check.SetBounds(ScaleX(14), ScaleY(332), ScaleX(552), ScaleY(30));
+    Check.Caption := Consent.Caption;
+    Check.Checked := False;
+    OKButton := TNewButton.Create(Form);
+    UpdateInstall := OKButton;
+    OKButton.Parent := Form;
+    OKButton.SetBounds(ScaleX(254), ScaleY(374), ScaleX(150), ScaleY(30));
+    OKButton.Caption := SetupMessage(msgButtonInstall);
+    OKButton.Enabled := False;
+    OKButton.ModalResult := mrOk;
+    CancelBtn := TNewButton.Create(Form);
+    CancelBtn.Parent := Form;
+    CancelBtn.SetBounds(ScaleX(416), ScaleY(374), ScaleX(150), ScaleY(30));
+    CancelBtn.Caption := WizardForm.CancelButton.Caption;
+    CancelBtn.Cancel := True;
+    CancelBtn.ModalResult := mrCancel;
+    Check.OnClick := @UpdateAcceptClick;
+    Result := (Length(Terms.Text) > 0) and (Form.ShowModal = mrOk) and Check.Checked;
+  finally
+    Form.Free;
+  end;
+end;
+
+procedure ConsentChanged(Sender: TObject);
+begin
+  WizardForm.LicenseAcceptedRadio.Checked := Consent.Checked;
+  WizardForm.LicenseNotAcceptedRadio.Checked := not Consent.Checked;
+  WizardForm.NextButton.Enabled := Consent.Checked;
+end;
+
+procedure InitializeWizard();
+begin
+  WizardForm.LicenseAcceptedRadio.Visible := False;
+  WizardForm.LicenseNotAcceptedRadio.Visible := False;
+  Consent := TNewCheckBox.Create(WizardForm);
+  Consent.Parent := WizardForm.LicenseAcceptedRadio.Parent;
+  Consent.SetBounds(WizardForm.LicenseAcceptedRadio.Left, WizardForm.LicenseAcceptedRadio.Top,
+    WizardForm.LicenseAcceptedRadio.Width, WizardForm.LicenseAcceptedRadio.Height);
+  Consent.Caption := WizardForm.LicenseAcceptedRadio.Caption;
+  Consent.Anchors := [akLeft, akRight, akBottom];
+  Consent.Checked := False;
+  Consent.OnClick := @ConsentChanged;
+  if WizardSilent then begin
+    if not AskOnUpdate() then Abort;
+    Consent.Checked := True;
+    ConsentChanged(Consent);
+  end;
+end;
+
+procedure CurPageChanged(CurPageID: Integer);
+begin
+  if CurPageID = wpLicense then
+    ConsentChanged(Consent);
+end;
+
+function NextButtonClick(CurPageID: Integer): Boolean;
+begin
+  Result := (CurPageID <> wpLicense) or Consent.Checked;
+end;
+
+function PrepareToInstall(var NeedsRestart: Boolean): String;
+begin
+  Result := '';
+  if not Consent.Checked then
+    Result := Consent.Caption;
+end;

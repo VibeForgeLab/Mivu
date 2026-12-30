@@ -11,6 +11,17 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 经常使用电脑，却很难抽出时间学习？Mivu 在一天中定时显示简短问题，帮你建立适合工作或学习节奏的复习习惯。选择主题并调整问题出现的频率。
 
+## Mivu 1.8.0 更新内容
+
+- 先遍历全部启用的题目，不重复，重启后继续。错题和跳过的题目优先复习，连续答对后延长间隔。
+- 按今天、7 天或 30 天比较或汇总各主题的展示次数、回答、正确率和错误。跳过不算答错。
+- 支持随 Windows 启动到托盘，按当地时间设置跨午夜时段，也可随时手动练习。图片提示语言可单独设置，目录分类以颜色区分。
+
+![Mivu 1.8.0](docs/images/Mivu18.png)
+
+<details>
+<summary>历史版本</summary>
+
 ## Mivu 1.7 更新内容
 
 - 在侧边栏管理主题，并排查看答案。点击主题旁的 **⋯** 并确认即可删除，无需滚动到底部。
@@ -30,6 +41,8 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
 [全部题集](catalog/inventory.tsv) · [1.6.0](https://github.com/VibeForgeLab/Mivu/releases/tag/v1.6.0) · [©](src/Assets/catalog-notices.txt)
 
+</details>
+
 ## 下载与运行
 
 **1. [下载 Windows 版 · MivuSetup.exe](https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe)**
@@ -41,7 +54,7 @@ https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 <details>
 <summary>2. 其他方式 · ZIP</summary>
 
-下载并解压 [Mivu 1.7 ZIP](https://github.com/VibeForgeLab/Mivu/releases/download/v1.7.0/Mivu-1.7.zip)，运行文件夹中的 `Mivu.exe`。请保留所有文件在同一文件夹内。需要 Windows 10/11 x64 和 [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) 的 .NET Desktop Runtime 10。
+下载并解压 [Mivu 1.8 ZIP](https://github.com/VibeForgeLab/Mivu/releases/latest/download/Mivu-1.8.zip)，运行文件夹中的 `Mivu.exe`。请保留所有文件在同一文件夹内。需要 Windows 10/11 x64 和 [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0) 的 .NET Desktop Runtime 10。
 
 </details>
 

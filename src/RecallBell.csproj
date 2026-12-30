@@ -8,9 +8,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationIcon>Assets\mivu.ico</ApplicationIcon>
     <AssemblyName>Mivu</AssemblyName>
-    <Version>1.7.0</Version>
+    <Version>1.8.0</Version>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="../terms/*.txt" LogicalName="Mivu.terms.%(Filename).txt" WithCulture="false" />
+    <EmbeddedResource Include="../catalog/data/lexicon.tsv" LogicalName="Mivu.lexicon" />
     <EmbeddedResource Include="Assets\catalog-index.json.gz" LogicalName="Mivu.Assets.catalog-index.json.gz" />
     <EmbeddedResource Include="Assets\catalog-notices.txt" LogicalName="Mivu.catalog-notices.txt" />
     <EmbeddedResource Include="Assets\catalog-sets\*.gz" LogicalName="catalog-set.%(Filename).gz" />
