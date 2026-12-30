@@ -3,7 +3,7 @@
 <p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><img alt="Windows 版をダウンロード · Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4?style=for-the-badge" title="Windows 版をダウンロード"></a></p>
 <p align="center"><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><strong>💜 Boosty で Mivu を応援</strong></a></p>
 
-[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[リリース](https://github.com/VibeForgeLab/Mivu/releases)**
+[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[リリース](https://github.com/VibeForgeLab/Mivu/releases)** · **[♡ スポンサー](./SPONSORS.ja.md)**
 
 https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
@@ -82,6 +82,12 @@ Answer: B
 ## ソースからビルド
 
 Windows に .NET 10 SDK をインストールし、リポジトリのルートで `dotnet build src/RecallBell.csproj -c Release` を実行します。EXE は `src/bin/Release/net10.0-windows/` に作成されます。
+
+## スポンサー
+
+いただいた支援は問題の確認、翻訳の改善、さまざまな Windows PC での動作検証に役立ちます。
+
+[💜 Boosty で Mivu を応援](./SPONSORS.ja.md)
 
 ## ライセンス
 

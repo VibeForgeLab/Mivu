@@ -3,7 +3,7 @@
 <p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><img alt="下载 Windows 版 · Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4?style=for-the-badge" title="下载 Windows 版"></a></p>
 <p align="center"><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><strong>💜 在 Boosty 上支持 Mivu</strong></a></p>
 
-[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[发布版本](https://github.com/VibeForgeLab/Mivu/releases)**
+[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[发布版本](https://github.com/VibeForgeLab/Mivu/releases)** · **[♡ 赞助](./SPONSORS.zh.md)**
 
 https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
@@ -82,6 +82,12 @@ Answer: B
 ## 从源码构建
 
 在 Windows 上安装 .NET 10 SDK。在仓库根目录运行 `dotnet build src/RecallBell.csproj -c Release`。可执行文件位于 `src/bin/Release/net10.0-windows/`。
+
+## 赞助
+
+你的支持能帮助我们核对题目、改进翻译，并在更多 Windows 电脑上测试 Mivu。
+
+[💜 在 Boosty 上支持 Mivu](./SPONSORS.zh.md)
 
 ## 许可证
 

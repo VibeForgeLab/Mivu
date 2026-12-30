@@ -3,7 +3,7 @@
 <p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><img alt="Download for Windows · Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4?style=for-the-badge" title="Download for Windows"></a></p>
 <p align="center"><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><strong>💜 Support Mivu on Boosty</strong></a></p>
 
-[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[Releases](https://github.com/VibeForgeLab/Mivu/releases)**
+[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[Releases](https://github.com/VibeForgeLab/Mivu/releases)** · **[♡ Sponsors](./SPONSORS.md)**
 
 https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
@@ -84,6 +84,12 @@ Close the main window to keep Mivu in the tray. Use the tray menu to exit.
 ## Build from source
 
 Install the .NET 10 SDK on Windows. From the repository root run `dotnet build src/RecallBell.csproj -c Release`. The executable is in `src/bin/Release/net10.0-windows/`.
+
+## Sponsors
+
+Your support helps us review questions, improve translations and test Mivu on more Windows PCs.
+
+[💜 Support Mivu on Boosty](./SPONSORS.md)
 
 ## License
 

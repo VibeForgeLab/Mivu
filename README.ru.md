@@ -3,7 +3,7 @@
 <p align="center"><a href="https://github.com/VibeForgeLab/Mivu/releases/latest/download/MivuSetup.exe"><img alt="Скачать для Windows · Windows 10 / 11 x64" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-3574d4?style=for-the-badge" title="Скачать для Windows"></a></p>
 <p align="center"><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><strong>💜 Поддержать Mivu на Boosty</strong></a></p>
 
-[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[Релизы](https://github.com/VibeForgeLab/Mivu/releases)**
+[English](./README.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [简体中文](./README.zh.md) · [日本語](./README.ja.md) · **[Релизы](https://github.com/VibeForgeLab/Mivu/releases)** · **[♡ Спонсоры](./SPONSORS.ru.md)**
 
 https://github.com/user-attachments/assets/2e4b3b6c-5e4a-4cc9-b20c-1b456282e37d
 
@@ -84,6 +84,12 @@ C. Марс
 ## Сборка
 
 Установите .NET 10 SDK на Windows. Из корня репозитория выполните `dotnet build src/RecallBell.csproj -c Release`. EXE появится в `src/bin/Release/net10.0-windows/`.
+
+## Спонсоры
+
+Ваша поддержка помогает нам проверять вопросы, улучшать переводы и тестировать Mivu на разных компьютерах с Windows.
+
+[💜 Поддержать Mivu на Boosty](./SPONSORS.ru.md)
 
 ## Лицензия
 
