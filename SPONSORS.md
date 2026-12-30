@@ -6,7 +6,7 @@
 
 Mivu is free. If a few questions a day have become part of your routine, you can support development with a one-time donation.
 
-Your support helps us review questions, improve translations and test Mivu on more Windows PCs.
+We’d be grateful for your support as we continue developing Mivu.
 
 <p align="center"><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><img src="https://img.shields.io/badge/Boosty-%E2%99%A1%20Mivu-753EEB?style=for-the-badge" alt="Support Mivu on Boosty"></a><br><a href="https://boosty.to/vibeforgelab/single-payment/donation/852294/target?share=target_link"><strong>Support Mivu on Boosty</strong></a></p>
 

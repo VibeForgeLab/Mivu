@@ -87,7 +87,7 @@ Install the .NET 10 SDK on Windows. From the repository root run `dotnet build s
 
 ## Sponsors
 
-Your support helps us review questions, improve translations and test Mivu on more Windows PCs.
+We’d be grateful for your support as we continue developing Mivu.
 
 [💜 Support Mivu on Boosty](./SPONSORS.md)
 

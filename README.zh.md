@@ -85,7 +85,7 @@ Answer: B
 
 ## 赞助
 
-你的支持能帮助我们核对题目、改进翻译，并在更多 Windows 电脑上测试 Mivu。
+欢迎支持 Mivu 的持续开发。
 
 [💜 在 Boosty 上支持 Mivu](./SPONSORS.zh.md)
 

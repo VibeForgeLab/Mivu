@@ -85,7 +85,7 @@ Instala el SDK de .NET 10 en Windows. Desde la raíz ejecuta `dotnet build src/R
 
 ## Patrocinadores
 
-Tu apoyo nos ayuda a revisar preguntas, mejorar traducciones y probar Mivu en más equipos con Windows.
+Agradecemos tu apoyo para seguir desarrollando Mivu.
 
 [💜 Apoya a Mivu en Boosty](./SPONSORS.es.md)
 
